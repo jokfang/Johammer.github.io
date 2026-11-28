@@ -113,7 +113,17 @@ describe("common-rules-api", () => {
     const factions = getFactionData("GF");
 
     expect(rules.en["Hive Bond"].description[0].text).toContain(
-      "shot/charged from over 9\"/6\" away"
+      "haven't activated and moved during their activation this round"
+    );
+    expect(rules.fr["Hive Bond"].description[0].text).toContain(
+      "ne se sont pas activées et déplacées durant leur activation ce round"
+    );
+    expect(rules.en["Brutal Gunner"].description[0].text).toContain(
+      "shoots the closest valid target"
+    );
+    expect(rules.fr["Brutal Gunner"].title).toBe("Tireur brutal");
+    expect(rules.fr["Enhanced Brutal Gunner"].title).toBe(
+      "Tireur brutal amélioré"
     );
     expect(rules.en["Anti-Cover"].description[0].text).toBe(
       "This weapon ignores Cover."
@@ -213,7 +223,7 @@ describe("common-rules-api", () => {
       Object.values(allRules.en).filter((entry) =>
         entry.description.some((description) => description.system === "AOFS")
       )
-    ).toHaveLength(386);
+    ).toHaveLength(388);
     expect(
       Object.values(allSpells.en).filter((entry) =>
         entry.description.some((description) => description.system === "AOFS")

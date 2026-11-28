@@ -41,7 +41,7 @@
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       }
     ]
   },
@@ -143,11 +143,11 @@
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       }
     ]
   },
@@ -281,7 +281,7 @@
       },
       {
         "system": "GFF",
-        "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -323,11 +323,11 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       }
     ]
   },
@@ -425,11 +425,11 @@
       },
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -661,11 +661,11 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       }
     ]
   },
@@ -717,11 +717,11 @@
     "description": [
       {
         "system": "all",
-        "text": "This model and up to 3 friendly units picked before the start of the game get <key>Ignores Cover</key> when shooting. If this model is killed, picked models that are deployed lose the rule."
+        "text": "This model and its unit get Ignores Cover on its weapons when shooting."
       },
       {
         "system": "GFF",
-        "text": "This model and up to 3 friendly units picked before the start of the game get Ignores Cover when shooting. If this model is killed, picked models that are deployed lose the rule."
+        "text": "This model's unit and up to 2 friendly units picked before the start of the game get Ignores Cover on its weapons when shooting. If this model is killed, picked models that are deployed lose the rule."
       }
     ]
   },
@@ -731,11 +731,11 @@
     "description": [
       {
         "system": "all",
-        "text": "This model gets <key>Ignores Cover</key> when shooting."
+        "text": "This model gets Ignores Cover on its weapons when shooting."
       },
       {
         "system": "GFF",
-        "text": "This model gets Ignores Cover when shooting."
+        "text": "This model gets Ignores Cover on its weapons when shooting."
       }
     ]
   },
@@ -745,11 +745,11 @@
     "description": [
       {
         "system": "all",
-        "text": "This model and up to 3 friendly units picked before the start of the game get <key>Ignores Cover</key> when shooting. If this model is killed, picked models that are deployed lose the rule."
+        "text": "This model and its unit get Ignores Cover on its weapons when shooting."
       },
       {
         "system": "GFF",
-        "text": "This model and up to 3 friendly units picked before the start of the game get Ignores Cover when shooting. If this model is killed, picked models that are deployed lose the rule."
+        "text": "This model's unit and up to 2 friendly units picked before the start of the game get Ignores Cover on its weapons when shooting. If this model is killed, picked models that are deployed lose the rule."
       }
     ]
   },
@@ -799,11 +799,11 @@
       },
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       }
     ]
   },
@@ -881,11 +881,11 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       }
     ]
   },
@@ -899,11 +899,11 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       }
     ]
   },
@@ -1311,7 +1311,7 @@
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       }
     ]
   },
@@ -1395,23 +1395,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       }
     ]
   },
@@ -1489,7 +1489,7 @@
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       }
     ]
   },
@@ -1573,11 +1573,11 @@
       },
       {
         "system": "GF",
-        "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "GFF",
-        "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -1655,11 +1655,11 @@
       },
       {
         "system": "GF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "GFF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       }
     ]
   },
@@ -2602,7 +2602,7 @@
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -2706,15 +2706,15 @@
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       }
     ],
     "specialRule": [
@@ -3469,23 +3469,23 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       }
     ]
   },
@@ -3759,23 +3759,23 @@
       },
       {
         "system": "GF",
-        "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "GFF",
-        "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOF",
-        "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOFR",
-        "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOFS",
-        "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
       }
     ]
   },
@@ -3937,15 +3937,15 @@
     "description": [
       {
         "system": "all",
-        "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get <key>AP</key>(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       },
       {
         "system": "GFF",
-        "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       },
       {
         "system": "AOFR",
-        "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       }
     ]
   },
@@ -3967,15 +3967,15 @@
     "description": [
       {
         "system": "all",
-        "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get <key>AP</key>(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       },
       {
         "system": "GFF",
-        "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       },
       {
         "system": "AOFR",
-        "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       }
     ]
   },
@@ -4000,15 +4000,15 @@
     "description": [
       {
         "system": "all",
-        "text": "This weapon ignores cover."
+        "text": "This weapon ignores Cover."
       },
       {
         "system": "GFF",
-        "text": "This weapon ignores cover."
+        "text": "This weapon ignores Cover."
       },
       {
         "system": "AOFR",
-        "text": "This weapon ignores cover."
+        "text": "This weapon ignores Cover."
       }
     ]
   },
@@ -4142,15 +4142,15 @@
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       }
     ]
   },
@@ -4547,15 +4547,15 @@
     "description": [
       {
         "system": "all",
-        "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get <key>AP</key>(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       },
       {
         "system": "GFF",
-        "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       },
       {
         "system": "AOFR",
-        "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+        "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
       }
     ]
   },
@@ -5694,15 +5694,15 @@
       },
       {
         "system": "AOF",
-        "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFR",
-        "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFS",
-        "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -6475,23 +6475,23 @@
       },
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       }
     ]
   },
@@ -7939,23 +7939,23 @@
       },
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ],
     "specialRule": [
@@ -8091,23 +8091,23 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
       }
     ],
     "specialRule": [
@@ -8401,15 +8401,15 @@
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       }
     ],
     "specialRule": [
@@ -8700,23 +8700,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       }
     ],
     "specialRule": [
@@ -9379,23 +9379,23 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
       }
     ],
     "specialRule": [
@@ -9417,23 +9417,23 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
       }
     ],
     "specialRule": [
@@ -9521,23 +9521,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       }
     ],
     "specialRule": [
@@ -9782,23 +9782,23 @@
       },
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       }
     ],
     "specialRule": [
@@ -9950,15 +9950,15 @@
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ],
     "specialRule": [
@@ -10257,15 +10257,15 @@
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       }
     ],
     "specialRule": [
@@ -10303,23 +10303,23 @@
       },
       {
         "system": "GF",
-        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "GFF",
-        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOF",
-        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOFR",
-        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOFS",
-        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
       }
     ],
     "specialRule": [
@@ -10532,23 +10532,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       }
     ],
     "specialRule": [
@@ -10662,15 +10662,15 @@
       },
       {
         "system": "AOF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "AOFR",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "AOFS",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       }
     ],
     "specialRule": [
@@ -10938,23 +10938,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       }
     ],
     "specialRule": [
@@ -12404,23 +12404,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
       }
     ]
   },
@@ -12430,23 +12430,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
       }
     ]
   },
@@ -12482,23 +12482,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -12544,23 +12544,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+        "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
       }
     ]
   },
@@ -12588,23 +12588,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "GFF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOF",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOFR",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       },
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+        "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
       }
     ]
   },
@@ -12652,7 +12652,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
       }
     ]
   },
@@ -12682,7 +12682,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
       }
     ]
   },
@@ -12762,7 +12762,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
       }
     ]
   },
@@ -12792,7 +12792,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       }
     ]
   },
@@ -12874,11 +12874,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -12984,23 +12984,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
       }
     ]
   },
@@ -13010,23 +13010,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -13064,23 +13064,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
       },
       {
         "system": "GFF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
       },
       {
         "system": "AOF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
       },
       {
         "system": "AOFR",
-        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
       },
       {
         "system": "AOFS",
-        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+        "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
       }
     ]
   },
@@ -13170,11 +13170,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Darkborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Darkborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -13184,23 +13184,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -13224,11 +13224,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -13238,23 +13238,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -13278,11 +13278,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Watchborn, it always gets either AP (+1) or +1 to hit rolls from Watchborn (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Watchborn, it always gets either AP (+1) or +1 to hit rolls from Watchborn (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -13292,23 +13292,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "GFF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "AOF",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "AOFR",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       },
       {
         "system": "AOFS",
-        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+        "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
       }
     ]
   },
@@ -13318,23 +13318,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -13464,11 +13464,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -13512,29 +13512,81 @@
       }
     ]
   },
+  "Brutal Gunner": {
+    "title": "Brutal Gunner",
+    "system": "AOFS/AOFR/AOF/GFF/GF",
+    "description": [
+      {
+        "system": "GF",
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+      },
+      {
+        "system": "GFF",
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+      },
+      {
+        "system": "AOF",
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+      },
+      {
+        "system": "AOFR",
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+      },
+      {
+        "system": "AOFS",
+        "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+      }
+    ]
+  },
+  "Enhanced Brutal Gunner": {
+    "title": "Enhanced Brutal Gunner",
+    "system": "AOFS/AOFR/AOF/GFF/GF",
+    "description": [
+      {
+        "system": "GF",
+        "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+      },
+      {
+        "system": "GFF",
+        "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+      },
+      {
+        "system": "AOF",
+        "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+      },
+      {
+        "system": "AOFR",
+        "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+      },
+      {
+        "system": "AOFS",
+        "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+      }
+    ]
+  },
   "Enhanced Brutal": {
     "title": "Enhanced Brutal",
     "system": "AOFS/AOFR/AOF/GFF/GF",
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -13672,11 +13724,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Targeting Visor, it always gets +1 to hit rolls from Targeting Visor (instead of only when shooting over 9\" away)."
+        "text": "If this model has Targeting Visor, the target always takes hits on unmodified hit results of 6 from Targeting Visor (instead of only when shooting the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Targeting Visor, it always gets +1 to hit rolls from Targeting Visor (instead of only when shooting over 9\" away)."
+        "text": "If this model has Targeting Visor, the target always takes hits on unmodified hit results of 6 from Targeting Visor (instead of only when shooting the closest valid target)."
       }
     ]
   },
@@ -13856,23 +13908,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -13922,23 +13974,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -14164,23 +14216,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -14190,23 +14242,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -14268,23 +14320,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -14294,23 +14346,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -14372,23 +14424,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "Ignores Regeneration, and when attacking units where most models have Tough (3) or higher, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "GFF",
-        "text": "Ignores Regeneration, and when attacking units where most models have Tough(9) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "Ignores Regeneration, and when attacking units where most models have Tough (9) or higher, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOF",
-        "text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "Ignores Regeneration, and when attacking units where most models have Tough (3) or higher, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOFR",
-        "text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "Ignores Regeneration, and when attacking units where most models have Tough (3) or higher, the target must re-roll successful unmodified Defense results of 4-6."
       },
       {
         "system": "AOFS",
-        "text": "Ignores Regeneration, and when attacking units where most models have Tough(9) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+        "text": "Ignores Regeneration, and when attacking units where most models have Tough (9) or higher, the target must re-roll successful unmodified Defense results of 4-6."
       }
     ]
   },
@@ -14528,23 +14580,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -14554,23 +14606,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -14710,23 +14762,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -14776,11 +14828,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -14850,11 +14902,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -14878,23 +14930,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "GFF",
-        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOF",
-        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -15230,23 +15282,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -15338,7 +15390,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If this model has Badlands Hunter, enemies always take wounds on unmodified results of 1 to block from Badlands Hunter (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Badlands Hunter, enemies always take wounds on unmodified results of 1 to block from Badlands Hunter (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -15358,7 +15410,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If this model has Berserker, the target always takes hits on unmodified hit results of 6 from Berserker (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Berserker, the target always takes hits on unmodified hit results of 6 from Berserker (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -15406,7 +15458,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If this model has Cyber-Eyes, it always gets +1 to hit rolls from Cyber-Eyes (instead of only when shooting over 9\" away)."
+        "text": "If this model has Cyber-Eyes, the target always takes hits on unmodified hit results of 6 from Cyber-Eyes (instead of only when shooting the closest valid target)."
       }
     ]
   },
@@ -15466,7 +15518,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadow Operative (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadow Operative (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -15486,7 +15538,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -15700,15 +15752,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Vinci Tech, it always gets either AP (+1) or +1 to hit rolls from Vinci Tech (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Vinci Tech, it always gets either AP (+1) or +1 to hit rolls from Vinci Tech (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Vinci Tech, it always gets either AP (+1) or +1 to hit rolls from Vinci Tech (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -15772,15 +15824,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -15808,15 +15860,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -15862,15 +15914,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -15952,15 +16004,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -16042,15 +16094,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If this model has Buccaneer, it always gets +1 to hit rolls from Buccaneer (instead of only when shooting over 9\" away)."
+        "text": "If this model has Buccaneer, the target always takes hits on unmodified hit results of 6 from Buccaneer (instead of only when shooting the closest valid target)."
       },
       {
         "system": "AOFR",
-        "text": "If this model has Buccaneer, it always gets +1 to hit rolls from Buccaneer (instead of only when shooting over 9\" away)."
+        "text": "If this model has Buccaneer, the target always takes hits on unmodified hit results of 6 from Buccaneer (instead of only when shooting the closest valid target)."
       },
       {
         "system": "AOFS",
-        "text": "If this model has Buccaneer, it always gets +1 to hit rolls from Buccaneer (instead of only when shooting over 9\" away)."
+        "text": "If this model has Buccaneer, the target always takes hits on unmodified hit results of 6 from Buccaneer (instead of only when shooting the closest valid target)."
       }
     ]
   },
@@ -16114,15 +16166,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Wild Veil (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Wild Veil (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Wild Veil (instead of only -4\"/-2\")."
+        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -16170,7 +16222,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If this model has Savage, the target always takes hits on unmodified hit results of 6 from Savage (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Savage, the target always takes hits on unmodified hit results of 6 from Savage (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },
@@ -16190,7 +16242,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only when shooting/charging from over 9\"/6\" away)."
+        "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -16240,7 +16292,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only when shot/charged from over 9\"/6\" away)."
+        "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only as long as they haven't activated and moved during their activation)."
       }
     ]
   },
@@ -16260,7 +16312,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+        "text": "If this model has Exotic Gear, it always gets either AP (+1) or +1 to hit rolls from Exotic Gear (instead of only when shooting/charging the closest valid target)."
       }
     ]
   },

@@ -112,7 +112,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         }
       ]
     },
@@ -214,11 +214,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         }
       ]
     },
@@ -352,7 +352,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -394,11 +394,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         }
       ]
     },
@@ -496,11 +496,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -732,11 +732,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         }
       ]
     },
@@ -788,11 +788,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "This model and up to 3 friendly units picked before the start of the game get <key>Ignores Cover</key> when shooting. If this model is killed, picked models that are deployed lose the rule."
+          "text": "This model and its unit get Ignores Cover on its weapons when shooting."
         },
         {
           "system": "GFF",
-          "text": "This model and up to 3 friendly units picked before the start of the game get Ignores Cover when shooting. If this model is killed, picked models that are deployed lose the rule."
+          "text": "This model's unit and up to 2 friendly units picked before the start of the game get Ignores Cover on its weapons when shooting. If this model is killed, picked models that are deployed lose the rule."
         }
       ]
     },
@@ -802,11 +802,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "This model gets <key>Ignores Cover</key> when shooting."
+          "text": "This model gets Ignores Cover on its weapons when shooting."
         },
         {
           "system": "GFF",
-          "text": "This model gets Ignores Cover when shooting."
+          "text": "This model gets Ignores Cover on its weapons when shooting."
         }
       ]
     },
@@ -816,11 +816,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "This model and up to 3 friendly units picked before the start of the game get <key>Ignores Cover</key> when shooting. If this model is killed, picked models that are deployed lose the rule."
+          "text": "This model and its unit get Ignores Cover on its weapons when shooting."
         },
         {
           "system": "GFF",
-          "text": "This model and up to 3 friendly units picked before the start of the game get Ignores Cover when shooting. If this model is killed, picked models that are deployed lose the rule."
+          "text": "This model's unit and up to 2 friendly units picked before the start of the game get Ignores Cover on its weapons when shooting. If this model is killed, picked models that are deployed lose the rule."
         }
       ]
     },
@@ -870,11 +870,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         }
       ]
     },
@@ -952,11 +952,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         }
       ]
     },
@@ -970,11 +970,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         }
       ]
     },
@@ -1382,7 +1382,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         }
       ]
     },
@@ -1466,23 +1466,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         }
       ]
     },
@@ -1560,7 +1560,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         }
       ]
     },
@@ -1644,11 +1644,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "GFF",
-          "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -1726,11 +1726,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "GFF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         }
       ]
     },
@@ -2673,7 +2673,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -2777,15 +2777,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         }
       ],
       "specialRule": [
@@ -3540,23 +3540,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         }
       ]
     },
@@ -3830,23 +3830,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "GFF",
-          "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOF",
-          "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOFR",
-          "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOFS",
-          "text": "When attacking units where most models have Defense 5+ to Defense 6+, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6."
         }
       ]
     },
@@ -4008,15 +4008,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get <key>AP</key>(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         },
         {
           "system": "GFF",
-          "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         },
         {
           "system": "AOFR",
-          "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When in melee, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         }
       ]
     },
@@ -4038,15 +4038,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get <key>AP</key>(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         },
         {
           "system": "GFF",
-          "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         },
         {
           "system": "AOFR",
-          "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When attacking, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         }
       ]
     },
@@ -4071,15 +4071,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "This weapon ignores cover."
+          "text": "This weapon ignores Cover."
         },
         {
           "system": "GFF",
-          "text": "This weapon ignores cover."
+          "text": "This weapon ignores Cover."
         },
         {
           "system": "AOFR",
-          "text": "This weapon ignores cover."
+          "text": "This weapon ignores Cover."
         }
       ]
     },
@@ -4213,15 +4213,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         }
       ]
     },
@@ -4618,15 +4618,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get <key>AP</key>(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         },
         {
           "system": "GFF",
-          "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         },
         {
           "system": "AOFR",
-          "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP(+1), and on a 4-6 they get +1 to hit rolls instead."
+          "text": "When shooting, roll one die and apply one effect to all models with this rule: on a 1-3 they get AP (+1) on their weapons, and on a 4-6 they get +1 to hit rolls instead."
         }
       ]
     },
@@ -5765,15 +5765,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFR",
-          "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFS",
-          "text": "When shooting at enemies over 9\" away, this model gets +1 to hit rolls."
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -6546,23 +6546,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         }
       ]
     },
@@ -8010,23 +8010,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ],
       "specialRule": [
@@ -8162,23 +8162,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for charging, that enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
         }
       ],
       "specialRule": [
@@ -8472,15 +8472,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         }
       ],
       "specialRule": [
@@ -8771,23 +8771,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         }
       ],
       "specialRule": [
@@ -9450,23 +9450,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is shot/charged from over 9\"/6\" away, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
         }
       ],
       "specialRule": [
@@ -9488,23 +9488,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting, that enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
         }
       ],
       "specialRule": [
@@ -9592,23 +9592,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         }
       ],
       "specialRule": [
@@ -9853,23 +9853,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         }
       ],
       "specialRule": [
@@ -10021,15 +10021,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ],
       "specialRule": [
@@ -10328,15 +10328,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         }
       ],
       "specialRule": [
@@ -10374,23 +10374,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "GFF",
-          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOF",
-          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOFR",
-          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOFS",
-          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "When attacking units that are Shaken or Fatigued, the target must re-roll successful unmodified Defense results of 4-6."
         }
       ],
       "specialRule": [
@@ -10603,23 +10603,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         }
       ],
       "specialRule": [
@@ -10733,15 +10733,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "AOFR",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "AOFS",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         }
       ],
       "specialRule": [
@@ -11009,23 +11009,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         }
       ],
       "specialRule": [
@@ -12475,23 +12475,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is targeted by an enemy unit for shooting/charging, that enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
         }
       ]
     },
@@ -12501,23 +12501,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the unit was shot/charged from over 9\"/6\" away, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
         }
       ]
     },
@@ -12553,23 +12553,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -12615,23 +12615,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, its weapons get AP(+1)."
+          "text": "When this model shoots/charges the closest valid target, its weapons get AP (+1)."
         }
       ]
     },
@@ -12659,23 +12659,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "GFF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOF",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOFR",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         },
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified results of 1 to block hits from weapons deal 1 extra wound."
+          "text": "When this model shoots/charges the closest valid target, unmodified results of 1 to block hits from weapons deal 1 extra wound."
         }
       ]
     },
@@ -12723,7 +12723,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "When this model shoots/charges enemies over 9\"/6\" away, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+          "text": "When this model shoots/charges the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
         }
       ]
     },
@@ -12753,7 +12753,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, enemy units shooting/charging them from over 9\"/6\" away get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
         }
       ]
     },
@@ -12833,7 +12833,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, they get +1 to Defense rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
         }
       ]
     },
@@ -12863,7 +12863,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         }
       ]
     },
@@ -12945,11 +12945,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13055,23 +13055,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls when shot/charged from over 9\"/6\" away."
+          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
         }
       ]
     },
@@ -13081,23 +13081,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13135,23 +13135,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
         },
         {
           "system": "GFF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
         },
         {
           "system": "AOF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
         },
         {
           "system": "AOFR",
-          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
         },
         {
           "system": "AOFS",
-          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP(+1) when attacking, or get +1 to hit rolls when attacking."
+          "text": "When this unit is activated, pick one effect: until the end of the activation all models with this rule in this unit either get AP (+1) on their weapons, or get +1 to hit rolls."
         }
       ]
     },
@@ -13241,11 +13241,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Darkborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Darkborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13255,23 +13255,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shrouded (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13295,11 +13295,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13309,23 +13309,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13349,11 +13349,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Watchborn, it always gets either AP (+1) or +1 to hit rolls from Watchborn (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Watchborn, it always gets either AP (+1) or +1 to hit rolls from Watchborn (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -13363,23 +13363,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "GFF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "AOF",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "AOFR",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         },
         {
           "system": "AOFS",
-          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging enemies over 9\"/6\" away, all models with this rule in it either get AP(+1) or get +1 to hit rolls."
+          "text": "When this unit is activated, pick one effect: until the end of the activation, when shooting/charging the closest valid target, all models with this rule in it either get AP (+1) on their weapons or get +1 to hit rolls."
         }
       ]
     },
@@ -13389,23 +13389,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Versatile Warrior, it always gets either AP (+1) or +1 to hit rolls from Versatile Warrior (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -13535,11 +13535,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Devout, the target always takes hits on unmodified hit results of 6 from Devout (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -13583,29 +13583,81 @@ export const commonRules: RulesByLanguage = {
         }
       ]
     },
+    "Brutal Gunner": {
+      "title": "Brutal Gunner",
+      "system": "AOFS/AOFR/AOF/GFF/GF",
+      "description": [
+        {
+          "system": "GF",
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        },
+        {
+          "system": "GFF",
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        },
+        {
+          "system": "AOF",
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        },
+        {
+          "system": "AOFR",
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        },
+        {
+          "system": "AOFS",
+          "text": "When this model shoots the closest valid target, unmodified result of 6 to hit deal 1 extra hit (only the original hit counts as a 6 for special rules)."
+        }
+      ]
+    },
+    "Enhanced Brutal Gunner": {
+      "title": "Enhanced Brutal Gunner",
+      "system": "AOFS/AOFR/AOF/GFF/GF",
+      "description": [
+        {
+          "system": "GF",
+          "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+        },
+        {
+          "system": "GFF",
+          "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+        },
+        {
+          "system": "AOF",
+          "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+        },
+        {
+          "system": "AOFR",
+          "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+        },
+        {
+          "system": "AOFS",
+          "text": "If this model has Brutal Gunner, the target always takes hits on unmodified hit results of 6 from Brutal Gunner (instead of only when shooting the closest valid target)."
+        }
+      ]
+    },
     "Enhanced Brutal": {
       "title": "Enhanced Brutal",
       "system": "AOFS/AOFR/AOF/GFF/GF",
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Brutal, the target always takes hits on unmodified hit results of 6 from Brutal (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -13743,11 +13795,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Targeting Visor, it always gets +1 to hit rolls from Targeting Visor (instead of only when shooting over 9\" away)."
+          "text": "If this model has Targeting Visor, the target always takes hits on unmodified hit results of 6 from Targeting Visor (instead of only when shooting the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Targeting Visor, it always gets +1 to hit rolls from Targeting Visor (instead of only when shooting over 9\" away)."
+          "text": "If this model has Targeting Visor, the target always takes hits on unmodified hit results of 6 from Targeting Visor (instead of only when shooting the closest valid target)."
         }
       ]
     },
@@ -13927,23 +13979,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -13993,23 +14045,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -14235,23 +14287,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Havocbound, it always gets AP(+1) from Havocbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Havocbound, it always gets AP (+1) from Havocbound (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -14261,23 +14313,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Piercing Warrior, it always gets AP(+1) from Piercing Warrior (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Piercing Warrior, it always gets AP (+1) from Piercing Warrior (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -14339,23 +14391,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -14365,23 +14417,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -14443,23 +14495,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "Ignores Regeneration, and when attacking units where most models have Tough (3) or higher, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "GFF",
-          "text": "Ignores Regeneration, and when attacking units where most models have Tough(9) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "Ignores Regeneration, and when attacking units where most models have Tough (9) or higher, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOF",
-          "text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "Ignores Regeneration, and when attacking units where most models have Tough (3) or higher, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOFR",
-          "text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "Ignores Regeneration, and when attacking units where most models have Tough (3) or higher, the target must re-roll successful unmodified Defense results of 4-6."
         },
         {
           "system": "AOFS",
-          "text": "Ignores Regeneration, and when attacking units where most models have Tough(9) or higher, the target must re-roll successful unmodified Defense results of 5-6."
+          "text": "Ignores Regeneration, and when attacking units where most models have Tough (9) or higher, the target must re-roll successful unmodified Defense results of 4-6."
         }
       ]
     },
@@ -14599,23 +14651,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Warbound, enemies always take wounds on unmodified results of 1 to block from Warbound (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -14625,23 +14677,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Violent, enemies always take wounds on unmodified results of 1 to block from Violent (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -14781,23 +14833,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -14847,11 +14899,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Infected, enemies always take wounds on unmodified results of 1 to block from Infected (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -14921,11 +14973,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -14949,23 +15001,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "GFF",
-          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOF",
-          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Ferocious, the target always takes hits on unmodified hit results of 6 from Ferocious (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -15301,23 +15353,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadowborn (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -15409,7 +15461,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If this model has Badlands Hunter, enemies always take wounds on unmodified results of 1 to block from Badlands Hunter (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Badlands Hunter, enemies always take wounds on unmodified results of 1 to block from Badlands Hunter (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -15429,7 +15481,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If this model has Berserker, the target always takes hits on unmodified hit results of 6 from Berserker (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Berserker, the target always takes hits on unmodified hit results of 6 from Berserker (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -15477,7 +15529,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If this model has Cyber-Eyes, it always gets +1 to hit rolls from Cyber-Eyes (instead of only when shooting over 9\" away)."
+          "text": "If this model has Cyber-Eyes, the target always takes hits on unmodified hit results of 6 from Cyber-Eyes (instead of only when shooting the closest valid target)."
         }
       ]
     },
@@ -15537,7 +15589,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Shadow Operative (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadow Operative (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -15557,7 +15609,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -15771,15 +15823,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Vinci Tech, it always gets either AP (+1) or +1 to hit rolls from Vinci Tech (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Vinci Tech, it always gets either AP (+1) or +1 to hit rolls from Vinci Tech (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Vinci Tech, it always gets either AP (+1) or +1 to hit rolls from Vinci Tech (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -15843,15 +15895,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -15879,15 +15931,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Lucky, the target always takes hits on unmodified hit results of 6 from Lucky (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -15933,15 +15985,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -16023,15 +16075,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Destroyer, enemies always take wounds on unmodified results of 1 to block from Destroyer (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -16113,15 +16165,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If this model has Buccaneer, it always gets +1 to hit rolls from Buccaneer (instead of only when shooting over 9\" away)."
+          "text": "If this model has Buccaneer, the target always takes hits on unmodified hit results of 6 from Buccaneer (instead of only when shooting the closest valid target)."
         },
         {
           "system": "AOFR",
-          "text": "If this model has Buccaneer, it always gets +1 to hit rolls from Buccaneer (instead of only when shooting over 9\" away)."
+          "text": "If this model has Buccaneer, the target always takes hits on unmodified hit results of 6 from Buccaneer (instead of only when shooting the closest valid target)."
         },
         {
           "system": "AOFS",
-          "text": "If this model has Buccaneer, it always gets +1 to hit rolls from Buccaneer (instead of only when shooting over 9\" away)."
+          "text": "If this model has Buccaneer, the target always takes hits on unmodified hit results of 6 from Buccaneer (instead of only when shooting the closest valid target)."
         }
       ]
     },
@@ -16185,15 +16237,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Wild Veil (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Wild Veil (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it get -8\"/-4\" range to a min. of 6\" from Wild Veil (instead of only -4\"/-2\")."
+          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -16241,7 +16293,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If this model has Savage, the target always takes hits on unmodified hit results of 6 from Savage (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Savage, the target always takes hits on unmodified hit results of 6 from Savage (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -16261,7 +16313,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only when shooting/charging from over 9\"/6\" away)."
+          "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -16311,7 +16363,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only when shot/charged from over 9\"/6\" away)."
+          "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only as long as they haven't activated and moved during their activation)."
         }
       ]
     },
@@ -16331,7 +16383,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If this model has Versatile Attack, it always gets either AP(+1) or +1 to hit rolls from Versatile Attack (instead of only when shooting/charging enemies over 9\"/6\" away)."
+          "text": "If this model has Exotic Gear, it always gets either AP (+1) or +1 to hit rolls from Exotic Gear (instead of only when shooting/charging the closest valid target)."
         }
       ]
     },
@@ -17249,7 +17301,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -17353,15 +17405,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         }
       ],
       "specialRule": [
@@ -18116,23 +18168,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         }
       ]
     },
@@ -18406,23 +18458,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'elle attaque des unités dont la plupart des figurines ont Défense 5+ à Défense 6+, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité dont la plupart des figurines ont une Défense de 4+ à 6+, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'elle attaque des unités dont la plupart des figurines ont Défense 5+ à Défense 6+, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité dont la plupart des figurines ont une Défense de 4+ à 6+, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'elle attaque des unités dont la plupart des figurines ont Défense 5+ à Défense 6+, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité dont la plupart des figurines ont une Défense de 4+ à 6+, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'elle attaque des unités dont la plupart des figurines ont Défense 5+ à Défense 6+, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité dont la plupart des figurines ont une Défense de 4+ à 6+, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'elle attaque des unités dont la plupart des figurines ont Défense 5+ à Défense 6+, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité dont la plupart des figurines ont une Défense de 4+ à 6+, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         }
       ]
     },
@@ -18584,15 +18636,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "En mêlée, lancez un dé et appliquez un effet à toutes les figurines dotées de cette règle: sur un résultat de 1 à 3, elles obtiennent <key>PA</key>(1), et sur un résultat de 4 à 6, elles obtiennent +1 aux jets d'attaque."
+          "text": "En mêlée, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         },
         {
           "system": "GFF",
-          "text": "En mêlée, lancez un dé et appliquez un effet à toutes les figurines dotées de cette règle: sur un résultat de 1 à 3, elles obtiennent <key>PA</key>(1), et sur un résultat de 4 à 6, elles obtiennent +1 aux jets d'attaque."
+          "text": "En mêlée, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         },
         {
           "system": "AOFR",
-          "text": "En mêlée, lancez un dé et appliquez un effet à toutes les figurines dotées de cette règle: sur un résultat de 1 à 3, elles obtiennent <key>PA</key>(1), et sur un résultat de 4 à 6, elles obtiennent +1 aux jets d'attaque."
+          "text": "En mêlée, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         }
       ]
     },
@@ -18614,15 +18666,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "Lors d'une attaque, lancez un dé et appliquez un effet à toutes les figurines dotées de cette règle : sur un résultat de 1 à 3, elles obtiennent <key>PA</key>(1), et sur un résultat de 4 à 6, elles obtiennent +1 aux jets d'attaque."
+          "text": "Lors d'une attaque, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         },
         {
           "system": "GFF",
-          "text": "Lors d'une attaque, lancez un dé et appliquez un effet à toutes les figurines dotées de cette règle : sur un résultat de 1 à 3, elles obtiennent <key>PA</key>(1), et sur un résultat de 4 à 6, elles obtiennent +1 aux jets d'attaque."
+          "text": "Lors d'une attaque, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         },
         {
           "system": "AOFR",
-          "text": "Lors d'une attaque, lancez un dé et appliquez un effet à toutes les figurines dotées de cette règle : sur un résultat de 1 à 3, elles obtiennent <key>PA</key>(1), et sur un résultat de 4 à 6, elles obtiennent +1 aux jets d'attaque."
+          "text": "Lors d'une attaque, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         }
       ]
     },
@@ -18789,15 +18841,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         }
       ]
     },
@@ -19194,15 +19246,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "Lors d'un tir, lancez un de et appliquez un effet a tous les modeles avec cette règle : sur 1-3 ils gagnent <key>AP</key>(+1), et sur 4-6 ils gagnent +1 pour toucher a la place."
+          "text": "Lors d'un tir, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         },
         {
           "system": "GFF",
-          "text": "Lors d'un tir, lancez un de et appliquez un effet a tous les modeles avec cette règle : sur 1-3 ils gagnent <key>AP</key>(+1), et sur 4-6 ils gagnent +1 pour toucher a la place."
+          "text": "Lors d'un tir, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         },
         {
           "system": "AOFR",
-          "text": "Lors d'un tir, lancez un de et appliquez un effet a tous les modeles avec cette règle : sur 1-3 ils gagnent <key>AP</key>(+1), et sur 4-6 ils gagnent +1 pour toucher a la place."
+          "text": "Lors d'un tir, lancez un dé et appliquez un effet à toutes les figurines possédant cette règle : sur 1-3, leurs armes gagnent PA (+1), et sur 4-6, elles obtiennent +1 aux jets de touche à la place."
         }
       ]
     },
@@ -20341,15 +20393,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsqu’elle tire sur des ennemis à plus de 9\" de distance, cette figurine obtient +1 aux jets de touche."
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu’elle tire sur des ennemis à plus de 9\" de distance, cette figurine obtient +1 aux jets de touche."
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu’elle tire sur des ennemis à plus de 9\" de distance, cette figurine obtient +1 aux jets de touche."
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -21122,23 +21174,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         }
       ]
     },
@@ -22586,23 +22638,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ],
       "specialRule": [
@@ -22738,23 +22790,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour charger, cette unité ennemie obtient une portée de -2\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour charger, cette unité ennemie obtient une portée de -2\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour charger, cette unité ennemie obtient une portée de -2\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour charger, cette unité ennemie obtient une portée de -2\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour charger, cette unité ennemie obtient une portée de -2\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
         }
       ],
       "specialRule": [
@@ -23048,15 +23100,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         }
       ],
       "specialRule": [
@@ -23347,23 +23399,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         }
       ],
       "specialRule": [
@@ -24026,23 +24078,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est prise pour cible par un tir/une charge à plus de 9\"/6\", choisissez un effet: soit l'unité obtient des jets de +1 en Défense, soit les unités ennemies ont -1 aux jets de touche contre elle. Notez que vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est prise pour cible par un tir/une charge à plus de 9\"/6\", choisissez un effet: soit l'unité obtient des jets de +1 en Défense, soit les unités ennemies ont -1 aux jets de touche contre elle. Notez que vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est prise pour cible par un tir/une charge à plus de 9\"/6\", choisissez un effet: soit l'unité obtient des jets de +1 en Défense, soit les unités ennemies ont -1 aux jets de touche contre elle. Notez que vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est prise pour cible par un tir/une charge à plus de 9\"/6\", choisissez un effet: soit l'unité obtient des jets de +1 en Défense, soit les unités ennemies ont -1 aux jets de touche contre elle. Notez que vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est prise pour cible par un tir/une charge à plus de 9\"/6\", choisissez un effet: soit l'unité obtient des jets de +1 en Défense, soit les unités ennemies ont -1 aux jets de touche contre elle. Notez que vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         }
       ],
       "specialRule": [
@@ -24064,23 +24116,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer, cette unité ennemie a une portée de -4\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer, cette unité ennemie a une portée de -4\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer, cette unité ennemie a une portée de -4\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer, cette unité ennemie a une portée de -4\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer, cette unité ennemie a une portée de -4\" jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
         }
       ],
       "specialRule": [
@@ -24168,23 +24220,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         }
       ],
       "specialRule": [
@@ -24429,23 +24481,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         }
       ],
       "specialRule": [
@@ -24597,15 +24649,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ],
       "specialRule": [
@@ -24904,15 +24956,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         }
       ],
       "specialRule": [
@@ -24950,23 +25002,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'elle attaque des unités secouées ou fatiguées, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité Ébranlée ou Fatiguée, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'elle attaque des unités secouées ou fatiguées, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité Ébranlée ou Fatiguée, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'elle attaque des unités secouées ou fatiguées, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité Ébranlée ou Fatiguée, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'elle attaque des unités secouées ou fatiguées, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité Ébranlée ou Fatiguée, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'elle attaque des unités secouées ou fatiguées, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Lors d'une attaque contre une unité Ébranlée ou Fatiguée, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         }
       ],
       "specialRule": [
@@ -25179,23 +25231,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         }
       ],
       "specialRule": [
@@ -25309,15 +25361,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         }
       ],
       "specialRule": [
@@ -25585,23 +25637,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         }
       ],
       "specialRule": [
@@ -26463,7 +26515,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         }
       ]
     },
@@ -26565,11 +26617,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         }
       ]
     },
@@ -26703,7 +26755,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Lorsqu’elle tire sur des ennemis à plus de 9\" de distance, cette figurine obtient +1 aux jets de touche."
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -26745,11 +26797,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         }
       ]
     },
@@ -26847,11 +26899,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -27083,11 +27135,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         }
       ]
     },
@@ -27139,11 +27191,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "Ce modèle et jusqu'à 3 unités alliées choisies avant le début de la partie gagnent <key>Ignore le couvert au tir</key>. Si cette figurine est tuée, les unités choisies déjà déployées perdent cette règle."
+          "text": "Cette figurine et son unité obtiennent Ignore le couvert sur leurs armes lors d'un tir."
         },
         {
           "system": "GFF",
-          "text": "Ce modèle et jusqu'à 3 unités alliées choisies avant le début de la partie gagnent <key>Ignore le couvert au tir</key>. Si cette figurine est tuée, les unités choisies déjà déployées perdent cette règle."
+          "text": "L'unité de cette figurine et jusqu'à 2 unités amies choisies avant le début de la partie obtiennent Ignore le couvert sur leurs armes lors d'un tir. Si cette figurine est tuée, les figurines choisies qui sont déployées perdent cette règle."
         }
       ]
     },
@@ -27153,11 +27205,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "Ce modèle ignore le couvert au tir."
+          "text": "Cette figurine obtient Ignore le couvert sur ses armes lors d'un tir."
         },
         {
           "system": "GFF",
-          "text": "Ce modèle ignore le couvert au tir."
+          "text": "Cette figurine obtient Ignore le couvert sur ses armes lors d'un tir."
         }
       ]
     },
@@ -27167,11 +27219,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "Ce modèle et jusqu'à 3 unités alliées choisies avant le début de la partie gagnent <key>Ignore le couvert au tir</key>. Si ce modèle est tué, les unités choisies déjà déployées perdent cette règle."
+          "text": "Cette figurine et son unité obtiennent Ignore le couvert sur leurs armes lors d'un tir."
         },
         {
           "system": "GFF",
-          "text": "Ce modèle et jusqu'à 3 unités alliées choisies avant le début de la partie gagnent <key>Ignore le couvert au tir</key>. Si ce modèle est tué, les unités choisies déjà déployées perdent cette règle."
+          "text": "L'unité de cette figurine et jusqu'à 2 unités amies choisies avant le début de la partie obtiennent Ignore le couvert sur leurs armes lors d'un tir. Si cette figurine est tuée, les figurines choisies qui sont déployées perdent cette règle."
         }
       ]
     },
@@ -27221,11 +27273,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         }
       ]
     },
@@ -27303,11 +27355,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu’une unité où la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         }
       ]
     },
@@ -27321,11 +27373,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         }
       ]
     },
@@ -27733,7 +27785,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         }
       ]
     },
@@ -27817,23 +27869,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         }
       ]
     },
@@ -27911,7 +27963,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         }
       ]
     },
@@ -27995,11 +28047,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu’elle tire sur des ennemis à plus de 9\" de distance, cette figurine obtient +1 aux jets de touche."
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu’elle tire sur des ennemis à plus de 9\" de distance, cette figurine obtient +1 aux jets de touche."
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -28077,11 +28129,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         }
       ]
     },
@@ -28743,23 +28795,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines ont cette règle est ciblée par une unité ennemie pour tirer/charger, cette unité ennemie a une portée de -4\"/-2\" à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
         }
       ]
     },
@@ -28769,23 +28821,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsqu’une unité où la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu’une unité dans laquelle la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, alors elle est ignorée sur 2+. Si la blessure ne provient pas d'un sort et que l'unité a été tirée/chargée à plus de 9\"/6\", alors elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
         }
       ]
     },
@@ -28821,23 +28873,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -28883,23 +28935,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", ses armes obtiennent PA(+1)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, ses armes gagnent PA (+1)."
         }
       ]
     },
@@ -28927,23 +28979,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", les résultats non modifiés de 1 pour bloquer les coups des armes infligent 1 blessure supplémentaire."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, les résultats non modifiés de 1 aux jets de défense contre les touches de ses armes infligent 1 blessure supplémentaire."
         }
       ]
     },
@@ -28991,7 +29043,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Lorsque cette figurine tire/charge des ennemis à plus de 9\"/6\", le résultat non modifié de 6 pour toucher inflige 1 coup supplémentaire (seul le coup original compte pour un 6 pour les règles spéciales)."
+          "text": "Lorsque cette figurine tire/charge la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
         }
       ]
     },
@@ -29021,7 +29073,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, les unités ennemies qui les tirent/les chargent à plus de 9\"/6\" obtiennent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
         }
       ]
     },
@@ -29101,7 +29153,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent des jets de +1 en Défense lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
         }
       ]
     },
@@ -29131,7 +29183,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         }
       ]
     },
@@ -29213,11 +29265,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Lien de ruche, elles obtiennent toujours +1 aux jets de moral de Lien de ruche (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hive Bond, elles obtiennent toujours +1 aux jets de test de moral grâce à Hive Bond (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Lien de ruche, elles obtiennent toujours +1 aux jets de moral de Lien de ruche (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hive Bond, elles obtiennent toujours +1 aux jets de test de moral grâce à Hive Bond (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -29323,23 +29375,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité ont cette règle, elles obtiennent +1 aux jets de moral lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
         }
       ]
     },
@@ -29349,23 +29401,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Vaillant, elles obtiennent toujours +1 aux jets de moral de Vaillant (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Vaillant, elles obtiennent toujours +1 aux jets de moral de Vaillant (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Vaillant, elles obtiennent toujours +1 aux jets de moral de Vaillant (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Vaillant, elles obtiennent toujours +1 aux jets de moral de Vaillant (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Vaillant, elles obtiennent toujours +1 aux jets de moral de Vaillant (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -29403,23 +29455,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, toutes les figurines avec cette règle dans cette unité obtiennent soit PA(+1) lorsqu'elles attaquent, soit +1 aux jets de touche lorsqu'elles attaquent."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, toutes les figurines avec cette règle dans cette unité obtiennent soit PA(+1) lorsqu'elles attaquent, soit +1 aux jets de touche lorsqu'elles attaquent."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, toutes les figurines avec cette règle dans cette unité obtiennent soit PA(+1) lorsqu'elles attaquent, soit +1 aux jets de touche lorsqu'elles attaquent."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, toutes les figurines avec cette règle dans cette unité obtiennent soit PA(+1) lorsqu'elles attaquent, soit +1 aux jets de touche lorsqu'elles attaquent."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, toutes les figurines avec cette règle dans cette unité obtiennent soit PA(+1) lorsqu'elles attaquent, soit +1 aux jets de touche lorsqu'elles attaquent."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         }
       ]
     },
@@ -29509,11 +29561,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Né de l'Ombre, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Né de l'Ombre (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Darkborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Darkborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Né de l'Ombre, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Né de l'Ombre (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Darkborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Darkborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -29523,23 +29575,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voilé, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voilé (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voilé, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voilé (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voilé, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voilé (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voilé, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voilé (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voilé, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voilé (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -29563,11 +29615,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Né chevalier, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Né chevalier (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Knightborn, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Knightborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Né chevalier, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Né chevalier (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Knightborn, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Knightborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -29577,23 +29629,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Protection mystique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Protection mystique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Protection mystique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Protection mystique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Protection mystique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Protection mystique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Protection mystique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Protection mystique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Protection mystique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Protection mystique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -29617,11 +29669,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Watchborn, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Watchborn (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Watchborn, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Watchborn (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -29631,23 +29683,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "GFF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOF",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOFR",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         },
         {
           "system": "AOFS",
-          "text": "Lorsque cette unité est activée, choisissez un effet: jusqu'à la fin de l'activation, lorsque vous tirez/chargez des ennemis à plus de 9\"/6\", toutes les figurines avec cette règle obtiennent soit PA(+1) soit +1 aux jets de touche."
+          "text": "Lorsque cette unité est activée, choisissez un effet : jusqu'à la fin de l'activation, lorsqu'elles tirent/chargent la cible valide la plus proche, toutes les figurines de cette unité possédant cette règle gagnent soit PA (+1) sur leurs armes, soit +1 aux jets de touche."
         }
       ]
     },
@@ -29657,23 +29709,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Versatile Warrior, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Versatile Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Versatile Warrior, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Versatile Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Versatile Warrior, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Versatile Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Versatile Warrior, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Versatile Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Versatile Warrior, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Versatile Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -29803,11 +29855,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Dévotion, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Dévotion (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Devout, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Devout (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Dévotion, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Dévotion (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Devout, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Devout (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -29851,29 +29903,81 @@ export const commonRules: RulesByLanguage = {
         }
       ]
     },
+    "Brutal Gunner": {
+      "title": "Tireur brutal",
+      "system": "AOFS/AOFR/AOF/GFF/GF",
+      "description": [
+        {
+          "system": "GF",
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
+        },
+        {
+          "system": "GFF",
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
+        },
+        {
+          "system": "AOF",
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
+        },
+        {
+          "system": "AOFR",
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
+        },
+        {
+          "system": "AOFS",
+          "text": "Lorsque cette figurine tire sur la cible valide la plus proche, chaque résultat non modifié de 6 au jet de touche inflige 1 touche supplémentaire (seule la touche d'origine compte comme un 6 pour les règles spéciales)."
+        }
+      ]
+    },
+    "Enhanced Brutal Gunner": {
+      "title": "Tireur brutal amélioré",
+      "system": "AOFS/AOFR/AOF/GFF/GF",
+      "description": [
+        {
+          "system": "GF",
+          "text": "Si cette figurine possède Brutal Gunner, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal Gunner (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
+        },
+        {
+          "system": "GFF",
+          "text": "Si cette figurine possède Brutal Gunner, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal Gunner (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
+        },
+        {
+          "system": "AOF",
+          "text": "Si cette figurine possède Brutal Gunner, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal Gunner (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
+        },
+        {
+          "system": "AOFR",
+          "text": "Si cette figurine possède Brutal Gunner, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal Gunner (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
+        },
+        {
+          "system": "AOFS",
+          "text": "Si cette figurine possède Brutal Gunner, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal Gunner (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
+        }
+      ]
+    },
     "Enhanced Brutal": {
       "title": "Brutal amélioré",
       "system": "AOFS/AOFR/AOF/GFF/GF",
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Brutal, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Brutal (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Brutal, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Brutal, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Brutal (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Brutal, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Brutal, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Brutal (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Brutal, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Brutal, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Brutal (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Brutal, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Brutal, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Brutal (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Brutal, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Brutal (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -30011,11 +30115,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Viseur de ciblage, elle obtient toujours +1 aux jets de touche de Viseur de ciblage (au lieu de seulement lorsqu'elle tire à plus de 9\" de distance)."
+          "text": "Si cette figurine possède Targeting Visor, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Targeting Visor (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Viseur de ciblage, elle obtient toujours +1 aux jets de touche de Viseur de ciblage (au lieu de seulement lorsqu'elle tire à plus de 9\" de distance)."
+          "text": "Si cette figurine possède Targeting Visor, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Targeting Visor (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
         }
       ]
     },
@@ -30195,23 +30299,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des modèles de cette unité ont Coriace, ils obtiennent toujours des rouleaux +1 en Défense de Coriace (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des modèles de cette unité ont Coriace, ils obtiennent toujours des rouleaux +1 en Défense de Coriace (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des modèles de cette unité ont Coriace, ils obtiennent toujours des rouleaux +1 en Défense de Coriace (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des modèles de cette unité ont Coriace, ils obtiennent toujours des rouleaux +1 en Défense de Coriace (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des modèles de cette unité ont Coriace, ils obtiennent toujours des rouleaux +1 en Défense de Coriace (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -30261,23 +30365,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des modèles de cette unité ont Protégé, ils obtiennent toujours des rouleaux +1 en Défense de Protégé (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des modèles de cette unité ont Protégé, ils obtiennent toujours des rouleaux +1 en Défense de Protégé (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des modèles de cette unité ont Protégé, ils obtiennent toujours des rouleaux +1 en Défense de Protégé (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des modèles de cette unité ont Protégé, ils obtiennent toujours des rouleaux +1 en Défense de Protégé (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des modèles de cette unité ont Protégé, ils obtiennent toujours des rouleaux +1 en Défense de Protégé (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -30503,23 +30607,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si ce modèle possède Lie au Chaos, il obtient toujours PA(+1) de Lie au Chaos (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Havocbound, elle gagne toujours PA (+1) grâce à Havocbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si ce modèle possède Lie au Chaos, il obtient toujours PA(+1) de Lie au Chaos (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Havocbound, elle gagne toujours PA (+1) grâce à Havocbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si ce modèle possède Lie au Chaos, il obtient toujours PA(+1) de Lie au Chaos (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Havocbound, elle gagne toujours PA (+1) grâce à Havocbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si ce modèle possède Lie au Chaos, il obtient toujours PA(+1) de Lie au Chaos (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Havocbound, elle gagne toujours PA (+1) grâce à Havocbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si ce modèle possède Lie au Chaos, il obtient toujours PA(+1) de Lie au Chaos (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Havocbound, elle gagne toujours PA (+1) grâce à Havocbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -30529,23 +30633,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si ce modèle possède Guerrier perforant, il obtient toujours PA(+1) de Guerrier perforant (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Piercing Warrior, elle gagne toujours PA (+1) grâce à Piercing Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si ce modèle possède Guerrier perforant, il obtient toujours PA(+1) de Guerrier perforant (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Piercing Warrior, elle gagne toujours PA (+1) grâce à Piercing Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si ce modèle possède Guerrier perforant, il obtient toujours PA(+1) de Guerrier perforant (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Piercing Warrior, elle gagne toujours PA (+1) grâce à Piercing Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si ce modèle possède Guerrier perforant, il obtient toujours PA(+1) de Guerrier perforant (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Piercing Warrior, elle gagne toujours PA (+1) grâce à Piercing Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si ce modèle possède Guerrier perforant, il obtient toujours PA(+1) de Guerrier perforant (au lieu de seulement lorsque vous tirez/chargez des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Piercing Warrior, elle gagne toujours PA (+1) grâce à Piercing Warrior (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -30607,23 +30711,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Lie au Changement, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Lie au Changement (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Lie au Changement, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Lie au Changement (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Lie au Changement, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Lie au Changement (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Lie au Changement, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Lie au Changement (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Lie au Changement, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Lie au Changement (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -30633,23 +30737,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Projection, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Projection (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Projection, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Projection (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Projection, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Projection (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Projection, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Projection (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Projection, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Projection (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -30711,23 +30815,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Ignore Régénération, et lors de l'attaque d'unités dont la plupart des figurines ont Coriace(3) ou supérieur, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Ignore Régénération et, lors d'une attaque contre une unité dont la plupart des figurines ont Coriace (3) ou plus, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "GFF",
-          "text": "Ignore Régénération, et lors de l'attaque d'unités dont la plupart des figurines ont Coriace(9) ou supérieur, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Ignore Régénération et, lors d'une attaque contre une unité dont la plupart des figurines ont Coriace (9) ou plus, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOF",
-          "text": "Ignore Régénération, et lors de l'attaque d'unités dont la plupart des figurines ont Coriace(3) ou supérieur, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Ignore Régénération et, lors d'une attaque contre une unité dont la plupart des figurines ont Coriace (3) ou plus, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOFR",
-          "text": "Ignore Régénération, et lors de l'attaque d'unités dont la plupart des figurines ont Coriace(3) ou supérieur, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Ignore Régénération et, lors d'une attaque contre une unité dont la plupart des figurines ont Coriace (3) ou plus, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         },
         {
           "system": "AOFS",
-          "text": "Ignore Régénération, et lors de l'attaque d'unités dont la plupart des figurines ont Coriace(9) ou supérieur, la cible doit relancer les résultats Défense non modifiés réussis de 5-6."
+          "text": "Ignore Régénération et, lors d'une attaque contre une unité dont la plupart des figurines ont Coriace (9) ou plus, la cible doit relancer les résultats non modifiés de 4 à 6 réussis aux jets de Défense."
         }
       ]
     },
@@ -30867,23 +30971,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Guerrier-né, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Guerrier-né (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Warbound, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Warbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Guerrier-né, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Guerrier-né (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Warbound, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Warbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Guerrier-né, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Guerrier-né (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Warbound, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Warbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Guerrier-né, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Guerrier-né (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Warbound, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Warbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Guerrier-né, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Guerrier-né (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Warbound, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Warbound (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -30893,23 +30997,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Violent (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Violent (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Violent (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Violent (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Violent (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Violent (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Violent (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Violent (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Violent (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Violent, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Violent (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -31049,23 +31153,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Tenir la Ligne, elles obtiennent toujours +1 aux jets de moral de Tenir la Ligne (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Tenir la Ligne, elles obtiennent toujours +1 aux jets de moral de Tenir la Ligne (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Tenir la Ligne, elles obtiennent toujours +1 aux jets de moral de Tenir la Ligne (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Tenir la Ligne, elles obtiennent toujours +1 aux jets de moral de Tenir la Ligne (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Tenir la Ligne, elles obtiennent toujours +1 aux jets de moral de Tenir la Ligne (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -31115,11 +31219,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Infecté, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Infecté (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Infected, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Infected (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Infecté, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Infecté (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Infected, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Infected (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -31189,11 +31293,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Brouillard-machine, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Brouillard-machine (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Machine-Fog, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Machine-Fog (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Brouillard-machine, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Brouillard-machine (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Machine-Fog, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Machine-Fog (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -31217,23 +31321,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si cette figurine possède Ferocite, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Ferocite (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Ferocious, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Ferocious (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Ferocite, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Ferocite (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Ferocious, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Ferocious (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Ferocite, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Ferocite (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Ferocious, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Ferocious (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Ferocite, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Ferocite (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Ferocious, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Ferocious (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Ferocite, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Ferocite (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Ferocious, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Ferocious (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -31569,23 +31673,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Origine Ombreuse, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Origine Ombreuse (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Origine Ombreuse, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Origine Ombreuse (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Origine Ombreuse, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Origine Ombreuse (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent un Origine Ombreuse, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Origine Ombreuse (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent un Origine Ombreuse, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Origine Ombreuse (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -31677,7 +31781,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Chasseur des Badlands, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Chasseur des Badlands (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Badlands Hunter, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Badlands Hunter (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -31697,7 +31801,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Berserker, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Berserker (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Berserker, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Berserker (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -31745,7 +31849,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si cette figurine possède Yeux cybernétiques, elle obtient toujours +1 aux jets de touche de Yeux cybernétiques (au lieu de seulement lorsqu'elle tire à plus de 9\" de distance)."
+          "text": "Si cette figurine possède Cyber-Eyes, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Cyber-Eyes (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
         }
       ]
     },
@@ -31805,7 +31909,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Agent de l'ombre, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Agent de l'ombre (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadow Operative, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadow Operative (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -31825,7 +31929,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si la plupart des modèles de cette unité ont Équipement de sécurité, ils obtiennent toujours des rouleaux +1 en Défense de Équipement de sécurité (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Safety Gear, elles obtiennent toujours +1 aux jets de Défense grâce à Safety Gear (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -32039,15 +32143,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Vinci Tech, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Vinci Tech (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Vinci Tech, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Vinci Tech (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Vinci Tech, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Vinci Tech (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -32111,15 +32215,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Esprit empyréen, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Esprit empyréen (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Esprit empyréen, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Esprit empyréen (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Esprit empyréen, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Esprit empyréen (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -32147,15 +32251,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Chanceux, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Chanceux (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Lucky, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Lucky (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Chanceux, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Chanceux (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Lucky, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Lucky (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Chanceux, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Chanceux (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Lucky, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Lucky (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -32201,15 +32305,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Benediction Angelique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Benediction Angelique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Benediction Angelique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Benediction Angelique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Benediction Angelique, elles ignorent toujours les blessures tirées/chargées sur les jets de 6+ de Benediction Angelique (au lieu de seulement lorsqu'elles sont prises pour cible par un tir/une charge à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -32291,15 +32395,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Destructeur, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Destructeur (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Destroyer, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Destroyer (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Destructeur, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Destructeur (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Destroyer, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Destroyer (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Destructeur, les ennemis subissent toujours des blessures sur des résultats non modifiés de 1 pour bloquer de Destructeur (au lieu de seulement lorsqu'ils tirent/chargent sur des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Destroyer, les ennemis subissent toujours des blessures sur les résultats non modifiés de 1 aux jets de défense grâce à Destroyer (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -32381,15 +32485,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si cette figurine possède Boucanier, elle obtient toujours +1 aux jets de touche de Boucanier (au lieu de seulement lorsqu'elle tire à plus de 9\" de distance)."
+          "text": "Si cette figurine possède Buccaneer, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Buccaneer (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
         },
         {
           "system": "AOFR",
-          "text": "Si cette figurine possède Boucanier, elle obtient toujours +1 aux jets de touche de Boucanier (au lieu de seulement lorsqu'elle tire à plus de 9\" de distance)."
+          "text": "Si cette figurine possède Buccaneer, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Buccaneer (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
         },
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Boucanier, elle obtient toujours +1 aux jets de touche de Boucanier (au lieu de seulement lorsqu'elle tire à plus de 9\" de distance)."
+          "text": "Si cette figurine possède Buccaneer, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Buccaneer (au lieu de seulement lorsqu'elle tire sur la cible valide la plus proche)."
         }
       ]
     },
@@ -32453,15 +32557,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voile sauvage, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voile sauvage (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voile sauvage, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voile sauvage (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent un Voile sauvage, les unités ennemies qui tirent/chargent sur cette unité ont une portée de -8\"/-4\" à un minimum de 6\" de Voile sauvage (au lieu de seulement -4\"/-2\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -32509,7 +32613,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Sauvage, la cible subit toujours des coups sur des résultats de frappe non modifiés de 6 de Sauvage (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Savage, la cible subit toujours des touches sur les résultats non modifiés de 6 aux jets de touche grâce à Savage (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
@@ -32529,7 +32633,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Brume sombre, les ennemis qui les attaquent ont toujours -1 aux jets de touche de Brume sombre (au lieu de seulement lorsqu'ils tirent/chargent à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Gloom-Mist, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Gloom-Mist (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -32579,7 +32683,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des modèles de cette unité ont Tenace, ils obtiennent toujours des rouleaux +1 en Défense de Tenace (au lieu de seulement lorsqu'ils sont tirés/chargés à plus de 9\"/6\")."
+          "text": "Si la plupart des figurines de cette unité possèdent Tenacious, elles obtiennent toujours +1 aux jets de Défense grâce à Tenacious (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
         }
       ]
     },
@@ -32599,7 +32703,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si cette figurine possède Attaque polyvalente, elle obtient toujours soit PA(+1) soit +1 aux jets de touche de Attaque polyvalente (au lieu de seulement lorsqu'elle tire/charge des ennemis à plus de 9\"/6\")."
+          "text": "Si cette figurine possède Exotic Gear, elle gagne toujours soit PA (+1), soit +1 aux jets de touche grâce à Exotic Gear (au lieu de seulement lorsqu'elle tire/charge la cible valide la plus proche)."
         }
       ]
     },
