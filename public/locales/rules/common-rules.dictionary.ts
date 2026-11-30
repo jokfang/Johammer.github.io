@@ -33921,7 +33921,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "AOFR",
           "cost": 1,
-          "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 3 hits with Decimate."
+          "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 2 hits with AP (1) and Decimate."
         }
       ]
     },
@@ -38833,7 +38833,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "GF",
           "cost": 1,
-          "text": "Pick one enemy unit within 18\" in line of sight, which must take a Morale Test. If failed you may move it by up to 6\" in a straight line in any direction. Units may only be moved once per round in this way."
+          "text": "Pick one enemy unit within 18\" in line of sight, which must take a Morale Test. If failed you may move it by up to 6\" in a straight line in any direction. Each unit may only be moved once per round in this way."
         },
         {
           "system": "GFF",
@@ -44179,7 +44179,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "AOFR",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 coups avec Decimation."
+          "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 2 touches avec PA (1) et Décimation."
         }
       ]
     },
@@ -49091,7 +49091,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "GF",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 18\" de ligne de vue, qui doit passer un test de moral. En cas d'échec, vous pouvez la déplacer jusqu'à 6\" en ligne droite dans n'importe quelle direction. Les unités ne peuvent être déplacées de cette manière qu'une fois par tour."
+          "text": "Choisissez une unité ennemie à moins de 18\" de ligne de vue, qui doit passer un test de moral. En cas d'échec, vous pouvez la déplacer jusqu'à 6\" en ligne droite dans n'importe quelle direction. Chaque unité ne peut être déplacée de cette manière qu'une fois par tour."
         },
         {
           "system": "GFF",

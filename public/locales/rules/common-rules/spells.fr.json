@@ -1198,7 +1198,7 @@
       {
         "system": "AOFR",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 coups avec Decimation."
+        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 2 touches avec PA (1) et Décimation."
       }
     ]
   },
@@ -6110,7 +6110,7 @@
       {
         "system": "GF",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 18\" de ligne de vue, qui doit passer un test de moral. En cas d'échec, vous pouvez la déplacer jusqu'à 6\" en ligne droite dans n'importe quelle direction. Les unités ne peuvent être déplacées de cette manière qu'une fois par tour."
+        "text": "Choisissez une unité ennemie à moins de 18\" de ligne de vue, qui doit passer un test de moral. En cas d'échec, vous pouvez la déplacer jusqu'à 6\" en ligne droite dans n'importe quelle direction. Chaque unité ne peut être déplacée de cette manière qu'une fois par tour."
       },
       {
         "system": "GFF",

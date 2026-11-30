@@ -133,6 +133,23 @@ describe("common-rules-api", () => {
     );
     expect(spells.en["Deceleration Rune"].description[0].cost).toBe(1);
 
+    const deepHypnosis = pickTranslationDescription(
+      spells.en["Deep Hypnosis"].description,
+      "GF"
+    );
+    expect(deepHypnosis?.text).toContain(
+      "Each unit may only be moved once per round in this way."
+    );
+
+    const aofrSpells = getCommonSpellsDictionary("AOFR");
+    const rapidPutrefaction = pickTranslationDescription(
+      aofrSpells.en["Rapid Putrefaction"].description,
+      "AOFR"
+    );
+    expect(rapidPutrefaction?.text).toContain(
+      "takes 2 hits with AP (1) and Decimate."
+    );
+
     const battleBrothersAmmo = pickTranslationDescription(
       spells.en["Blessed Ammo"].description,
       "GF",
