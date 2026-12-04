@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
 import {
   fetchCommonRulesDictionary,
+  fetchCommonWeaponsDictionary,
   getFactionData,
   getCommonRuleTranslations,
   getCommonRulesDictionary,
   getCommonSpellTranslations,
   getCommonSpellsDictionary,
+  getCommonWeaponTranslations,
+  getCommonWeaponsDictionary,
   pickTranslationDescription,
 } from "../src/services/common-rules-api";
 
@@ -20,6 +23,18 @@ describe("common-rules-api", () => {
     expect(getCommonRuleTranslations("fr-FR")).toBe(rules.fr);
     expect(getCommonSpellTranslations("es-ES")).toBe(spells.en);
     await expect(fetchCommonRulesDictionary()).resolves.toBe(rules);
+  });
+
+  it("returns weapon names with language fallback", async () => {
+    const weapons = getCommonWeaponsDictionary();
+
+    expect(Object.keys(weapons.en)).toHaveLength(2240);
+    expect(weapons.en["Acid Launcher"].title).toBe("Acid Launcher");
+    expect(weapons.fr["Acid Launcher"].title).toBe("Lanceur d'Acide");
+    expect(weapons.fr["Hit & Run Fighter"].title).toBe("Combattant Éclair");
+    expect(getCommonWeaponTranslations("fr-FR")).toBe(weapons.fr);
+    expect(getCommonWeaponTranslations("es-ES")).toBe(weapons.en);
+    await expect(fetchCommonWeaponsDictionary()).resolves.toBe(weapons);
   });
 
   it("includes the core 3.6.0 special rules", () => {

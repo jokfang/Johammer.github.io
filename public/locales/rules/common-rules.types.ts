@@ -72,6 +72,14 @@ export type FactionData = {
   backgroundStory: string;
 };
 
+export type WeaponTranslationEntry = {
+  title: string;
+};
+
 export type RulesByLanguage = Record<string, Record<string, RuleTranslationEntry>>;
 export type SpellsByLanguage = Record<string, Record<string, SpellTranslationEntry>>;
 export type FactionDataByLanguage = Record<string, FactionData[]>;
+export type WeaponsByLanguage = Record<
+  string,
+  Record<string, WeaponTranslationEntry>
+>;

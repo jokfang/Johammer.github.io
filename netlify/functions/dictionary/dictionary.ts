@@ -2,6 +2,7 @@ import { Handler } from "@netlify/functions";
 import {
   getVersionedCommonRulesDictionary,
   getVersionedCommonSpellsDictionary,
+  getVersionedCommonWeaponsDictionary,
   getVersionedFactionData,
   isDictionaryVersionSupported,
 } from "../shared/versioned-dictionary";
@@ -30,6 +31,7 @@ export const handler: Handler = async (event) => {
   return jsonResponse(200, {
     commonRules: getVersionedCommonRulesDictionary(system, version),
     commonSpells: getVersionedCommonSpellsDictionary(system, version),
+    commonWeapons: getVersionedCommonWeaponsDictionary(version),
     factionData: getVersionedFactionData(system, version),
   });
 };

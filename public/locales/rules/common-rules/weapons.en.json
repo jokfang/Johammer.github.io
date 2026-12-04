@@ -1,0 +1,6722 @@
+{
+  "2x Daemon Hammer": {
+    "title": "2x Daemon Hammer"
+  },
+  "Abyssal Beast": {
+    "title": "Abyssal Beast"
+  },
+  "Accelerator Drone": {
+    "title": "Accelerator Drone"
+  },
+  "Acid Launcher": {
+    "title": "Acid Launcher"
+  },
+  "Acid Launcher Array": {
+    "title": "Acid Launcher Array"
+  },
+  "Acid Maw": {
+    "title": "Acid Maw"
+  },
+  "Acid-Spine Launcher": {
+    "title": "Acid-Spine Launcher"
+  },
+  "Acid-Spine Shooter": {
+    "title": "Acid-Spine Shooter"
+  },
+  "Acidic Claws": {
+    "title": "Acidic Claws"
+  },
+  "Adrenaline Fueled": {
+    "title": "Adrenaline Fueled"
+  },
+  "Advanced Jet Thrusters": {
+    "title": "Advanced Jet Thrusters"
+  },
+  "Aerea Guard": {
+    "title": "Aerea Guard"
+  },
+  "Aerial Horror": {
+    "title": "Aerial Horror"
+  },
+  "Airdrop Jetpack": {
+    "title": "Airdrop Jetpack"
+  },
+  "Airdrop Thrusters": {
+    "title": "Airdrop Thrusters"
+  },
+  "Ambush Aura": {
+    "title": "Ambush Aura"
+  },
+  "Ambush Beacon": {
+    "title": "Ambush Beacon"
+  },
+  "Ambush Re-Deployment": {
+    "title": "Ambush Re-Deployment"
+  },
+  "Ambushing Piercing Shot": {
+    "title": "Ambushing Piercing Shot"
+  },
+  "Amelioration d'incantation": {
+    "title": "Amelioration d'incantation"
+  },
+  "Ancient Breath": {
+    "title": "Ancient Breath"
+  },
+  "Angelic Aura": {
+    "title": "Angelic Aura"
+  },
+  "Angelic High Sister": {
+    "title": "Angelic High Sister"
+  },
+  "Animate Esprit": {
+    "title": "Animate Esprit"
+  },
+  "Annihilator Cannon": {
+    "title": "Annihilator Cannon"
+  },
+  "Annihilator Lord": {
+    "title": "Annihilator Lord"
+  },
+  "Annihilators": {
+    "title": "Annihilators"
+  },
+  "Anti-Matter Cannon": {
+    "title": "Anti-Matter Cannon"
+  },
+  "Anti-Matter Pistol": {
+    "title": "Anti-Matter Pistol"
+  },
+  "Anti-Matter Rifle": {
+    "title": "Anti-Matter Rifle"
+  },
+  "Anti-Matter-Mod": {
+    "title": "Anti-Matter-Mod"
+  },
+  "Anti-Matter-Sniper Carbine": {
+    "title": "Anti-Matter-Sniper Carbine"
+  },
+  "Anti-Sorcerer Collar": {
+    "title": "Anti-Sorcerer Collar"
+  },
+  "Anti-Tank Cannon": {
+    "title": "Anti-Tank Cannon"
+  },
+  "Apex Killer": {
+    "title": "Apex Killer"
+  },
+  "Arc-Charger Cannon": {
+    "title": "Arc-Charger Cannon"
+  },
+  "Arc-Charger Pistol": {
+    "title": "Arc-Charger Pistol"
+  },
+  "Arc-Charger Rifle": {
+    "title": "Arc-Charger Rifle"
+  },
+  "Arc-Charger-Mod": {
+    "title": "Arc-Charger-Mod"
+  },
+  "Arcane Blast": {
+    "title": "Arcane Blast"
+  },
+  "Arcane Spear": {
+    "title": "Arcane Spear"
+  },
+  "Archivist": {
+    "title": "Archivist"
+  },
+  "Archivist Staff": {
+    "title": "Archivist Staff"
+  },
+  "Arm-Baton": {
+    "title": "Arm-Baton"
+  },
+  "Arm-Blade": {
+    "title": "Arm-Blade"
+  },
+  "Arm-Bow": {
+    "title": "Arm-Bow"
+  },
+  "Arm-Crossbow": {
+    "title": "Arm-Crossbow"
+  },
+  "Arm-Mounted Cyclic Rifle": {
+    "title": "Arm-Mounted Cyclic Rifle"
+  },
+  "Arm-Mounted Lance-Grenades": {
+    "title": "Arm-Mounted Lance-Grenades"
+  },
+  "Arm-Spike": {
+    "title": "Arm-Spike"
+  },
+  "Arm-Whip": {
+    "title": "Arm-Whip"
+  },
+  "Army Standard Bearer": {
+    "title": "Army Standard Bearer"
+  },
+  "Artificer Bombs": {
+    "title": "Artificer Bombs"
+  },
+  "Artillery Great Beast": {
+    "title": "Artillery Great Beast"
+  },
+  "Ascended Fiend": {
+    "title": "Ascended Fiend"
+  },
+  "Ascended Harbinger of Change": {
+    "title": "Ascended Harbinger of Change"
+  },
+  "Ascended Harbinger of Lust": {
+    "title": "Ascended Harbinger of Lust"
+  },
+  "Ascended Harbinger of Plague": {
+    "title": "Ascended Harbinger of Plague"
+  },
+  "Ascended Harbinger of War": {
+    "title": "Ascended Harbinger of War"
+  },
+  "Asphyxiating Fog": {
+    "title": "Asphyxiating Fog"
+  },
+  "Assault Acid Cannon": {
+    "title": "Assault Acid Cannon"
+  },
+  "Assault Beast": {
+    "title": "Assault Beast"
+  },
+  "Assault Bike": {
+    "title": "Assault Bike"
+  },
+  "Assault Bike-Rifle": {
+    "title": "Assault Bike-Rifle"
+  },
+  "Assault Blessed Lance-Flammes": {
+    "title": "Assault Blessed Lance-Flammes"
+  },
+  "Assault Brood": {
+    "title": "Assault Brood"
+  },
+  "Assault Brothers": {
+    "title": "Assault Brothers"
+  },
+  "Assault Bug-Spewer Cannon": {
+    "title": "Assault Bug-Spewer Cannon"
+  },
+  "Assault Burst Cyclic Rifle": {
+    "title": "Assault Burst Cyclic Rifle"
+  },
+  "Assault Config": {
+    "title": "Assault Config"
+  },
+  "Assault Cyclic Rifle": {
+    "title": "Assault Cyclic Rifle"
+  },
+  "Assault Flamer": {
+    "title": "Assault Flamer"
+  },
+  "Assault Fragment Bike-Rifle": {
+    "title": "Assault Fragment Bike-Rifle"
+  },
+  "Assault Fragment Cannon": {
+    "title": "Assault Fragment Cannon"
+  },
+  "Assault Fusion Rifle": {
+    "title": "Assault Fusion Rifle"
+  },
+  "Assault Grenade Launcher": {
+    "title": "Assault Grenade Launcher"
+  },
+  "Assault Grunts": {
+    "title": "Assault Grunts"
+  },
+  "Assault Harpoon Launcher": {
+    "title": "Assault Harpoon Launcher"
+  },
+  "Assault Heavy Bike-Rifle": {
+    "title": "Assault Heavy Bike-Rifle"
+  },
+  "Assault Heavy Flamer": {
+    "title": "Assault Heavy Flamer"
+  },
+  "Assault Heavy Ravager Cannon": {
+    "title": "Assault Heavy Ravager Cannon"
+  },
+  "Assault Hook-Claw Launcher": {
+    "title": "Assault Hook-Claw Launcher"
+  },
+  "Assault Jetbike": {
+    "title": "Assault Jetbike"
+  },
+  "Assault Lance Launcher": {
+    "title": "Assault Lance Launcher"
+  },
+  "Assault Photon Array": {
+    "title": "Assault Photon Array"
+  },
+  "Assault Plasma Rifle": {
+    "title": "Assault Plasma Rifle"
+  },
+  "Assault Radium Cannon": {
+    "title": "Assault Radium Cannon"
+  },
+  "Assault Rider": {
+    "title": "Assault Rider"
+  },
+  "Assault Ripper Cannon": {
+    "title": "Assault Ripper Cannon"
+  },
+  "Assault Shredder Cannon": {
+    "title": "Assault Shredder Cannon"
+  },
+  "Assault Sisters": {
+    "title": "Assault Sisters"
+  },
+  "Assault Suit-Fuser": {
+    "title": "Assault Suit-Fuser"
+  },
+  "Assault Suit-Gun": {
+    "title": "Assault Suit-Gun"
+  },
+  "Assault Suit-Helixes": {
+    "title": "Assault Suit-Helixes"
+  },
+  "Assault Suit-Hypersonics": {
+    "title": "Assault Suit-Hypersonics"
+  },
+  "Assault Suit-Lance-Flammes": {
+    "title": "Assault Suit-Lance-Flammes"
+  },
+  "Assault Suit-Missiles": {
+    "title": "Assault Suit-Missiles"
+  },
+  "Assault Suit-Mortars": {
+    "title": "Assault Suit-Mortars"
+  },
+  "Assault Suit-Plasma": {
+    "title": "Assault Suit-Plasma"
+  },
+  "Assault Suit-Shredder": {
+    "title": "Assault Suit-Shredder"
+  },
+  "Assault Trench Machineguns": {
+    "title": "Assault Trench Machineguns"
+  },
+  "Assault Walker": {
+    "title": "Assault Walker"
+  },
+  "Assaut Moto-Fusil": {
+    "title": "Assaut Moto-Fusil"
+  },
+  "Assaut Trench Machineguns": {
+    "title": "Assaut Trench Machineguns"
+  },
+  "Astral Serpent": {
+    "title": "Astral Serpent"
+  },
+  "Astral Storm": {
+    "title": "Astral Storm"
+  },
+  "Atom Pistol": {
+    "title": "Atom Pistol"
+  },
+  "Atom-Warper Cannon": {
+    "title": "Atom-Warper Cannon"
+  },
+  "Atomizer Beams": {
+    "title": "Atomizer Beams"
+  },
+  "Atomizer Sword": {
+    "title": "Atomizer Sword"
+  },
+  "Attack Speeder": {
+    "title": "Attack Speeder"
+  },
+  "Attack Vehicle": {
+    "title": "Attack Vehicle"
+  },
+  "Aura of Fury": {
+    "title": "Aura of Fury"
+  },
+  "Aura of Heroism": {
+    "title": "Aura of Heroism"
+  },
+  "Aura of Pain": {
+    "title": "Aura of Pain"
+  },
+  "Automa Brutes": {
+    "title": "Automa Brutes"
+  },
+  "Automa Drones": {
+    "title": "Automa Drones"
+  },
+  "Automa Guard": {
+    "title": "Automa Guard"
+  },
+  "Automa Helper": {
+    "title": "Automa Helper"
+  },
+  "Automa Pet": {
+    "title": "Automa Pet"
+  },
+  "Automa Pigeon-Bombs": {
+    "title": "Automa Pigeon-Bombs"
+  },
+  "Automa Sword": {
+    "title": "Automa Sword"
+  },
+  "Automa-Boar": {
+    "title": "Automa-Boar"
+  },
+  "Automa-Horse": {
+    "title": "Automa-Horse"
+  },
+  "Avant-garde Config": {
+    "title": "Avant-garde Config"
+  },
+  "Avant-garde Sisters": {
+    "title": "Avant-garde Sisters"
+  },
+  "Avant-garde Snipers": {
+    "title": "Avant-garde Snipers"
+  },
+  "Avatar of Change": {
+    "title": "Avatar of Change"
+  },
+  "Avatar of Lust": {
+    "title": "Avatar of Lust"
+  },
+  "Avatar of Plague": {
+    "title": "Avatar of Plague"
+  },
+  "Avatar of War": {
+    "title": "Avatar of War"
+  },
+  "Axe Tail": {
+    "title": "Axe Tail"
+  },
+  "Bane in Melee Aura": {
+    "title": "Bane in Melee Aura"
+  },
+  "Bane when Shooting": {
+    "title": "Bane when Shooting"
+  },
+  "Banner": {
+    "title": "Banner"
+  },
+  "Banner of Change": {
+    "title": "Banner of Change"
+  },
+  "Banner of Lust": {
+    "title": "Banner of Lust"
+  },
+  "Banner of Plague": {
+    "title": "Banner of Plague"
+  },
+  "Banner of War": {
+    "title": "Banner of War"
+  },
+  "Barb Net Catapult": {
+    "title": "Barb Net Catapult"
+  },
+  "Barb Net Launcher": {
+    "title": "Barb Net Launcher"
+  },
+  "Barb Net-Catcher": {
+    "title": "Barb Net-Catcher"
+  },
+  "Barb-Arrow Longbow": {
+    "title": "Barb-Arrow Longbow"
+  },
+  "Barb-Arrow Shortbow": {
+    "title": "Barb-Arrow Shortbow"
+  },
+  "Barbarian Champion": {
+    "title": "Barbarian Champion"
+  },
+  "Barbarian Horsemen": {
+    "title": "Barbarian Horsemen"
+  },
+  "Barbarian Hunters": {
+    "title": "Barbarian Hunters"
+  },
+  "Barbarian Raiders": {
+    "title": "Barbarian Raiders"
+  },
+  "Barbed Chains": {
+    "title": "Barbed Chains"
+  },
+  "Barbed Javelin Crew": {
+    "title": "Barbed Javelin Crew"
+  },
+  "Barbed Javelins": {
+    "title": "Barbed Javelins"
+  },
+  "Barbed Javelins, Heavy Trample": {
+    "title": "Barbed Javelins, Heavy Trample"
+  },
+  "Barbed Net": {
+    "title": "Barbed Net"
+  },
+  "Barbed Tendrils": {
+    "title": "Barbed Tendrils"
+  },
+  "Barbed Whip": {
+    "title": "Barbed Whip"
+  },
+  "Bastion Guardian": {
+    "title": "Bastion Guardian"
+  },
+  "Bastion Shade": {
+    "title": "Bastion Shade"
+  },
+  "Bat Clan": {
+    "title": "Bat Clan"
+  },
+  "Battle Aura": {
+    "title": "Battle Aura"
+  },
+  "Battle Brothers": {
+    "title": "Battle Brothers"
+  },
+  "Battle Cannon": {
+    "title": "Battle Cannon"
+  },
+  "Battle Hungry": {
+    "title": "Battle Hungry"
+  },
+  "Battle Mage": {
+    "title": "Battle Mage"
+  },
+  "Battle Master": {
+    "title": "Battle Master"
+  },
+  "Battle Pheromones": {
+    "title": "Battle Pheromones"
+  },
+  "Battle Rifle": {
+    "title": "Battle Rifle"
+  },
+  "Battle Suit": {
+    "title": "Battle Suit"
+  },
+  "Battle Suit Elite": {
+    "title": "Battle Suit Elite"
+  },
+  "Battle Suits": {
+    "title": "Battle Suits"
+  },
+  "Battle Tank": {
+    "title": "Battle Tank"
+  },
+  "Battleborn": {
+    "title": "Battleborn"
+  },
+  "Beast Chariot": {
+    "title": "Beast Chariot"
+  },
+  "Beast Companion": {
+    "title": "Beast Companion"
+  },
+  "Beast Gunners": {
+    "title": "Beast Gunners"
+  },
+  "Beast Lord": {
+    "title": "Beast Lord"
+  },
+  "Beast Master": {
+    "title": "Beast Master"
+  },
+  "Beast Mount": {
+    "title": "Beast Mount"
+  },
+  "Beast Rider": {
+    "title": "Beast Rider"
+  },
+  "Beast Riders": {
+    "title": "Beast Riders"
+  },
+  "Beast Tamer": {
+    "title": "Beast Tamer"
+  },
+  "Beast-Hound Companion": {
+    "title": "Beast-Hound Companion"
+  },
+  "Beautiful Pain": {
+    "title": "Beautiful Pain"
+  },
+  "Big Boss": {
+    "title": "Big Boss"
+  },
+  "Big Game Hunter": {
+    "title": "Big Game Hunter"
+  },
+  "Big-Game Hunter": {
+    "title": "Big-Game Hunter"
+  },
+  "Big-Game Hunters": {
+    "title": "Big-Game Hunters"
+  },
+  "Bike-Rifle": {
+    "title": "Bike-Rifle"
+  },
+  "Biker Fanatics": {
+    "title": "Biker Fanatics"
+  },
+  "Biker Sisters": {
+    "title": "Biker Sisters"
+  },
+  "Bile-Burner": {
+    "title": "Bile-Burner"
+  },
+  "Bio-Flamer": {
+    "title": "Bio-Flamer"
+  },
+  "Bio-Fuser": {
+    "title": "Bio-Fuser"
+  },
+  "Bio-Harpoon Gun": {
+    "title": "Bio-Harpoon Gun"
+  },
+  "Bio-Ravager": {
+    "title": "Bio-Ravager"
+  },
+  "Bio-Seeker": {
+    "title": "Bio-Seeker"
+  },
+  "Bio-Shredder": {
+    "title": "Bio-Shredder"
+  },
+  "Bio-Smoke Guns": {
+    "title": "Bio-Smoke Guns"
+  },
+  "Bio-Smoke Pustules": {
+    "title": "Bio-Smoke Pustules"
+  },
+  "Bio-Spiker": {
+    "title": "Bio-Spiker"
+  },
+  "Bio-Spitter": {
+    "title": "Bio-Spitter"
+  },
+  "Bio-Tech Master": {
+    "title": "Bio-Tech Master"
+  },
+  "Black Bolt": {
+    "title": "Black Bolt"
+  },
+  "Black Guardians": {
+    "title": "Black Guardians"
+  },
+  "Blade Storm": {
+    "title": "Blade Storm"
+  },
+  "Blade Tusks": {
+    "title": "Blade Tusks"
+  },
+  "Blessed Ammo": {
+    "title": "Blessed Ammo"
+  },
+  "Blessed Flame-Fusil": {
+    "title": "Blessed Flame-Fusil"
+  },
+  "Blessed Lance-Flammes": {
+    "title": "Blessed Lance-Flammes"
+  },
+  "Blessed Virus": {
+    "title": "Blessed Virus"
+  },
+  "Blight Staff": {
+    "title": "Blight Staff"
+  },
+  "Blissful Dance": {
+    "title": "Blissful Dance"
+  },
+  "Blood Beast": {
+    "title": "Blood Beast"
+  },
+  "Blood Beast Riders": {
+    "title": "Blood Beast Riders"
+  },
+  "Blood Claws": {
+    "title": "Blood Claws"
+  },
+  "Blood Hounds": {
+    "title": "Blood Hounds"
+  },
+  "Blood Pheromones": {
+    "title": "Blood Pheromones"
+  },
+  "Blood Sword": {
+    "title": "Blood Sword"
+  },
+  "Blood Warriors": {
+    "title": "Blood Warriors"
+  },
+  "Blood Whippers": {
+    "title": "Blood Whippers"
+  },
+  "Bloodthirsty Fighter": {
+    "title": "Bloodthirsty Fighter"
+  },
+  "Blunderbuss": {
+    "title": "Blunderbuss"
+  },
+  "Blunderbuss Crew": {
+    "title": "Blunderbuss Crew"
+  },
+  "Boarding Attack": {
+    "title": "Boarding Attack"
+  },
+  "Bolt Thrower": {
+    "title": "Bolt Thrower"
+  },
+  "Bomber Plane": {
+    "title": "Bomber Plane"
+  },
+  "Bombing Run": {
+    "title": "Bombing Run"
+  },
+  "Bonded Harbinger": {
+    "title": "Bonded Harbinger"
+  },
+  "Bonus de Furtivite": {
+    "title": "Bonus de Furtivite"
+  },
+  "Bonus Etendue": {
+    "title": "Bonus Etendue"
+  },
+  "Bot Claws": {
+    "title": "Bot Claws"
+  },
+  "Bot Fabricator": {
+    "title": "Bot Fabricator"
+  },
+  "Bot Swarms": {
+    "title": "Bot Swarms"
+  },
+  "Bot-Bow": {
+    "title": "Bot-Bow"
+  },
+  "Bot-Sawblades": {
+    "title": "Bot-Sawblades"
+  },
+  "Bounding Advance": {
+    "title": "Bounding Advance"
+  },
+  "Bounty Hunter": {
+    "title": "Bounty Hunter"
+  },
+  "Bow Crew": {
+    "title": "Bow Crew"
+  },
+  "Branch Claws": {
+    "title": "Branch Claws"
+  },
+  "Branch Mace": {
+    "title": "Branch Mace"
+  },
+  "Branch Master": {
+    "title": "Branch Master"
+  },
+  "Branch Spike": {
+    "title": "Branch Spike"
+  },
+  "Breacher Claw": {
+    "title": "Breacher Claw"
+  },
+  "Breath of Change": {
+    "title": "Breath of Change"
+  },
+  "Broken Bottle": {
+    "title": "Broken Bottle"
+  },
+  "Brood Leader": {
+    "title": "Brood Leader"
+  },
+  "Brother Bikers": {
+    "title": "Brother Bikers"
+  },
+  "Brutal Massacre": {
+    "title": "Brutal Massacre"
+  },
+  "Brute Boss": {
+    "title": "Brute Boss"
+  },
+  "Brute Charge": {
+    "title": "Brute Charge"
+  },
+  "Buff Shadowborn": {
+    "title": "Buff Shadowborn"
+  },
+  "Bug-Spewer": {
+    "title": "Bug-Spewer"
+  },
+  "Bug-Spewer Array": {
+    "title": "Bug-Spewer Array"
+  },
+  "Bug-Spewer Bio-Artillery": {
+    "title": "Bug-Spewer Bio-Artillery"
+  },
+  "Bug-Spewer Bio-Mortar": {
+    "title": "Bug-Spewer Bio-Mortar"
+  },
+  "Bug-Spewer Cannon": {
+    "title": "Bug-Spewer Cannon"
+  },
+  "Bull Horns": {
+    "title": "Bull Horns"
+  },
+  "Bull-Avatar": {
+    "title": "Bull-Avatar"
+  },
+  "Bull-Hammer": {
+    "title": "Bull-Hammer"
+  },
+  "Buried Hatred": {
+    "title": "Buried Hatred"
+  },
+  "Burning Titan": {
+    "title": "Burning Titan"
+  },
+  "Burrow Attack": {
+    "title": "Burrow Attack"
+  },
+  "Burrowing Strike": {
+    "title": "Burrowing Strike"
+  },
+  "Burst Battle Rifle": {
+    "title": "Burst Battle Rifle"
+  },
+  "Burst Bio-Ravager": {
+    "title": "Burst Bio-Ravager"
+  },
+  "Burst Bio-Spitter": {
+    "title": "Burst Bio-Spitter"
+  },
+  "Burst Blessed Pistolet Lance-Flammes": {
+    "title": "Burst Blessed Pistolet Lance-Flammes"
+  },
+  "Burst Chem-Pistol": {
+    "title": "Burst Chem-Pistol"
+  },
+  "Burst Cyclic Rifle": {
+    "title": "Burst Cyclic Rifle"
+  },
+  "Burst Fusion Pistol": {
+    "title": "Burst Fusion Pistol"
+  },
+  "Burst Heavy Flamer Pistol": {
+    "title": "Burst Heavy Flamer Pistol"
+  },
+  "Burst Heavy Rifle": {
+    "title": "Burst Heavy Rifle"
+  },
+  "Burst Ion Rifle": {
+    "title": "Burst Ion Rifle"
+  },
+  "Burst Photon Gun": {
+    "title": "Burst Photon Gun"
+  },
+  "Burst Photon Pistol": {
+    "title": "Burst Photon Pistol"
+  },
+  "Burst Photon Rifle": {
+    "title": "Burst Photon Rifle"
+  },
+  "Burst Shotgun": {
+    "title": "Burst Shotgun"
+  },
+  "Burst Transonic Carbine": {
+    "title": "Burst Transonic Carbine"
+  },
+  "Burst Trench Fusil": {
+    "title": "Burst Trench Fusil"
+  },
+  "Burst Trench Rifle": {
+    "title": "Burst Trench Rifle"
+  },
+  "Burst Wrist-Plasma": {
+    "title": "Burst Wrist-Plasma"
+  },
+  "Burst Wrist-Spark": {
+    "title": "Burst Wrist-Spark"
+  },
+  "Butcher Champion": {
+    "title": "Butcher Champion"
+  },
+  "Butcher Shield": {
+    "title": "Butcher Shield"
+  },
+  "Camo Cloak": {
+    "title": "Camo Cloak"
+  },
+  "Camo Cloaks": {
+    "title": "Camo Cloaks"
+  },
+  "Camo Sentry": {
+    "title": "Camo Sentry"
+  },
+  "Camouflage Netting": {
+    "title": "Camouflage Netting"
+  },
+  "Cannon": {
+    "title": "Cannon"
+  },
+  "Cannon Battery": {
+    "title": "Cannon Battery"
+  },
+  "Cannon Wagon": {
+    "title": "Cannon Wagon"
+  },
+  "Canticle Megaphone": {
+    "title": "Canticle Megaphone"
+  },
+  "Captain": {
+    "title": "Captain"
+  },
+  "Carapace Fist": {
+    "title": "Carapace Fist"
+  },
+  "Careful Aim": {
+    "title": "Careful Aim"
+  },
+  "Cargo Space": {
+    "title": "Cargo Space"
+  },
+  "Carrier Titan": {
+    "title": "Carrier Titan"
+  },
+  "Caster": {
+    "title": "Caster"
+  },
+  "Caster Group": {
+    "title": "Caster Group"
+  },
+  "Casting Buff": {
+    "title": "Casting Buff"
+  },
+  "Cave Tribe": {
+    "title": "Cave Tribe"
+  },
+  "Cave-Beast": {
+    "title": "Cave-Beast"
+  },
+  "Celestial Axe": {
+    "title": "Celestial Axe"
+  },
+  "Celestial Bolt Ballista": {
+    "title": "Celestial Bolt Ballista"
+  },
+  "Celestial Descent": {
+    "title": "Celestial Descent"
+  },
+  "Celestial High Sister": {
+    "title": "Celestial High Sister"
+  },
+  "Celestial Warrior Sisters": {
+    "title": "Celestial Warrior Sisters"
+  },
+  "Celestial Wings": {
+    "title": "Celestial Wings"
+  },
+  "Celestine Bell": {
+    "title": "Celestine Bell"
+  },
+  "Censer Flail": {
+    "title": "Censer Flail"
+  },
+  "Centaur": {
+    "title": "Centaur"
+  },
+  "Centaur Boss": {
+    "title": "Centaur Boss"
+  },
+  "Cerebral Trauma": {
+    "title": "Cerebral Trauma"
+  },
+  "Chain-Fist": {
+    "title": "Chain-Fist"
+  },
+  "Chainrend": {
+    "title": "Chainrend"
+  },
+  "Chamane Circle": {
+    "title": "Chamane Circle"
+  },
+  "Chamane Wand": {
+    "title": "Chamane Wand"
+  },
+  "Champion of Change": {
+    "title": "Champion of Change"
+  },
+  "Champion of Lust": {
+    "title": "Champion of Lust"
+  },
+  "Champion of Plague": {
+    "title": "Champion of Plague"
+  },
+  "Champion of War": {
+    "title": "Champion of War"
+  },
+  "Change Acolyte Chanters": {
+    "title": "Change Acolyte Chanters"
+  },
+  "Change Acolytes": {
+    "title": "Change Acolytes"
+  },
+  "Change Adept": {
+    "title": "Change Adept"
+  },
+  "Change Barbarian Champion": {
+    "title": "Change Barbarian Champion"
+  },
+  "Change Barbarian Horsemen": {
+    "title": "Change Barbarian Horsemen"
+  },
+  "Change Barbarian Hunters": {
+    "title": "Change Barbarian Hunters"
+  },
+  "Change Barbarian Raiders": {
+    "title": "Change Barbarian Raiders"
+  },
+  "Change Birdman Champion": {
+    "title": "Change Birdman Champion"
+  },
+  "Change Birdmen": {
+    "title": "Change Birdmen"
+  },
+  "Change Birdmen Disc Riders": {
+    "title": "Change Birdmen Disc Riders"
+  },
+  "Change Boon": {
+    "title": "Change Boon"
+  },
+  "Change Chosen Havoc Master": {
+    "title": "Change Chosen Havoc Master"
+  },
+  "Change Chosen Warriors": {
+    "title": "Change Chosen Warriors"
+  },
+  "Change Favour": {
+    "title": "Change Favour"
+  },
+  "Change Furies": {
+    "title": "Change Furies"
+  },
+  "Change Havoc Chariot": {
+    "title": "Change Havoc Chariot"
+  },
+  "Change Havoc Hounds": {
+    "title": "Change Havoc Hounds"
+  },
+  "Change Havoc Knights": {
+    "title": "Change Havoc Knights"
+  },
+  "Change Havoc Master": {
+    "title": "Change Havoc Master"
+  },
+  "Change Havoc Shrine": {
+    "title": "Change Havoc Shrine"
+  },
+  "Change Hexers": {
+    "title": "Change Hexers"
+  },
+  "Change Horrors": {
+    "title": "Change Horrors"
+  },
+  "Change Mutants": {
+    "title": "Change Mutants"
+  },
+  "Change Soul Spawns": {
+    "title": "Change Soul Spawns"
+  },
+  "Change Warriors": {
+    "title": "Change Warriors"
+  },
+  "Changebound": {
+    "title": "Changebound"
+  },
+  "Changelings": {
+    "title": "Changelings"
+  },
+  "Channeling Horns": {
+    "title": "Channeling Horns"
+  },
+  "Charger Beast": {
+    "title": "Charger Beast"
+  },
+  "Chariot Shock": {
+    "title": "Chariot Shock"
+  },
+  "Chem Sniper Carbine": {
+    "title": "Chem Sniper Carbine"
+  },
+  "Chem-Cannon": {
+    "title": "Chem-Cannon"
+  },
+  "Chem-Pistol": {
+    "title": "Chem-Pistol"
+  },
+  "Chest-Array": {
+    "title": "Chest-Array"
+  },
+  "Chest-Missiles": {
+    "title": "Chest-Missiles"
+  },
+  "Chimera": {
+    "title": "Chimera"
+  },
+  "Chosen Havoc Master": {
+    "title": "Chosen Havoc Master"
+  },
+  "Chosen Warriors": {
+    "title": "Chosen Warriors"
+  },
+  "Chronomancer": {
+    "title": "Chronomancer"
+  },
+  "City Guard": {
+    "title": "City Guard"
+  },
+  "Claw Gauntlet": {
+    "title": "Claw Gauntlet"
+  },
+  "Claws": {
+    "title": "Claws"
+  },
+  "Claysoul": {
+    "title": "Claysoul"
+  },
+  "Claysoul Archers": {
+    "title": "Claysoul Archers"
+  },
+  "Claysoul Grenadiers": {
+    "title": "Claysoul Grenadiers"
+  },
+  "Claysoul Gunners": {
+    "title": "Claysoul Gunners"
+  },
+  "Claysoul Horsemen": {
+    "title": "Claysoul Horsemen"
+  },
+  "Claysoul Levy": {
+    "title": "Claysoul Levy"
+  },
+  "Claysoul Snipers": {
+    "title": "Claysoul Snipers"
+  },
+  "Cleaverfang": {
+    "title": "Cleaverfang"
+  },
+  "Clover Bearer": {
+    "title": "Clover Bearer"
+  },
+  "Coast Guard": {
+    "title": "Coast Guard"
+  },
+  "Coastal Warding": {
+    "title": "Coastal Warding"
+  },
+  "Combat Beast": {
+    "title": "Combat Beast"
+  },
+  "Combat Bike": {
+    "title": "Combat Bike"
+  },
+  "Combat Drills": {
+    "title": "Combat Drills"
+  },
+  "Combat Ecstasy": {
+    "title": "Combat Ecstasy"
+  },
+  "Combat Jetbike": {
+    "title": "Combat Jetbike"
+  },
+  "Combat Mutations": {
+    "title": "Combat Mutations"
+  },
+  "Combat Psychosis": {
+    "title": "Combat Psychosis"
+  },
+  "Combat Shield": {
+    "title": "Combat Shield"
+  },
+  "Combat Shields": {
+    "title": "Combat Shields"
+  },
+  "Combat Snake Master": {
+    "title": "Combat Snake Master"
+  },
+  "Combat Steed": {
+    "title": "Combat Steed"
+  },
+  "Combat Tank": {
+    "title": "Combat Tank"
+  },
+  "Combat Walker": {
+    "title": "Combat Walker"
+  },
+  "Combat Whip": {
+    "title": "Combat Whip"
+  },
+  "Commander": {
+    "title": "Commander"
+  },
+  "Conductor's Dagger": {
+    "title": "Conductor's Dagger"
+  },
+  "Conqueror": {
+    "title": "Conqueror"
+  },
+  "Controller": {
+    "title": "Controller"
+  },
+  "Coordinated Aggression": {
+    "title": "Coordinated Aggression"
+  },
+  "Coordinated Hunt": {
+    "title": "Coordinated Hunt"
+  },
+  "Counter in Melee": {
+    "title": "Counter in Melee"
+  },
+  "Crawler Tank": {
+    "title": "Crawler Tank"
+  },
+  "Crazed Boars": {
+    "title": "Crazed Boars"
+  },
+  "Crazed Pilot": {
+    "title": "Crazed Pilot"
+  },
+  "Crew": {
+    "title": "Crew"
+  },
+  "Crew Attacks": {
+    "title": "Crew Attacks"
+  },
+  "Crossbow Crew": {
+    "title": "Crossbow Crew"
+  },
+  "Crossbow Rider": {
+    "title": "Crossbow Rider"
+  },
+  "Crossing Attack": {
+    "title": "Crossing Attack"
+  },
+  "Crossing Strike": {
+    "title": "Crossing Strike"
+  },
+  "Crushing Legs": {
+    "title": "Crushing Legs"
+  },
+  "Crushing Pressure": {
+    "title": "Crushing Pressure"
+  },
+  "Cumbersome": {
+    "title": "Cumbersome"
+  },
+  "Curse of Change": {
+    "title": "Curse of Change"
+  },
+  "Curse of Lust": {
+    "title": "Curse of Lust"
+  },
+  "Curse of Plague": {
+    "title": "Curse of Plague"
+  },
+  "Curse of War": {
+    "title": "Curse of War"
+  },
+  "Cursed Stride": {
+    "title": "Cursed Stride"
+  },
+  "Cyber Shock": {
+    "title": "Cyber Shock"
+  },
+  "Cyber-Palps": {
+    "title": "Cyber-Palps"
+  },
+  "Cyborg Claw": {
+    "title": "Cyborg Claw"
+  },
+  "Cyclone Crossbow": {
+    "title": "Cyclone Crossbow"
+  },
+  "Cyclops": {
+    "title": "Cyclops"
+  },
+  "Daemon Artillery": {
+    "title": "Daemon Artillery"
+  },
+  "Daemon Chain": {
+    "title": "Daemon Chain"
+  },
+  "Daemon Fury": {
+    "title": "Daemon Fury"
+  },
+  "Daemon Gauntlet": {
+    "title": "Daemon Gauntlet"
+  },
+  "Daemon Hammer": {
+    "title": "Daemon Hammer"
+  },
+  "Daemon Loremaster Staff": {
+    "title": "Daemon Loremaster Staff"
+  },
+  "Daemon Mount": {
+    "title": "Daemon Mount"
+  },
+  "Daemon Spear": {
+    "title": "Daemon Spear"
+  },
+  "Daemon Sword": {
+    "title": "Daemon Sword"
+  },
+  "Daemonic Guard Knights": {
+    "title": "Daemonic Guard Knights"
+  },
+  "Daemonic Incursion": {
+    "title": "Daemonic Incursion"
+  },
+  "Daemonic Mastery": {
+    "title": "Daemonic Mastery"
+  },
+  "Dance Master": {
+    "title": "Dance Master"
+  },
+  "Dangerous Terrain Debuff": {
+    "title": "Dangerous Terrain Debuff"
+  },
+  "Dark Blast": {
+    "title": "Dark Blast"
+  },
+  "Dark Blasts": {
+    "title": "Dark Blasts"
+  },
+  "Dark Bolt Thrower": {
+    "title": "Dark Bolt Thrower"
+  },
+  "Dark Bolts": {
+    "title": "Dark Bolts"
+  },
+  "Dark Claws": {
+    "title": "Dark Claws"
+  },
+  "Dark Crossbow": {
+    "title": "Dark Crossbow"
+  },
+  "Dark Crossbow Crew": {
+    "title": "Dark Crossbow Crew"
+  },
+  "Dark Shielding": {
+    "title": "Dark Shielding"
+  },
+  "Dart-Blaster Gun": {
+    "title": "Dart-Blaster Gun"
+  },
+  "Dart-Blaster Pistol": {
+    "title": "Dart-Blaster Pistol"
+  },
+  "Dart-Blaster Rifle": {
+    "title": "Dart-Blaster Rifle"
+  },
+  "Dead Shot": {
+    "title": "Dead Shot"
+  },
+  "Deadly Stinger": {
+    "title": "Deadly Stinger"
+  },
+  "Deadly Surge": {
+    "title": "Deadly Surge"
+  },
+  "Death Dealer": {
+    "title": "Death Dealer"
+  },
+  "Death Fortress": {
+    "title": "Death Fortress"
+  },
+  "Death Gaze": {
+    "title": "Death Gaze"
+  },
+  "Death Roller": {
+    "title": "Death Roller"
+  },
+  "Decimate": {
+    "title": "Decimate"
+  },
+  "Deep Deployment": {
+    "title": "Deep Deployment"
+  },
+  "Deep-Sea Artillery": {
+    "title": "Deep-Sea Artillery"
+  },
+  "Deep-Sea Blast": {
+    "title": "Deep-Sea Blast"
+  },
+  "Deep-Sea Companion": {
+    "title": "Deep-Sea Companion"
+  },
+  "Deep-Sea Passage": {
+    "title": "Deep-Sea Passage"
+  },
+  "Deer-Avatar": {
+    "title": "Deer-Avatar"
+  },
+  "Defense": {
+    "title": "Defense"
+  },
+  "Defense Buff": {
+    "title": "Defense Buff"
+  },
+  "Defensive Stakes": {
+    "title": "Defensive Stakes"
+  },
+  "Despoiler": {
+    "title": "Despoiler"
+  },
+  "Destroyer Armor": {
+    "title": "Destroyer Armor"
+  },
+  "Destroyer High Sister": {
+    "title": "Destroyer High Sister"
+  },
+  "Destroyer Sisters": {
+    "title": "Destroyer Sisters"
+  },
+  "Destroyer Snakes": {
+    "title": "Destroyer Snakes"
+  },
+  "Destroyer Tank": {
+    "title": "Destroyer Tank"
+  },
+  "Destroyers": {
+    "title": "Destroyers"
+  },
+  "Detachment Banner": {
+    "title": "Detachment Banner"
+  },
+  "Devastating Frappe": {
+    "title": "Devastating Frappe"
+  },
+  "Devastating Strike": {
+    "title": "Devastating Strike"
+  },
+  "Devious One": {
+    "title": "Devious One"
+  },
+  "Devious One - Leader": {
+    "title": "Devious One - Leader"
+  },
+  "Devourer Great Beast": {
+    "title": "Devourer Great Beast"
+  },
+  "Devourer Titan": {
+    "title": "Devourer Titan"
+  },
+  "Devouring Tongue": {
+    "title": "Devouring Tongue"
+  },
+  "Disc of Change": {
+    "title": "Disc of Change"
+  },
+  "Disposable Backpack Missiles": {
+    "title": "Disposable Backpack Missiles"
+  },
+  "Disposable Guided Missile": {
+    "title": "Disposable Guided Missile"
+  },
+  "Doom Fighter": {
+    "title": "Doom Fighter"
+  },
+  "Doom Scythe": {
+    "title": "Doom Scythe"
+  },
+  "Doom Tank": {
+    "title": "Doom Tank"
+  },
+  "Doom-Fire Bombard": {
+    "title": "Doom-Fire Bombard"
+  },
+  "Doom-Fire Cannon": {
+    "title": "Doom-Fire Cannon"
+  },
+  "Doom-Fire Gun": {
+    "title": "Doom-Fire Gun"
+  },
+  "Dozer Blade": {
+    "title": "Dozer Blade"
+  },
+  "Draft": {
+    "title": "Draft"
+  },
+  "Dragon Blast": {
+    "title": "Dragon Blast"
+  },
+  "Dragon Cavalry": {
+    "title": "Dragon Cavalry"
+  },
+  "Dragon Eternal": {
+    "title": "Dragon Eternal"
+  },
+  "Dragon Glaive": {
+    "title": "Dragon Glaive"
+  },
+  "Dragon Steed": {
+    "title": "Dragon Steed"
+  },
+  "Drake Eternal": {
+    "title": "Drake Eternal"
+  },
+  "Drake Mace": {
+    "title": "Drake Mace"
+  },
+  "Drake-Centaurs": {
+    "title": "Drake-Centaurs"
+  },
+  "Dreamhelm": {
+    "title": "Dreamhelm"
+  },
+  "Drekhor the Vengeful": {
+    "title": "Drekhor the Vengeful"
+  },
+  "Drill Engineer": {
+    "title": "Drill Engineer"
+  },
+  "Drill Sergent": {
+    "title": "Drill Sergent"
+  },
+  "Drilltip Lance": {
+    "title": "Drilltip Lance"
+  },
+  "Drone Gauss-Gun": {
+    "title": "Drone Gauss-Gun"
+  },
+  "Drone Guns": {
+    "title": "Drone Guns"
+  },
+  "Drone Helix-Gun": {
+    "title": "Drone Helix-Gun"
+  },
+  "Drone Missile-Guns": {
+    "title": "Drone Missile-Guns"
+  },
+  "Drone Shredder-Guns": {
+    "title": "Drone Shredder-Guns"
+  },
+  "Drone Sniper-Gun": {
+    "title": "Drone Sniper-Gun"
+  },
+  "Drone Sniper-Guns": {
+    "title": "Drone Sniper-Guns"
+  },
+  "Drop Bombs": {
+    "title": "Drop Bombs"
+  },
+  "Drop Massive Spores": {
+    "title": "Drop Massive Spores"
+  },
+  "Drop Orbital": {
+    "title": "Drop Orbital"
+  },
+  "Drop Pod": {
+    "title": "Drop Pod"
+  },
+  "Drop Spores": {
+    "title": "Drop Spores"
+  },
+  "Dual Arc-Flails": {
+    "title": "Dual Arc-Flails"
+  },
+  "Dual Arm-Claws": {
+    "title": "Dual Arm-Claws"
+  },
+  "Dual Armblades": {
+    "title": "Dual Armblades"
+  },
+  "Dual Assault Flamers": {
+    "title": "Dual Assault Flamers"
+  },
+  "Dual Assault Fusion Rifles": {
+    "title": "Dual Assault Fusion Rifles"
+  },
+  "Dual Assault Suit-Flamers": {
+    "title": "Dual Assault Suit-Flamers"
+  },
+  "Dual Assault Suit-Fusers": {
+    "title": "Dual Assault Suit-Fusers"
+  },
+  "Dual Assault Suit-Guns": {
+    "title": "Dual Assault Suit-Guns"
+  },
+  "Dual Assault Suit-Helixes": {
+    "title": "Dual Assault Suit-Helixes"
+  },
+  "Dual Assault Suit-Hypersonics": {
+    "title": "Dual Assault Suit-Hypersonics"
+  },
+  "Dual Assault Suit-Lance-Flammes": {
+    "title": "Dual Assault Suit-Lance-Flammes"
+  },
+  "Dual Assault Suit-Missiles": {
+    "title": "Dual Assault Suit-Missiles"
+  },
+  "Dual Assault Suit-Mortars": {
+    "title": "Dual Assault Suit-Mortars"
+  },
+  "Dual Assault Suit-Plasmas": {
+    "title": "Dual Assault Suit-Plasmas"
+  },
+  "Dual Assault Suit-Shredders": {
+    "title": "Dual Assault Suit-Shredders"
+  },
+  "Dual Atom Pistols": {
+    "title": "Dual Atom Pistols"
+  },
+  "Dual Atomizer Swords": {
+    "title": "Dual Atomizer Swords"
+  },
+  "Dual Bio-Spikers": {
+    "title": "Dual Bio-Spikers"
+  },
+  "Dual Blessed Lance-Flammes Cannons": {
+    "title": "Dual Blessed Lance-Flammes Cannons"
+  },
+  "Dual Brute Claws": {
+    "title": "Dual Brute Claws"
+  },
+  "Dual Brute Swords": {
+    "title": "Dual Brute Swords"
+  },
+  "Dual Burst Fusion Pistols": {
+    "title": "Dual Burst Fusion Pistols"
+  },
+  "Dual Burst Lance-Flammes Pistols": {
+    "title": "Dual Burst Lance-Flammes Pistols"
+  },
+  "Dual Burst Plasma Pistols": {
+    "title": "Dual Burst Plasma Pistols"
+  },
+  "Dual Claws": {
+    "title": "Dual Claws"
+  },
+  "Dual Combat Whips": {
+    "title": "Dual Combat Whips"
+  },
+  "Dual EMP Pistols": {
+    "title": "Dual EMP Pistols"
+  },
+  "Dual Energy Claws": {
+    "title": "Dual Energy Claws"
+  },
+  "Dual Fists": {
+    "title": "Dual Fists"
+  },
+  "Dual Flail-Blades": {
+    "title": "Dual Flail-Blades"
+  },
+  "Dual Flail-Hammers": {
+    "title": "Dual Flail-Hammers"
+  },
+  "Dual Flamers": {
+    "title": "Dual Flamers"
+  },
+  "Dual Force-Whips": {
+    "title": "Dual Force-Whips"
+  },
+  "Dual Fragment Pistols": {
+    "title": "Dual Fragment Pistols"
+  },
+  "Dual Fusion Rifles": {
+    "title": "Dual Fusion Rifles"
+  },
+  "Dual Hand Weapons": {
+    "title": "Dual Hand Weapons"
+  },
+  "Dual Hand Weapons, Trample": {
+    "title": "Dual Hand Weapons, Trample"
+  },
+  "Dual Handbows": {
+    "title": "Dual Handbows"
+  },
+  "Dual Heavy Ion Blades": {
+    "title": "Dual Heavy Ion Blades"
+  },
+  "Dual Heavy Machineguns": {
+    "title": "Dual Heavy Machineguns"
+  },
+  "Dual Heavy Missile Launcher": {
+    "title": "Dual Heavy Missile Launcher"
+  },
+  "Dual Hypersonic Missiles": {
+    "title": "Dual Hypersonic Missiles"
+  },
+  "Dual Ion Blades": {
+    "title": "Dual Ion Blades"
+  },
+  "Dual Lance-Flammes Cannons": {
+    "title": "Dual Lance-Flammes Cannons"
+  },
+  "Dual Laser Cannons": {
+    "title": "Dual Laser Cannons"
+  },
+  "Dual Light Walker Chainsaws": {
+    "title": "Dual Light Walker Chainsaws"
+  },
+  "Dual Light Walker Fists": {
+    "title": "Dual Light Walker Fists"
+  },
+  "Dual Light Walker Flails": {
+    "title": "Dual Light Walker Flails"
+  },
+  "Dual Light Walker Griffes": {
+    "title": "Dual Light Walker Griffes"
+  },
+  "Dual Mesmer Pistols": {
+    "title": "Dual Mesmer Pistols"
+  },
+  "Dual Missile Battery": {
+    "title": "Dual Missile Battery"
+  },
+  "Dual Missile Salvos": {
+    "title": "Dual Missile Salvos"
+  },
+  "Dual Mortar Pods": {
+    "title": "Dual Mortar Pods"
+  },
+  "Dual Piercing Claws": {
+    "title": "Dual Piercing Claws"
+  },
+  "Dual Piercing Spikes": {
+    "title": "Dual Piercing Spikes"
+  },
+  "Dual Pistols": {
+    "title": "Dual Pistols"
+  },
+  "Dual Plasma-Whips": {
+    "title": "Dual Plasma-Whips"
+  },
+  "Dual Rapid Handbows": {
+    "title": "Dual Rapid Handbows"
+  },
+  "Dual Razor Claws": {
+    "title": "Dual Razor Claws"
+  },
+  "Dual Razor-Flails": {
+    "title": "Dual Razor-Flails"
+  },
+  "Dual Repeater Handbows": {
+    "title": "Dual Repeater Handbows"
+  },
+  "Dual Seer Swords": {
+    "title": "Dual Seer Swords"
+  },
+  "Dual Serrated Blades": {
+    "title": "Dual Serrated Blades"
+  },
+  "Dual Serrated Claws": {
+    "title": "Dual Serrated Claws"
+  },
+  "Dual Shock-Whips": {
+    "title": "Dual Shock-Whips"
+  },
+  "Dual Slashing Blades": {
+    "title": "Dual Slashing Blades"
+  },
+  "Dual Slashing Claws": {
+    "title": "Dual Slashing Claws"
+  },
+  "Dual Smashing Claws": {
+    "title": "Dual Smashing Claws"
+  },
+  "Dual Smashing Clubs": {
+    "title": "Dual Smashing Clubs"
+  },
+  "Dual Spike-Shooters": {
+    "title": "Dual Spike-Shooters"
+  },
+  "Dual Staves": {
+    "title": "Dual Staves"
+  },
+  "Dual Suit-Flamers": {
+    "title": "Dual Suit-Flamers"
+  },
+  "Dual Suit-Fusers": {
+    "title": "Dual Suit-Fusers"
+  },
+  "Dual Suit-Guns": {
+    "title": "Dual Suit-Guns"
+  },
+  "Dual Suit-Helixes": {
+    "title": "Dual Suit-Helixes"
+  },
+  "Dual Suit-Hypersonics": {
+    "title": "Dual Suit-Hypersonics"
+  },
+  "Dual Suit-Missiles": {
+    "title": "Dual Suit-Missiles"
+  },
+  "Dual Suit-Mortars": {
+    "title": "Dual Suit-Mortars"
+  },
+  "Dual Suit-Plasmas": {
+    "title": "Dual Suit-Plasmas"
+  },
+  "Dual Suit-Shredders": {
+    "title": "Dual Suit-Shredders"
+  },
+  "Dual Toxin Blades": {
+    "title": "Dual Toxin Blades"
+  },
+  "Dual Toxin Daggers": {
+    "title": "Dual Toxin Daggers"
+  },
+  "Dual Toxin Whip-Limbs": {
+    "title": "Dual Toxin Whip-Limbs"
+  },
+  "Dual Toxin Whips": {
+    "title": "Dual Toxin Whips"
+  },
+  "Dual Trench Pistols": {
+    "title": "Dual Trench Pistols"
+  },
+  "Dual Uranium Daggers": {
+    "title": "Dual Uranium Daggers"
+  },
+  "Dual Walker Chainsaws": {
+    "title": "Dual Walker Chainsaws"
+  },
+  "Dual Walker Fists": {
+    "title": "Dual Walker Fists"
+  },
+  "Dual Walker Flails": {
+    "title": "Dual Walker Flails"
+  },
+  "Dual Walker Griffes": {
+    "title": "Dual Walker Griffes"
+  },
+  "Duel Reaper Pistols": {
+    "title": "Duel Reaper Pistols"
+  },
+  "Duel Transonic Pistols": {
+    "title": "Duel Transonic Pistols"
+  },
+  "Dueling Reaper Pistols": {
+    "title": "Dueling Reaper Pistols"
+  },
+  "Dueling Transonic Pistols": {
+    "title": "Dueling Transonic Pistols"
+  },
+  "Duke Titan": {
+    "title": "Duke Titan"
+  },
+  "Eagle Chariot": {
+    "title": "Eagle Chariot"
+  },
+  "Elder Sage": {
+    "title": "Elder Sage"
+  },
+  "Electro-Claw": {
+    "title": "Electro-Claw"
+  },
+  "Electro-Lance": {
+    "title": "Electro-Lance"
+  },
+  "Electro-Pistol": {
+    "title": "Electro-Pistol"
+  },
+  "Elite Pathfinder": {
+    "title": "Elite Pathfinder"
+  },
+  "Elite Vanguard": {
+    "title": "Elite Vanguard"
+  },
+  "Ember Storm": {
+    "title": "Ember Storm"
+  },
+  "EMP Cannon": {
+    "title": "EMP Cannon"
+  },
+  "EMP Pistol": {
+    "title": "EMP Pistol"
+  },
+  "Enchanted Shortbow": {
+    "title": "Enchanted Shortbow"
+  },
+  "Energy Cannon": {
+    "title": "Energy Cannon"
+  },
+  "Energy Club": {
+    "title": "Energy Club"
+  },
+  "Energy Clubs": {
+    "title": "Energy Clubs"
+  },
+  "Energy Field": {
+    "title": "Energy Field"
+  },
+  "Energy Fist": {
+    "title": "Energy Fist"
+  },
+  "Energy Hallebarde": {
+    "title": "Energy Hallebarde"
+  },
+  "Energy Hammer": {
+    "title": "Energy Hammer"
+  },
+  "Energy Lance": {
+    "title": "Energy Lance"
+  },
+  "Energy Lances": {
+    "title": "Energy Lances"
+  },
+  "Energy Mace": {
+    "title": "Energy Mace"
+  },
+  "Energy Pistol": {
+    "title": "Energy Pistol"
+  },
+  "Energy Rifle": {
+    "title": "Energy Rifle"
+  },
+  "Energy Sword": {
+    "title": "Energy Sword"
+  },
+  "Enforcement Blades": {
+    "title": "Enforcement Blades"
+  },
+  "Engineer": {
+    "title": "Engineer"
+  },
+  "Enhanced Agile": {
+    "title": "Enhanced Agile"
+  },
+  "Enhanced Brutal": {
+    "title": "Enhanced Brutal"
+  },
+  "Enhanced Changebound": {
+    "title": "Enhanced Changebound"
+  },
+  "Enhanced Changebound Aura": {
+    "title": "Enhanced Changebound Aura"
+  },
+  "Enhanced Devout": {
+    "title": "Enhanced Devout"
+  },
+  "Enhanced Devout Aura": {
+    "title": "Enhanced Devout Aura"
+  },
+  "Enhanced Harassing Aura": {
+    "title": "Enhanced Harassing Aura"
+  },
+  "Enhanced Havocbound": {
+    "title": "Enhanced Havocbound"
+  },
+  "Enhanced Havocbound Aura": {
+    "title": "Enhanced Havocbound Aura"
+  },
+  "Enhanced Hive Bond": {
+    "title": "Enhanced Hive Bond"
+  },
+  "Enhanced Hive Bond Aura": {
+    "title": "Enhanced Hive Bond Aura"
+  },
+  "Enhanced Hold the Line Buff": {
+    "title": "Enhanced Hold the Line Buff"
+  },
+  "Enhanced Lustbound": {
+    "title": "Enhanced Lustbound"
+  },
+  "Enhanced Lustbound Aura": {
+    "title": "Enhanced Lustbound Aura"
+  },
+  "Enhanced Nimble": {
+    "title": "Enhanced Nimble"
+  },
+  "Enhanced Piercing Warrior": {
+    "title": "Enhanced Piercing Warrior"
+  },
+  "Enhanced Plaguebound": {
+    "title": "Enhanced Plaguebound"
+  },
+  "Enhanced Plaguebound Aura": {
+    "title": "Enhanced Plaguebound Aura"
+  },
+  "Enhanced Precision Marksman": {
+    "title": "Enhanced Precision Marksman"
+  },
+  "Enhanced Protected": {
+    "title": "Enhanced Protected"
+  },
+  "Enhanced Rapid Blink": {
+    "title": "Enhanced Rapid Blink"
+  },
+  "Enhanced Rapid Blink Aura": {
+    "title": "Enhanced Rapid Blink Aura"
+  },
+  "Enhanced Royal Warrior Aura": {
+    "title": "Enhanced Royal Warrior Aura"
+  },
+  "Enhanced Screened": {
+    "title": "Enhanced Screened"
+  },
+  "Enhanced Self-Repair": {
+    "title": "Enhanced Self-Repair"
+  },
+  "Enhanced Self-Repair Buff": {
+    "title": "Enhanced Self-Repair Buff"
+  },
+  "Enhanced Shadowborn": {
+    "title": "Enhanced Shadowborn"
+  },
+  "Enhanced Shadowborn Aura": {
+    "title": "Enhanced Shadowborn Aura"
+  },
+  "Enhanced Shadowborn Buff": {
+    "title": "Enhanced Shadowborn Buff"
+  },
+  "Enhanced Shrouded": {
+    "title": "Enhanced Shrouded"
+  },
+  "Enhanced Targeting Visor": {
+    "title": "Enhanced Targeting Visor"
+  },
+  "Enhanced Targeting Visor Aura": {
+    "title": "Enhanced Targeting Visor Aura"
+  },
+  "Enhanced Valiant": {
+    "title": "Enhanced Valiant"
+  },
+  "Enhanced Vinci Tech": {
+    "title": "Enhanced Vinci Tech"
+  },
+  "Enhanced Vinci Tech Aura": {
+    "title": "Enhanced Vinci Tech Aura"
+  },
+  "Enhanced Violent": {
+    "title": "Enhanced Violent"
+  },
+  "Enhanced Warbound": {
+    "title": "Enhanced Warbound"
+  },
+  "Enhanced Warbound Aura": {
+    "title": "Enhanced Warbound Aura"
+  },
+  "Enhanced Wave-Step": {
+    "title": "Enhanced Wave-Step"
+  },
+  "Enhanced Wild Veil Aura": {
+    "title": "Enhanced Wild Veil Aura"
+  },
+  "Envoy of Change": {
+    "title": "Envoy of Change"
+  },
+  "Envoy of Lust": {
+    "title": "Envoy of Lust"
+  },
+  "Envoy of Plague": {
+    "title": "Envoy of Plague"
+  },
+  "Envoy of War": {
+    "title": "Envoy of War"
+  },
+  "Errant Mini-Titan": {
+    "title": "Errant Mini-Titan"
+  },
+  "Eternal Artillery": {
+    "title": "Eternal Artillery"
+  },
+  "Eternal Flame": {
+    "title": "Eternal Flame"
+  },
+  "Eternal Guardian": {
+    "title": "Eternal Guardian"
+  },
+  "Eternal Hunters": {
+    "title": "Eternal Hunters"
+  },
+  "Eternal Lord": {
+    "title": "Eternal Lord"
+  },
+  "Eternal Mace": {
+    "title": "Eternal Mace"
+  },
+  "Eternals": {
+    "title": "Eternals"
+  },
+  "Evasive": {
+    "title": "Evasive"
+  },
+  "Exorcist Staff": {
+    "title": "Exorcist Staff"
+  },
+  "Experimental Arms": {
+    "title": "Experimental Arms"
+  },
+  "Exploration Config": {
+    "title": "Exploration Config"
+  },
+  "Explosive Jester-Sling": {
+    "title": "Explosive Jester-Sling"
+  },
+  "Explosive Lance": {
+    "title": "Explosive Lance"
+  },
+  "Extended Buff Range": {
+    "title": "Extended Buff Range"
+  },
+  "Extra Armor": {
+    "title": "Extra Armor"
+  },
+  "Fairy Dust": {
+    "title": "Fairy Dust"
+  },
+  "Fanatic Sisters": {
+    "title": "Fanatic Sisters"
+  },
+  "Fanatic Superior": {
+    "title": "Fanatic Superior"
+  },
+  "Fang Swarms": {
+    "title": "Fang Swarms"
+  },
+  "Fast": {
+    "title": "Fast"
+  },
+  "Fast Aura": {
+    "title": "Fast Aura"
+  },
+  "Fatal Sorrow": {
+    "title": "Fatal Sorrow"
+  },
+  "Fearless Aura": {
+    "title": "Fearless Aura"
+  },
+  "Feast Master": {
+    "title": "Feast Master"
+  },
+  "Field Medic": {
+    "title": "Field Medic"
+  },
+  "Fierceclaw Sword": {
+    "title": "Fierceclaw Sword"
+  },
+  "Fiery Protection": {
+    "title": "Fiery Protection"
+  },
+  "Fighter Plane": {
+    "title": "Fighter Plane"
+  },
+  "Fire Blast": {
+    "title": "Fire Blast"
+  },
+  "Fire Bombs": {
+    "title": "Fire Bombs"
+  },
+  "Fire Braziers": {
+    "title": "Fire Braziers"
+  },
+  "Fire Drone": {
+    "title": "Fire Drone"
+  },
+  "Fire Phoenix": {
+    "title": "Fire Phoenix"
+  },
+  "Fireballs": {
+    "title": "Fireballs"
+  },
+  "Firepowder Pistol": {
+    "title": "Firepowder Pistol"
+  },
+  "Firepowder Rifle": {
+    "title": "Firepowder Rifle"
+  },
+  "Firepowder Volley Gun": {
+    "title": "Firepowder Volley Gun"
+  },
+  "Fist-Crossbow": {
+    "title": "Fist-Crossbow"
+  },
+  "Fist-Flamer": {
+    "title": "Fist-Flamer"
+  },
+  "Fist-Flamers": {
+    "title": "Fist-Flamers"
+  },
+  "Fist-Gun": {
+    "title": "Fist-Gun"
+  },
+  "Flail": {
+    "title": "Flail"
+  },
+  "Flame Axe": {
+    "title": "Flame Axe"
+  },
+  "Flame Blast": {
+    "title": "Flame Blast"
+  },
+  "Flame Blasts": {
+    "title": "Flame Blasts"
+  },
+  "Flame Bombs": {
+    "title": "Flame Bombs"
+  },
+  "Flame Bots": {
+    "title": "Flame Bots"
+  },
+  "Flame Breath": {
+    "title": "Flame Breath"
+  },
+  "Flame Breath, Heavy Claws, Stomp, Effrayant (2), Volant, Coriace (12)": {
+    "title": "Flame Breath, Heavy Claws, Stomp, Effrayant (2), Volant, Coriace (12)"
+  },
+  "Flame Cannon": {
+    "title": "Flame Cannon"
+  },
+  "Flame Claws": {
+    "title": "Flame Claws"
+  },
+  "Flame of Destruction": {
+    "title": "Flame of Destruction"
+  },
+  "Flame Strikes": {
+    "title": "Flame Strikes"
+  },
+  "Flame Torrent": {
+    "title": "Flame Torrent"
+  },
+  "Flame-Shooter": {
+    "title": "Flame-Shooter"
+  },
+  "Flamebolt Crossbow": {
+    "title": "Flamebolt Crossbow"
+  },
+  "Flamebolt Crossbow Crew": {
+    "title": "Flamebolt Crossbow Crew"
+  },
+  "Flameforged Weapon": {
+    "title": "Flameforged Weapon"
+  },
+  "Flamer": {
+    "title": "Flamer"
+  },
+  "Flamer Beast": {
+    "title": "Flamer Beast"
+  },
+  "Flamer Pistol": {
+    "title": "Flamer Pistol"
+  },
+  "Flamer-Mod": {
+    "title": "Flamer-Mod"
+  },
+  "Flametip Lance": {
+    "title": "Flametip Lance"
+  },
+  "Flayer Cavalry": {
+    "title": "Flayer Cavalry"
+  },
+  "Fleet Master": {
+    "title": "Fleet Master"
+  },
+  "Flesh-Eaters": {
+    "title": "Flesh-Eaters"
+  },
+  "Flying Beast": {
+    "title": "Flying Beast"
+  },
+  "Focal Cannon": {
+    "title": "Focal Cannon"
+  },
+  "Focused Reflection": {
+    "title": "Focused Reflection"
+  },
+  "Fool Champion": {
+    "title": "Fool Champion"
+  },
+  "Fools": {
+    "title": "Fools"
+  },
+  "For the Hive!": {
+    "title": "For the Hive!"
+  },
+  "Force Blaster Pistol": {
+    "title": "Force Blaster Pistol"
+  },
+  "Force Regenerative": {
+    "title": "Force Regenerative"
+  },
+  "Forest Tribe": {
+    "title": "Forest Tribe"
+  },
+  "Forest Wraith": {
+    "title": "Forest Wraith"
+  },
+  "Forge Spider": {
+    "title": "Forge Spider"
+  },
+  "Forge Spiderlings": {
+    "title": "Forge Spiderlings"
+  },
+  "Fortified": {
+    "title": "Fortified"
+  },
+  "Fortified Aura": {
+    "title": "Fortified Aura"
+  },
+  "Forward Sentries": {
+    "title": "Forward Sentries"
+  },
+  "Forward Sentry": {
+    "title": "Forward Sentry"
+  },
+  "Fragment Cannon": {
+    "title": "Fragment Cannon"
+  },
+  "Fragment Jester-Sling": {
+    "title": "Fragment Jester-Sling"
+  },
+  "Fragment Pistol": {
+    "title": "Fragment Pistol"
+  },
+  "Fragment Sniper Rifle": {
+    "title": "Fragment Sniper Rifle"
+  },
+  "Fragment-Fusion Cannon": {
+    "title": "Fragment-Fusion Cannon"
+  },
+  "Free": {
+    "title": "Free"
+  },
+  "Frenzied Bites": {
+    "title": "Frenzied Bites"
+  },
+  "Frost Blizzard": {
+    "title": "Frost Blizzard"
+  },
+  "Fumigator Pistol": {
+    "title": "Fumigator Pistol"
+  },
+  "Furious": {
+    "title": "Furious"
+  },
+  "Furious Aura": {
+    "title": "Furious Aura"
+  },
+  "Furious Buff": {
+    "title": "Furious Buff"
+  },
+  "Fury Champion of Change": {
+    "title": "Fury Champion of Change"
+  },
+  "Fury Champion of Lust": {
+    "title": "Fury Champion of Lust"
+  },
+  "Fury Champion of Plague": {
+    "title": "Fury Champion of Plague"
+  },
+  "Fury Champion of War": {
+    "title": "Fury Champion of War"
+  },
+  "Fury Wings": {
+    "title": "Fury Wings"
+  },
+  "Fusil de Sniper": {
+    "title": "Fusil de Sniper"
+  },
+  "Fusion Blaster": {
+    "title": "Fusion Blaster"
+  },
+  "Fusion Bombs": {
+    "title": "Fusion Bombs"
+  },
+  "Fusion Carbine": {
+    "title": "Fusion Carbine"
+  },
+  "Fusion Caster": {
+    "title": "Fusion Caster"
+  },
+  "Fusion Pistol": {
+    "title": "Fusion Pistol"
+  },
+  "Fusion Pulse Cannon": {
+    "title": "Fusion Pulse Cannon"
+  },
+  "Fusion Pulse Gun": {
+    "title": "Fusion Pulse Gun"
+  },
+  "Fusion Ray": {
+    "title": "Fusion Ray"
+  },
+  "Fusion Ray Cannon": {
+    "title": "Fusion Ray Cannon"
+  },
+  "Fusion Rifle": {
+    "title": "Fusion Rifle"
+  },
+  "Fusion Sniper Carbine": {
+    "title": "Fusion Sniper Carbine"
+  },
+  "Fusion-Mod": {
+    "title": "Fusion-Mod"
+  },
+  "Fusion-Shooter": {
+    "title": "Fusion-Shooter"
+  },
+  "Gamma Cannon": {
+    "title": "Gamma Cannon"
+  },
+  "Gamma Pistol": {
+    "title": "Gamma Pistol"
+  },
+  "Gamma Rifle": {
+    "title": "Gamma Rifle"
+  },
+  "Gardien Axe": {
+    "title": "Gardien Axe"
+  },
+  "Gardien Glaive": {
+    "title": "Gardien Glaive"
+  },
+  "Gardien Hunters": {
+    "title": "Gardien Hunters"
+  },
+  "Gardien Marksmen": {
+    "title": "Gardien Marksmen"
+  },
+  "Gardien Shooters": {
+    "title": "Gardien Shooters"
+  },
+  "Gatling Cannon": {
+    "title": "Gatling Cannon"
+  },
+  "Gatling Gun": {
+    "title": "Gatling Gun"
+  },
+  "Gatling Rifle": {
+    "title": "Gatling Rifle"
+  },
+  "Gauss Bots": {
+    "title": "Gauss Bots"
+  },
+  "Gauss Tandem-Rifle": {
+    "title": "Gauss Tandem-Rifle"
+  },
+  "Giant Branch Claws": {
+    "title": "Giant Branch Claws"
+  },
+  "Giant Crabs": {
+    "title": "Giant Crabs"
+  },
+  "Giant Eagle": {
+    "title": "Giant Eagle"
+  },
+  "Giant Hammer": {
+    "title": "Giant Hammer"
+  },
+  "Giant Horn": {
+    "title": "Giant Horn"
+  },
+  "Giant Infected Claws": {
+    "title": "Giant Infected Claws"
+  },
+  "Giant Kraken": {
+    "title": "Giant Kraken"
+  },
+  "Giant Mutant Fists": {
+    "title": "Giant Mutant Fists"
+  },
+  "Giant Mutated Claws": {
+    "title": "Giant Mutated Claws"
+  },
+  "Giant Otter": {
+    "title": "Giant Otter"
+  },
+  "Giant Slug": {
+    "title": "Giant Slug"
+  },
+  "Giant Snail": {
+    "title": "Giant Snail"
+  },
+  "Giant Spider": {
+    "title": "Giant Spider"
+  },
+  "Giant Stinger": {
+    "title": "Giant Stinger"
+  },
+  "Giant Tri-Hound": {
+    "title": "Giant Tri-Hound"
+  },
+  "Giant War-Turtle": {
+    "title": "Giant War-Turtle"
+  },
+  "Gift of Change": {
+    "title": "Gift of Change"
+  },
+  "Gift of Lust": {
+    "title": "Gift of Lust"
+  },
+  "Gift of Plague": {
+    "title": "Gift of Plague"
+  },
+  "Gift of War": {
+    "title": "Gift of War"
+  },
+  "Glade Defenders": {
+    "title": "Glade Defenders"
+  },
+  "Glade Guardians": {
+    "title": "Glade Guardians"
+  },
+  "Glade Leader": {
+    "title": "Glade Leader"
+  },
+  "Glade Master": {
+    "title": "Glade Master"
+  },
+  "Glade Scouts": {
+    "title": "Glade Scouts"
+  },
+  "Glider Wings": {
+    "title": "Glider Wings"
+  },
+  "Goad-Lance": {
+    "title": "Goad-Lance"
+  },
+  "Goblin Artillery": {
+    "title": "Goblin Artillery"
+  },
+  "Goblin Herder": {
+    "title": "Goblin Herder"
+  },
+  "Goblin Leader": {
+    "title": "Goblin Leader"
+  },
+  "Goblin Slingshot": {
+    "title": "Goblin Slingshot"
+  },
+  "Good Shot": {
+    "title": "Good Shot"
+  },
+  "Grand Arrival": {
+    "title": "Grand Arrival"
+  },
+  "Grasping Claws": {
+    "title": "Grasping Claws"
+  },
+  "Grasping Pincers": {
+    "title": "Grasping Pincers"
+  },
+  "Grasping Titan": {
+    "title": "Grasping Titan"
+  },
+  "Grasping Tongue": {
+    "title": "Grasping Tongue"
+  },
+  "Great Automa-Bird": {
+    "title": "Great Automa-Bird"
+  },
+  "Great Banner": {
+    "title": "Great Banner"
+  },
+  "Great Beast": {
+    "title": "Great Beast"
+  },
+  "Great Beast Chariot": {
+    "title": "Great Beast Chariot"
+  },
+  "Great Beasts": {
+    "title": "Great Beasts"
+  },
+  "Great Cannon": {
+    "title": "Great Cannon"
+  },
+  "Great Chain-Sword": {
+    "title": "Great Chain-Sword"
+  },
+  "Great Crossbow": {
+    "title": "Great Crossbow"
+  },
+  "Great Doom Scythe": {
+    "title": "Great Doom Scythe"
+  },
+  "Great Drake-Centaur": {
+    "title": "Great Drake-Centaur"
+  },
+  "Great Empire Icon Bearer": {
+    "title": "Great Empire Icon Bearer"
+  },
+  "Great Fiend": {
+    "title": "Great Fiend"
+  },
+  "Great Fists": {
+    "title": "Great Fists"
+  },
+  "Great Flail": {
+    "title": "Great Flail"
+  },
+  "Great Flail Crew": {
+    "title": "Great Flail Crew"
+  },
+  "Great Flame Blast": {
+    "title": "Great Flame Blast"
+  },
+  "Great Flayer": {
+    "title": "Great Flayer"
+  },
+  "Great Glaive": {
+    "title": "Great Glaive"
+  },
+  "Great Gryph": {
+    "title": "Great Gryph"
+  },
+  "Great Hammer": {
+    "title": "Great Hammer"
+  },
+  "Great Harpoon Launcher": {
+    "title": "Great Harpoon Launcher"
+  },
+  "Great Havoc Dragon": {
+    "title": "Great Havoc Dragon"
+  },
+  "Great Heavy Tusks": {
+    "title": "Great Heavy Tusks"
+  },
+  "Great Hook-Scythe": {
+    "title": "Great Hook-Scythe"
+  },
+  "Great Horns": {
+    "title": "Great Horns"
+  },
+  "Great Hound": {
+    "title": "Great Hound"
+  },
+  "Great Javelins": {
+    "title": "Great Javelins"
+  },
+  "Great Lame": {
+    "title": "Great Lame"
+  },
+  "Great Mace": {
+    "title": "Great Mace"
+  },
+  "Great Medusa": {
+    "title": "Great Medusa"
+  },
+  "Great Monolith": {
+    "title": "Great Monolith"
+  },
+  "Great Musician": {
+    "title": "Great Musician"
+  },
+  "Great Piercing Spike": {
+    "title": "Great Piercing Spike"
+  },
+  "Great Rapid Hunting Shortbow": {
+    "title": "Great Rapid Hunting Shortbow"
+  },
+  "Great Roller": {
+    "title": "Great Roller"
+  },
+  "Great Scorcher": {
+    "title": "Great Scorcher"
+  },
+  "Great Scorcher Blaze": {
+    "title": "Great Scorcher Blaze"
+  },
+  "Great Scorcher Torrent": {
+    "title": "Great Scorcher Torrent"
+  },
+  "Great Screecher": {
+    "title": "Great Screecher"
+  },
+  "Great Scythe": {
+    "title": "Great Scythe"
+  },
+  "Great Sergeant": {
+    "title": "Great Sergeant"
+  },
+  "Great Serrated Blade": {
+    "title": "Great Serrated Blade"
+  },
+  "Great Shock Lance": {
+    "title": "Great Shock Lance"
+  },
+  "Great Skewer Cannon": {
+    "title": "Great Skewer Cannon"
+  },
+  "Great Slashing Blade": {
+    "title": "Great Slashing Blade"
+  },
+  "Great Smashing Club": {
+    "title": "Great Smashing Club"
+  },
+  "Great Spider": {
+    "title": "Great Spider"
+  },
+  "Great Spider Fangs": {
+    "title": "Great Spider Fangs"
+  },
+  "Great Spirit Beacon": {
+    "title": "Great Spirit Beacon"
+  },
+  "Great Staff": {
+    "title": "Great Staff"
+  },
+  "Great Stalker Axe": {
+    "title": "Great Stalker Axe"
+  },
+  "Great Tentacles": {
+    "title": "Great Tentacles"
+  },
+  "Great Tiger": {
+    "title": "Great Tiger"
+  },
+  "Great Toxin Tentacles": {
+    "title": "Great Toxin Tentacles"
+  },
+  "Great War Drum": {
+    "title": "Great War Drum"
+  },
+  "Great Water Elemental": {
+    "title": "Great Water Elemental"
+  },
+  "Great Weapon": {
+    "title": "Great Weapon"
+  },
+  "Great Weapon Crew": {
+    "title": "Great Weapon Crew"
+  },
+  "Great Weapon, Heavy Trample": {
+    "title": "Great Weapon, Heavy Trample"
+  },
+  "Great Winged Horror": {
+    "title": "Great Winged Horror"
+  },
+  "Great Wraith": {
+    "title": "Great Wraith"
+  },
+  "Great Wraith Strike": {
+    "title": "Great Wraith Strike"
+  },
+  "Great Wraith-Shard": {
+    "title": "Great Wraith-Shard"
+  },
+  "Grenade Launcher": {
+    "title": "Grenade Launcher"
+  },
+  "Grove Champion": {
+    "title": "Grove Champion"
+  },
+  "Grove Lancers": {
+    "title": "Grove Lancers"
+  },
+  "Grove Wardens": {
+    "title": "Grove Wardens"
+  },
+  "Grunt Leader": {
+    "title": "Grunt Leader"
+  },
+  "Grunt Veteran": {
+    "title": "Grunt Veteran"
+  },
+  "Gryph Hunters": {
+    "title": "Gryph Hunters"
+  },
+  "Guard Beast": {
+    "title": "Guard Beast"
+  },
+  "Guard Knights": {
+    "title": "Guard Knights"
+  },
+  "Guardian Archers": {
+    "title": "Guardian Archers"
+  },
+  "Guardian Elite": {
+    "title": "Guardian Elite"
+  },
+  "Guardian Knight": {
+    "title": "Guardian Knight"
+  },
+  "Gun Drone": {
+    "title": "Gun Drone"
+  },
+  "Gun Drones": {
+    "title": "Gun Drones"
+  },
+  "Gunner Beast": {
+    "title": "Gunner Beast"
+  },
+  "Halberd": {
+    "title": "Halberd"
+  },
+  "Halberd Crew": {
+    "title": "Halberd Crew"
+  },
+  "Halfling Artillery": {
+    "title": "Halfling Artillery"
+  },
+  "Hallebarde-Hache": {
+    "title": "Hallebarde-Hache"
+  },
+  "Hand Weapon": {
+    "title": "Hand Weapon"
+  },
+  "Hand-Held Bolt Thrower": {
+    "title": "Hand-Held Bolt Thrower"
+  },
+  "Harbinger of Change": {
+    "title": "Harbinger of Change"
+  },
+  "Harbinger of Havoc": {
+    "title": "Harbinger of Havoc"
+  },
+  "Harbinger of Lust": {
+    "title": "Harbinger of Lust"
+  },
+  "Harbinger of Plague": {
+    "title": "Harbinger of Plague"
+  },
+  "Harbinger of War": {
+    "title": "Harbinger of War"
+  },
+  "Hardened Fist": {
+    "title": "Hardened Fist"
+  },
+  "Harlequin": {
+    "title": "Harlequin"
+  },
+  "Harpies": {
+    "title": "Harpies"
+  },
+  "Harpoon Launcher": {
+    "title": "Harpoon Launcher"
+  },
+  "Harvest Sickle": {
+    "title": "Harvest Sickle"
+  },
+  "Havoc Boost": {
+    "title": "Havoc Boost"
+  },
+  "Havoc Chariot": {
+    "title": "Havoc Chariot"
+  },
+  "Havoc Dragon": {
+    "title": "Havoc Dragon"
+  },
+  "Havoc Favour": {
+    "title": "Havoc Favour"
+  },
+  "Havoc Furies": {
+    "title": "Havoc Furies"
+  },
+  "Havoc Hounds": {
+    "title": "Havoc Hounds"
+  },
+  "Havoc Knights": {
+    "title": "Havoc Knights"
+  },
+  "Havoc Master": {
+    "title": "Havoc Master"
+  },
+  "Havoc Ogres": {
+    "title": "Havoc Ogres"
+  },
+  "Havoc Shrine": {
+    "title": "Havoc Shrine"
+  },
+  "Havoc Soul Spawns": {
+    "title": "Havoc Soul Spawns"
+  },
+  "Havoc Trolls": {
+    "title": "Havoc Trolls"
+  },
+  "Havocbound": {
+    "title": "Havocbound"
+  },
+  "Head-Burster Shriek": {
+    "title": "Head-Burster Shriek"
+  },
+  "Headtaker Axe": {
+    "title": "Headtaker Axe"
+  },
+  "Headtaker Strike": {
+    "title": "Headtaker Strike"
+  },
+  "Healing Winds": {
+    "title": "Healing Winds"
+  },
+  "Heavy AA-Cannon": {
+    "title": "Heavy AA-Cannon"
+  },
+  "Heavy Acid Launcher": {
+    "title": "Heavy Acid Launcher"
+  },
+  "Heavy Annihilator": {
+    "title": "Heavy Annihilator"
+  },
+  "Heavy Anti-Tank Cannon": {
+    "title": "Heavy Anti-Tank Cannon"
+  },
+  "Heavy Arm-Crossbow": {
+    "title": "Heavy Arm-Crossbow"
+  },
+  "Heavy Ballista": {
+    "title": "Heavy Ballista"
+  },
+  "Heavy Battle Cannon": {
+    "title": "Heavy Battle Cannon"
+  },
+  "Heavy Battle Suit": {
+    "title": "Heavy Battle Suit"
+  },
+  "Heavy Battle Tank": {
+    "title": "Heavy Battle Tank"
+  },
+  "Heavy Beak": {
+    "title": "Heavy Beak"
+  },
+  "Heavy Bites": {
+    "title": "Heavy Bites"
+  },
+  "Heavy Blood Sword": {
+    "title": "Heavy Blood Sword"
+  },
+  "Heavy Bolt Thrower": {
+    "title": "Heavy Bolt Thrower"
+  },
+  "Heavy Cannon": {
+    "title": "Heavy Cannon"
+  },
+  "Heavy Cannon Battery": {
+    "title": "Heavy Cannon Battery"
+  },
+  "Heavy Chariot": {
+    "title": "Heavy Chariot"
+  },
+  "Heavy Claws": {
+    "title": "Heavy Claws"
+  },
+  "Heavy Daemon Gauntlet": {
+    "title": "Heavy Daemon Gauntlet"
+  },
+  "Heavy Daemon Hammer": {
+    "title": "Heavy Daemon Hammer"
+  },
+  "Heavy Daemon Spear": {
+    "title": "Heavy Daemon Spear"
+  },
+  "Heavy Dark Bolts": {
+    "title": "Heavy Dark Bolts"
+  },
+  "Heavy Dark Bolts, Strike": {
+    "title": "Heavy Dark Bolts, Strike"
+  },
+  "Heavy Drill": {
+    "title": "Heavy Drill"
+  },
+  "Heavy Exo-Suit": {
+    "title": "Heavy Exo-Suit"
+  },
+  "Heavy Fist": {
+    "title": "Heavy Fist"
+  },
+  "Heavy Fist-Crossbow": {
+    "title": "Heavy Fist-Crossbow"
+  },
+  "Heavy Fists": {
+    "title": "Heavy Fists"
+  },
+  "Heavy Flame Breath": {
+    "title": "Heavy Flame Breath"
+  },
+  "Heavy Flame Breath, Sharp Claws, Stomp, Effrayant (3), Volant, Coriace (18)": {
+    "title": "Heavy Flame Breath, Sharp Claws, Stomp, Effrayant (3), Volant, Coriace (18)"
+  },
+  "Heavy Flamer": {
+    "title": "Heavy Flamer"
+  },
+  "Heavy Flamer Cannon": {
+    "title": "Heavy Flamer Cannon"
+  },
+  "Heavy Flamer Mouth": {
+    "title": "Heavy Flamer Mouth"
+  },
+  "Heavy Flamethrower": {
+    "title": "Heavy Flamethrower"
+  },
+  "Heavy Frame": {
+    "title": "Heavy Frame"
+  },
+  "Heavy Fusion Cannon": {
+    "title": "Heavy Fusion Cannon"
+  },
+  "Heavy Fusion Carbine": {
+    "title": "Heavy Fusion Carbine"
+  },
+  "Heavy Fusion Pulse Cannon": {
+    "title": "Heavy Fusion Pulse Cannon"
+  },
+  "Heavy Fusion Ray": {
+    "title": "Heavy Fusion Ray"
+  },
+  "Heavy Fusion Rifle": {
+    "title": "Heavy Fusion Rifle"
+  },
+  "Heavy Gauss Tandem-Rifle": {
+    "title": "Heavy Gauss Tandem-Rifle"
+  },
+  "Heavy Gunship": {
+    "title": "Heavy Gunship"
+  },
+  "Heavy Harpoon Launcher": {
+    "title": "Heavy Harpoon Launcher"
+  },
+  "Heavy Helix Carbine": {
+    "title": "Heavy Helix Carbine"
+  },
+  "Heavy Hexed Chakram": {
+    "title": "Heavy Hexed Chakram"
+  },
+  "Heavy Hook-Claw Launcher": {
+    "title": "Heavy Hook-Claw Launcher"
+  },
+  "Heavy Impact": {
+    "title": "Heavy Impact"
+  },
+  "Heavy Infected Sword": {
+    "title": "Heavy Infected Sword"
+  },
+  "Heavy Ion Blade": {
+    "title": "Heavy Ion Blade"
+  },
+  "Heavy Ion Scythe": {
+    "title": "Heavy Ion Scythe"
+  },
+  "Heavy Javelins": {
+    "title": "Heavy Javelins"
+  },
+  "Heavy Jaws": {
+    "title": "Heavy Jaws"
+  },
+  "Heavy Jetbike": {
+    "title": "Heavy Jetbike"
+  },
+  "Heavy Lance-Missiles": {
+    "title": "Heavy Lance-Missiles"
+  },
+  "Heavy Long Whip": {
+    "title": "Heavy Long Whip"
+  },
+  "Heavy Long-Sling": {
+    "title": "Heavy Long-Sling"
+  },
+  "Heavy Machinegun": {
+    "title": "Heavy Machinegun"
+  },
+  "Heavy Magic Blast": {
+    "title": "Heavy Magic Blast"
+  },
+  "Heavy Magic Bolt": {
+    "title": "Heavy Magic Bolt"
+  },
+  "Heavy Missile Battery": {
+    "title": "Heavy Missile Battery"
+  },
+  "Heavy Mortar": {
+    "title": "Heavy Mortar"
+  },
+  "Heavy Perfect Sword": {
+    "title": "Heavy Perfect Sword"
+  },
+  "Heavy Perforator Cannon": {
+    "title": "Heavy Perforator Cannon"
+  },
+  "Heavy Photon Cannon": {
+    "title": "Heavy Photon Cannon"
+  },
+  "Heavy Piercing Spike": {
+    "title": "Heavy Piercing Spike"
+  },
+  "Heavy Piercing Tail": {
+    "title": "Heavy Piercing Tail"
+  },
+  "Heavy Pistol": {
+    "title": "Heavy Pistol"
+  },
+  "Heavy Plague Sword": {
+    "title": "Heavy Plague Sword"
+  },
+  "Heavy Power Staff": {
+    "title": "Heavy Power Staff"
+  },
+  "Heavy Proximity Missile Array": {
+    "title": "Heavy Proximity Missile Array"
+  },
+  "Heavy Radium Pulse Cannon": {
+    "title": "Heavy Radium Pulse Cannon"
+  },
+  "Heavy Ravager Cannon": {
+    "title": "Heavy Ravager Cannon"
+  },
+  "Heavy Ravager Gun": {
+    "title": "Heavy Ravager Gun"
+  },
+  "Heavy Rifle": {
+    "title": "Heavy Rifle"
+  },
+  "Heavy Ritual Blade": {
+    "title": "Heavy Ritual Blade"
+  },
+  "Heavy Rocket Battery": {
+    "title": "Heavy Rocket Battery"
+  },
+  "Heavy Scatter-Sling": {
+    "title": "Heavy Scatter-Sling"
+  },
+  "Heavy Serrated Blade": {
+    "title": "Heavy Serrated Blade"
+  },
+  "Heavy Siege Cannon": {
+    "title": "Heavy Siege Cannon"
+  },
+  "Heavy Slashing Blade": {
+    "title": "Heavy Slashing Blade"
+  },
+  "Heavy Smashing Tail": {
+    "title": "Heavy Smashing Tail"
+  },
+  "Heavy Soul Cannon": {
+    "title": "Heavy Soul Cannon"
+  },
+  "Heavy Spark-Pulse Caster": {
+    "title": "Heavy Spark-Pulse Caster"
+  },
+  "Heavy Spingarde": {
+    "title": "Heavy Spingarde"
+  },
+  "Heavy Stalker Mace": {
+    "title": "Heavy Stalker Mace"
+  },
+  "Heavy Stinger": {
+    "title": "Heavy Stinger"
+  },
+  "Heavy Suit-Canon Broyeur": {
+    "title": "Heavy Suit-Canon Broyeur"
+  },
+  "Heavy Synaptic Psy-Blast": {
+    "title": "Heavy Synaptic Psy-Blast"
+  },
+  "Heavy Tank Cannon": {
+    "title": "Heavy Tank Cannon"
+  },
+  "Heavy Taser Cannon": {
+    "title": "Heavy Taser Cannon"
+  },
+  "Heavy Titan Chainsaw": {
+    "title": "Heavy Titan Chainsaw"
+  },
+  "Heavy Titan Claw": {
+    "title": "Heavy Titan Claw"
+  },
+  "Heavy Titan Fist": {
+    "title": "Heavy Titan Fist"
+  },
+  "Heavy Titan Flail": {
+    "title": "Heavy Titan Flail"
+  },
+  "Heavy Titan Hammer": {
+    "title": "Heavy Titan Hammer"
+  },
+  "Heavy Titan Lance": {
+    "title": "Heavy Titan Lance"
+  },
+  "Heavy Titan Strike": {
+    "title": "Heavy Titan Strike"
+  },
+  "Heavy Titan Sword": {
+    "title": "Heavy Titan Sword"
+  },
+  "Heavy Toxin Whip": {
+    "title": "Heavy Toxin Whip"
+  },
+  "Heavy Toxin Whip-Limbs": {
+    "title": "Heavy Toxin Whip-Limbs"
+  },
+  "Heavy Trample": {
+    "title": "Heavy Trample"
+  },
+  "Heavy Venom Blast": {
+    "title": "Heavy Venom Blast"
+  },
+  "Heavy War Whip": {
+    "title": "Heavy War Whip"
+  },
+  "Heirloom Bearer": {
+    "title": "Heirloom Bearer"
+  },
+  "Helix Cannon": {
+    "title": "Helix Cannon"
+  },
+  "Helix Tandem-Rifle": {
+    "title": "Helix Tandem-Rifle"
+  },
+  "Helix Tandem-Rifles": {
+    "title": "Helix Tandem-Rifles"
+  },
+  "Hell-Fire Bombard": {
+    "title": "Hell-Fire Bombard"
+  },
+  "Hell-Fire Cannon": {
+    "title": "Hell-Fire Cannon"
+  },
+  "Hell-Fire Gun": {
+    "title": "Hell-Fire Gun"
+  },
+  "Hell-Fire Gun, Strike": {
+    "title": "Hell-Fire Gun, Strike"
+  },
+  "Herald": {
+    "title": "Herald"
+  },
+  "Hex Bolt": {
+    "title": "Hex Bolt"
+  },
+  "Hexed Bow": {
+    "title": "Hexed Bow"
+  },
+  "Hexed Cannon": {
+    "title": "Hexed Cannon"
+  },
+  "Hexed Chakram": {
+    "title": "Hexed Chakram"
+  },
+  "Hexed Flames": {
+    "title": "Hexed Flames"
+  },
+  "Hexed Shortbow": {
+    "title": "Hexed Shortbow"
+  },
+  "Hexed Spikes": {
+    "title": "Hexed Spikes"
+  },
+  "Hexed Sword": {
+    "title": "Hexed Sword"
+  },
+  "Hexed Weapon": {
+    "title": "Hexed Weapon"
+  },
+  "High Elf Artillery": {
+    "title": "High Elf Artillery"
+  },
+  "High Merchant": {
+    "title": "High Merchant"
+  },
+  "High Noble": {
+    "title": "High Noble"
+  },
+  "High Sage": {
+    "title": "High Sage"
+  },
+  "High Sister": {
+    "title": "High Sister"
+  },
+  "High Tide": {
+    "title": "High Tide"
+  },
+  "High-Speed Tires": {
+    "title": "High-Speed Tires"
+  },
+  "Hired Killer": {
+    "title": "Hired Killer"
+  },
+  "Hit & Run Fighter": {
+    "title": "Hit & Run Fighter"
+  },
+  "Hit & Run Shooter Aura": {
+    "title": "Hit & Run Shooter Aura"
+  },
+  "Hive Bond": {
+    "title": "Hive Bond"
+  },
+  "Hive Burrower": {
+    "title": "Hive Burrower"
+  },
+  "Hive Guardians": {
+    "title": "Hive Guardians"
+  },
+  "Hive Lord": {
+    "title": "Hive Lord"
+  },
+  "Hive Protector": {
+    "title": "Hive Protector"
+  },
+  "Hive Shriek": {
+    "title": "Hive Shriek"
+  },
+  "Hive Swarm": {
+    "title": "Hive Swarm"
+  },
+  "Hive Swarms": {
+    "title": "Hive Swarms"
+  },
+  "Hive Titan": {
+    "title": "Hive Titan"
+  },
+  "Hive Warriors": {
+    "title": "Hive Warriors"
+  },
+  "Holy Ailes": {
+    "title": "Holy Ailes"
+  },
+  "Holy Flame Explosion": {
+    "title": "Holy Flame Explosion"
+  },
+  "Holy Lance": {
+    "title": "Holy Lance"
+  },
+  "Holy Rage": {
+    "title": "Holy Rage"
+  },
+  "Holy Statue": {
+    "title": "Holy Statue"
+  },
+  "Holy Tree's Avenger": {
+    "title": "Holy Tree's Avenger"
+  },
+  "Homing Missiles": {
+    "title": "Homing Missiles"
+  },
+  "Honor Code": {
+    "title": "Honor Code"
+  },
+  "Hook-Claw Launcher": {
+    "title": "Hook-Claw Launcher"
+  },
+  "Hook-Claw Launcher Array": {
+    "title": "Hook-Claw Launcher Array"
+  },
+  "Hook-Spine Launcher": {
+    "title": "Hook-Spine Launcher"
+  },
+  "Hook-Spine Shooter": {
+    "title": "Hook-Spine Shooter"
+  },
+  "Hooves": {
+    "title": "Hooves"
+  },
+  "Hooves, Rapide, Impact (4), Coriace (6)": {
+    "title": "Hooves, Rapide, Impact (4), Coriace (6)"
+  },
+  "Horde of Rats": {
+    "title": "Horde of Rats"
+  },
+  "Horn-Shot Cannon": {
+    "title": "Horn-Shot Cannon"
+  },
+  "Horned Pegasus": {
+    "title": "Horned Pegasus"
+  },
+  "Horrific Reflection": {
+    "title": "Horrific Reflection"
+  },
+  "Horror Champion of Change": {
+    "title": "Horror Champion of Change"
+  },
+  "Horror Claws": {
+    "title": "Horror Claws"
+  },
+  "Horse": {
+    "title": "Horse"
+  },
+  "Horse Marksmen": {
+    "title": "Horse Marksmen"
+  },
+  "Horse Master": {
+    "title": "Horse Master"
+  },
+  "Hot Pot": {
+    "title": "Hot Pot"
+  },
+  "Hover Attack Bike": {
+    "title": "Hover Attack Bike"
+  },
+  "Hover Bikes": {
+    "title": "Hover Bikes"
+  },
+  "Hover Tank": {
+    "title": "Hover Tank"
+  },
+  "Hover Transport": {
+    "title": "Hover Transport"
+  },
+  "Hull Blessed Lance-Flammes": {
+    "title": "Hull Blessed Lance-Flammes"
+  },
+  "Hull Carbines": {
+    "title": "Hull Carbines"
+  },
+  "Hull Flamers": {
+    "title": "Hull Flamers"
+  },
+  "Hull Fusil": {
+    "title": "Hull Fusil"
+  },
+  "Hull Fusil Cyclique": {
+    "title": "Hull Fusil Cyclique"
+  },
+  "Hull Fusion Carbines": {
+    "title": "Hull Fusion Carbines"
+  },
+  "Hull Gatling Cannon": {
+    "title": "Hull Gatling Cannon"
+  },
+  "Hull Heavy Machinegun": {
+    "title": "Hull Heavy Machinegun"
+  },
+  "Hull Homing Missiles": {
+    "title": "Hull Homing Missiles"
+  },
+  "Hull Hypersonic Missiles": {
+    "title": "Hull Hypersonic Missiles"
+  },
+  "Hull Lance-Flammes Lourd": {
+    "title": "Hull Lance-Flammes Lourd"
+  },
+  "Hull Missile Salvos": {
+    "title": "Hull Missile Salvos"
+  },
+  "Hull Mortar Pods": {
+    "title": "Hull Mortar Pods"
+  },
+  "Hull Shredder Rifles": {
+    "title": "Hull Shredder Rifles"
+  },
+  "Hull Siege Cannon": {
+    "title": "Hull Siege Cannon"
+  },
+  "Hungry Beast": {
+    "title": "Hungry Beast"
+  },
+  "Hungry Beasts": {
+    "title": "Hungry Beasts"
+  },
+  "Hunt Master": {
+    "title": "Hunt Master"
+  },
+  "Hunter's Strike": {
+    "title": "Hunter's Strike"
+  },
+  "Hunting Bow": {
+    "title": "Hunting Bow"
+  },
+  "Hunting Bow Crew": {
+    "title": "Hunting Bow Crew"
+  },
+  "Hunting Harpoons": {
+    "title": "Hunting Harpoons"
+  },
+  "Hunting Hawks": {
+    "title": "Hunting Hawks"
+  },
+  "Hunting Hound": {
+    "title": "Hunting Hound"
+  },
+  "Hunting Hounds": {
+    "title": "Hunting Hounds"
+  },
+  "Hunting Longbow": {
+    "title": "Hunting Longbow"
+  },
+  "Hunting Lure": {
+    "title": "Hunting Lure"
+  },
+  "Hunting Reaper Pistols": {
+    "title": "Hunting Reaper Pistols"
+  },
+  "Hunting Shortbow": {
+    "title": "Hunting Shortbow"
+  },
+  "Hunting Spear": {
+    "title": "Hunting Spear"
+  },
+  "Hunting Transonic Pistols": {
+    "title": "Hunting Transonic Pistols"
+  },
+  "Hurl Boulders": {
+    "title": "Hurl Boulders"
+  },
+  "Hypersonic Missiles": {
+    "title": "Hypersonic Missiles"
+  },
+  "Hypnotic Violin": {
+    "title": "Hypnotic Violin"
+  },
+  "Ice Blast": {
+    "title": "Ice Blast"
+  },
+  "Ice Breed": {
+    "title": "Ice Breed"
+  },
+  "Ice Phoenix": {
+    "title": "Ice Phoenix"
+  },
+  "Icon of Change": {
+    "title": "Icon of Change"
+  },
+  "Icon of Havoc": {
+    "title": "Icon of Havoc"
+  },
+  "Icon of Lust": {
+    "title": "Icon of Lust"
+  },
+  "Icon of Plague": {
+    "title": "Icon of Plague"
+  },
+  "Icon of War": {
+    "title": "Icon of War"
+  },
+  "Impact Bombs": {
+    "title": "Impact Bombs"
+  },
+  "Impact lourd": {
+    "title": "Impact lourd"
+  },
+  "Impaling Spike": {
+    "title": "Impaling Spike"
+  },
+  "Imperial Grand Flail": {
+    "title": "Imperial Grand Flail"
+  },
+  "Imperial Great Mace": {
+    "title": "Imperial Great Mace"
+  },
+  "Imprecise": {
+    "title": "Imprecise"
+  },
+  "Improvised Fireworks": {
+    "title": "Improvised Fireworks"
+  },
+  "Inarretable au Tir": {
+    "title": "Inarretable au Tir"
+  },
+  "Increased Shooting Range": {
+    "title": "Increased Shooting Range"
+  },
+  "Increased Shooting Range Aura": {
+    "title": "Increased Shooting Range Aura"
+  },
+  "Increased Shooting Range Buff": {
+    "title": "Increased Shooting Range Buff"
+  },
+  "Increased Shooting Range Mark": {
+    "title": "Increased Shooting Range Mark"
+  },
+  "Indirect Fire": {
+    "title": "Indirect Fire"
+  },
+  "Indirect Mark": {
+    "title": "Indirect Mark"
+  },
+  "Infected Bites": {
+    "title": "Infected Bites"
+  },
+  "Infected Claws, Relentless Assault": {
+    "title": "Infected Claws, Relentless Assault"
+  },
+  "Infected Sword": {
+    "title": "Infected Sword"
+  },
+  "Infected Tendrils": {
+    "title": "Infected Tendrils"
+  },
+  "Infernal Blaze": {
+    "title": "Infernal Blaze"
+  },
+  "Infernal Harp": {
+    "title": "Infernal Harp"
+  },
+  "Infernal Siren": {
+    "title": "Infernal Siren"
+  },
+  "Infiltrate": {
+    "title": "Infiltrate"
+  },
+  "Infiltrating Precision Strike": {
+    "title": "Infiltrating Precision Strike"
+  },
+  "Infuse Sangthirst": {
+    "title": "Infuse Sangthirst"
+  },
+  "Inhibitor Drone": {
+    "title": "Inhibitor Drone"
+  },
+  "Insect Attack": {
+    "title": "Insect Attack"
+  },
+  "Inspiring Bots": {
+    "title": "Inspiring Bots"
+  },
+  "Interceptor AA-Cannon": {
+    "title": "Interceptor AA-Cannon"
+  },
+  "Invasion Artillery Spore": {
+    "title": "Invasion Artillery Spore"
+  },
+  "Invasion Carrier Spore": {
+    "title": "Invasion Carrier Spore"
+  },
+  "Ion Blade": {
+    "title": "Ion Blade"
+  },
+  "Ion Rifle": {
+    "title": "Ion Rifle"
+  },
+  "Ion Scythe": {
+    "title": "Ion Scythe"
+  },
+  "Iron Pig": {
+    "title": "Iron Pig"
+  },
+  "Iron Plow": {
+    "title": "Iron Plow"
+  },
+  "Ironpride": {
+    "title": "Ironpride"
+  },
+  "Jade Blast": {
+    "title": "Jade Blast"
+  },
+  "Jade Claws": {
+    "title": "Jade Claws"
+  },
+  "Jade Hammer": {
+    "title": "Jade Hammer"
+  },
+  "Jade Storm": {
+    "title": "Jade Storm"
+  },
+  "Jagged Fangs": {
+    "title": "Jagged Fangs"
+  },
+  "Jagged Griffes": {
+    "title": "Jagged Griffes"
+  },
+  "Jagged Teeth": {
+    "title": "Jagged Teeth"
+  },
+  "Jagged Tusks": {
+    "title": "Jagged Tusks"
+  },
+  "Javelin Crew": {
+    "title": "Javelin Crew"
+  },
+  "Javelins": {
+    "title": "Javelins"
+  },
+  "Javelins, Hand Weapon": {
+    "title": "Javelins, Hand Weapon"
+  },
+  "Javelins, Heavy Trample": {
+    "title": "Javelins, Heavy Trample"
+  },
+  "Jaw-Fist": {
+    "title": "Jaw-Fist"
+  },
+  "Jester": {
+    "title": "Jester"
+  },
+  "Jester Buckler": {
+    "title": "Jester Buckler"
+  },
+  "Jester Seer": {
+    "title": "Jester Seer"
+  },
+  "Jesters": {
+    "title": "Jesters"
+  },
+  "Jetbike Riders": {
+    "title": "Jetbike Riders"
+  },
+  "Jetpack": {
+    "title": "Jetpack"
+  },
+  "Joker Hoverpack": {
+    "title": "Joker Hoverpack"
+  },
+  "Juggler": {
+    "title": "Juggler"
+  },
+  "Juggler Bombs": {
+    "title": "Juggler Bombs"
+  },
+  "Kill-Bow": {
+    "title": "Kill-Bow"
+  },
+  "Killing Blow": {
+    "title": "Killing Blow"
+  },
+  "Kin Bond": {
+    "title": "Kin Bond"
+  },
+  "King Heavy Titan": {
+    "title": "King Heavy Titan"
+  },
+  "Knight Titan": {
+    "title": "Knight Titan"
+  },
+  "Ksi'adoz Smokeborn": {
+    "title": "Ksi'adoz Smokeborn"
+  },
+  "Lacerate": {
+    "title": "Lacerate"
+  },
+  "Laceration": {
+    "title": "Laceration"
+  },
+  "Lance": {
+    "title": "Lance"
+  },
+  "Lance Blade": {
+    "title": "Lance Blade"
+  },
+  "Lance Launcher": {
+    "title": "Lance Launcher"
+  },
+  "Lance of Memory": {
+    "title": "Lance of Memory"
+  },
+  "Lance, Heavy Trample": {
+    "title": "Lance, Heavy Trample"
+  },
+  "Laser Cannon": {
+    "title": "Laser Cannon"
+  },
+  "Laser Machinegun": {
+    "title": "Laser Machinegun"
+  },
+  "Leaping Advance": {
+    "title": "Leaping Advance"
+  },
+  "Lesser Change Horrors": {
+    "title": "Lesser Change Horrors"
+  },
+  "Light Chariot": {
+    "title": "Light Chariot"
+  },
+  "Light Chem-Flamer": {
+    "title": "Light Chem-Flamer"
+  },
+  "Light Fragments Cannon": {
+    "title": "Light Fragments Cannon"
+  },
+  "Light Gunship": {
+    "title": "Light Gunship"
+  },
+  "Light Laser Cannon": {
+    "title": "Light Laser Cannon"
+  },
+  "Light Walker Fist": {
+    "title": "Light Walker Fist"
+  },
+  "Light-Beacon Conjurer": {
+    "title": "Light-Beacon Conjurer"
+  },
+  "Lightning Beacon": {
+    "title": "Lightning Beacon"
+  },
+  "Lightning Fog": {
+    "title": "Lightning Fog"
+  },
+  "Linked Autocannon": {
+    "title": "Linked Autocannon"
+  },
+  "Linked Heavy Fusion Ray": {
+    "title": "Linked Heavy Fusion Ray"
+  },
+  "Linked Heavy Photon Cannon": {
+    "title": "Linked Heavy Photon Cannon"
+  },
+  "Linked Heavy Plasma Ray Cannon": {
+    "title": "Linked Heavy Plasma Ray Cannon"
+  },
+  "Linked Heavy Rifle-Array": {
+    "title": "Linked Heavy Rifle-Array"
+  },
+  "Linked Missile-Arrays": {
+    "title": "Linked Missile-Arrays"
+  },
+  "Linked Radium Autocannon": {
+    "title": "Linked Radium Autocannon"
+  },
+  "Lion Axe": {
+    "title": "Lion Axe"
+  },
+  "Lion Chariot": {
+    "title": "Lion Chariot"
+  },
+  "Lion Great Axe": {
+    "title": "Lion Great Axe"
+  },
+  "Lion Warrior": {
+    "title": "Lion Warrior"
+  },
+  "Lithenote": {
+    "title": "Lithenote"
+  },
+  "Long Whip": {
+    "title": "Long Whip"
+  },
+  "Long-Sling": {
+    "title": "Long-Sling"
+  },
+  "Lord of Change": {
+    "title": "Lord of Change"
+  },
+  "Lord of Havoc": {
+    "title": "Lord of Havoc"
+  },
+  "Lord of Lust": {
+    "title": "Lord of Lust"
+  },
+  "Lord of Plague": {
+    "title": "Lord of Plague"
+  },
+  "Lord of War": {
+    "title": "Lord of War"
+  },
+  "Lore of Change": {
+    "title": "Lore of Change"
+  },
+  "Lore of Havoc": {
+    "title": "Lore of Havoc"
+  },
+  "Lore of Lust": {
+    "title": "Lore of Lust"
+  },
+  "Lore of Plague": {
+    "title": "Lore of Plague"
+  },
+  "Lore of War": {
+    "title": "Lore of War"
+  },
+  "Lunar Grand Glaive": {
+    "title": "Lunar Grand Glaive"
+  },
+  "Lust Barbarian Champion": {
+    "title": "Lust Barbarian Champion"
+  },
+  "Lust Barbarian Horsemen": {
+    "title": "Lust Barbarian Horsemen"
+  },
+  "Lust Barbarian Hunters": {
+    "title": "Lust Barbarian Hunters"
+  },
+  "Lust Barbarian Raiders": {
+    "title": "Lust Barbarian Raiders"
+  },
+  "Lust Beast": {
+    "title": "Lust Beast"
+  },
+  "Lust Beast Riders": {
+    "title": "Lust Beast Riders"
+  },
+  "Lust Beasts": {
+    "title": "Lust Beasts"
+  },
+  "Lust Bliss Archers": {
+    "title": "Lust Bliss Archers"
+  },
+  "Lust Bliss Beast Riders": {
+    "title": "Lust Bliss Beast Riders"
+  },
+  "Lust Boon": {
+    "title": "Lust Boon"
+  },
+  "Lust Chosen Havoc Master": {
+    "title": "Lust Chosen Havoc Master"
+  },
+  "Lust Chosen Warriors": {
+    "title": "Lust Chosen Warriors"
+  },
+  "Lust Favour": {
+    "title": "Lust Favour"
+  },
+  "Lust Fiend": {
+    "title": "Lust Fiend"
+  },
+  "Lust Fiend Brutes": {
+    "title": "Lust Fiend Brutes"
+  },
+  "Lust Furies": {
+    "title": "Lust Furies"
+  },
+  "Lust Havoc Chariot": {
+    "title": "Lust Havoc Chariot"
+  },
+  "Lust Havoc Hounds": {
+    "title": "Lust Havoc Hounds"
+  },
+  "Lust Havoc Knights": {
+    "title": "Lust Havoc Knights"
+  },
+  "Lust Havoc Master": {
+    "title": "Lust Havoc Master"
+  },
+  "Lust Havoc Shrine": {
+    "title": "Lust Havoc Shrine"
+  },
+  "Lust Mutants": {
+    "title": "Lust Mutants"
+  },
+  "Lust Pain Warriors": {
+    "title": "Lust Pain Warriors"
+  },
+  "Lust Shooters": {
+    "title": "Lust Shooters"
+  },
+  "Lust Soul Spawns": {
+    "title": "Lust Soul Spawns"
+  },
+  "Lust Twin Warriors": {
+    "title": "Lust Twin Warriors"
+  },
+  "Lust Warriors": {
+    "title": "Lust Warriors"
+  },
+  "Lustbound": {
+    "title": "Lustbound"
+  },
+  "Machine-Horror": {
+    "title": "Machine-Horror"
+  },
+  "Mage Acolyte": {
+    "title": "Mage Acolyte"
+  },
+  "Mage Staff": {
+    "title": "Mage Staff"
+  },
+  "Mage Wand": {
+    "title": "Mage Wand"
+  },
+  "Magic Blast": {
+    "title": "Magic Blast"
+  },
+  "Magic Bolt": {
+    "title": "Magic Bolt"
+  },
+  "Magic Bow": {
+    "title": "Magic Bow"
+  },
+  "Magic Cloud": {
+    "title": "Magic Cloud"
+  },
+  "Magic Shortbow": {
+    "title": "Magic Shortbow"
+  },
+  "Malicious Predator": {
+    "title": "Malicious Predator"
+  },
+  "Marauder": {
+    "title": "Marauder"
+  },
+  "Markerflare Drone": {
+    "title": "Markerflare Drone"
+  },
+  "Marksman Horse": {
+    "title": "Marksman Horse"
+  },
+  "Massive Spore Carrier": {
+    "title": "Massive Spore Carrier"
+  },
+  "Massive Spores": {
+    "title": "Massive Spores"
+  },
+  "Master Archivist": {
+    "title": "Master Archivist"
+  },
+  "Master Armorer": {
+    "title": "Master Armorer"
+  },
+  "Master Assassin": {
+    "title": "Master Assassin"
+  },
+  "Master Battle Mage": {
+    "title": "Master Battle Mage"
+  },
+  "Master Blood Glaive": {
+    "title": "Master Blood Glaive"
+  },
+  "Master Blood Sword": {
+    "title": "Master Blood Sword"
+  },
+  "Master Brother": {
+    "title": "Master Brother"
+  },
+  "Master Corsair": {
+    "title": "Master Corsair"
+  },
+  "Master Daemon Gauntlet": {
+    "title": "Master Daemon Gauntlet"
+  },
+  "Master Daemon Hammer": {
+    "title": "Master Daemon Hammer"
+  },
+  "Master Daemon Spear": {
+    "title": "Master Daemon Spear"
+  },
+  "Master Dark Cutlass": {
+    "title": "Master Dark Cutlass"
+  },
+  "Master Destroyer": {
+    "title": "Master Destroyer"
+  },
+  "Master Exorcist": {
+    "title": "Master Exorcist"
+  },
+  "Master Flame Axe": {
+    "title": "Master Flame Axe"
+  },
+  "Master Forest Wraith": {
+    "title": "Master Forest Wraith"
+  },
+  "Master Great Flail": {
+    "title": "Master Great Flail"
+  },
+  "Master Great Glaive": {
+    "title": "Master Great Glaive"
+  },
+  "Master Great Hammer": {
+    "title": "Master Great Hammer"
+  },
+  "Master Great Scythe": {
+    "title": "Master Great Scythe"
+  },
+  "Master Great Weapon": {
+    "title": "Master Great Weapon"
+  },
+  "Master Halberd": {
+    "title": "Master Halberd"
+  },
+  "Master Hand Weapon": {
+    "title": "Master Hand Weapon"
+  },
+  "Master Hexed Sword": {
+    "title": "Master Hexed Sword"
+  },
+  "Master Infected Sword": {
+    "title": "Master Infected Sword"
+  },
+  "Master Jester": {
+    "title": "Master Jester"
+  },
+  "Master Jester Seer": {
+    "title": "Master Jester Seer"
+  },
+  "Master Lance": {
+    "title": "Master Lance"
+  },
+  "Master Mage": {
+    "title": "Master Mage"
+  },
+  "Master Perfect Sword": {
+    "title": "Master Perfect Sword"
+  },
+  "Master Plague Sword": {
+    "title": "Master Plague Sword"
+  },
+  "Master Power Staff": {
+    "title": "Master Power Staff"
+  },
+  "Master Priest": {
+    "title": "Master Priest"
+  },
+  "Master Ritual Blade": {
+    "title": "Master Ritual Blade"
+  },
+  "Master Sorcerer": {
+    "title": "Master Sorcerer"
+  },
+  "Master Spear": {
+    "title": "Master Spear"
+  },
+  "Master Spirit Host": {
+    "title": "Master Spirit Host"
+  },
+  "Master Spotter": {
+    "title": "Master Spotter"
+  },
+  "Master Thief": {
+    "title": "Master Thief"
+  },
+  "Master Tidemage": {
+    "title": "Master Tidemage"
+  },
+  "Master Treeman Ancient": {
+    "title": "Master Treeman Ancient"
+  },
+  "Master Witch": {
+    "title": "Master Witch"
+  },
+  "Matchlock Pistol": {
+    "title": "Matchlock Pistol"
+  },
+  "Matchlock Rifle": {
+    "title": "Matchlock Rifle"
+  },
+  "Mecha-Beast": {
+    "title": "Mecha-Beast"
+  },
+  "Medical Training": {
+    "title": "Medical Training"
+  },
+  "Medusa Mask": {
+    "title": "Medusa Mask"
+  },
+  "Melee Aura": {
+    "title": "Melee Aura"
+  },
+  "Melee Buff": {
+    "title": "Melee Buff"
+  },
+  "Melee Evasion": {
+    "title": "Melee Evasion"
+  },
+  "Melee Evasion Aura": {
+    "title": "Melee Evasion Aura"
+  },
+  "Melee Shrouding": {
+    "title": "Melee Shrouding"
+  },
+  "Melee Shrouding Aura": {
+    "title": "Melee Shrouding Aura"
+  },
+  "Melee Slayer": {
+    "title": "Melee Slayer"
+  },
+  "Melting Beam": {
+    "title": "Melting Beam"
+  },
+  "Mend": {
+    "title": "Mend"
+  },
+  "Mending Bots": {
+    "title": "Mending Bots"
+  },
+  "Mercenary Hunters": {
+    "title": "Mercenary Hunters"
+  },
+  "Mesmer Pistol": {
+    "title": "Mesmer Pistol"
+  },
+  "Metal Fangs": {
+    "title": "Metal Fangs"
+  },
+  "Meteor Bow": {
+    "title": "Meteor Bow"
+  },
+  "Meteor Hammer": {
+    "title": "Meteor Hammer"
+  },
+  "Mind Control": {
+    "title": "Mind Control"
+  },
+  "Mind Hunter": {
+    "title": "Mind Hunter"
+  },
+  "Mind Snatcher": {
+    "title": "Mind Snatcher"
+  },
+  "Mind-Shackle Song": {
+    "title": "Mind-Shackle Song"
+  },
+  "Mine-Drone Gun": {
+    "title": "Mine-Drone Gun"
+  },
+  "Mini-Harpoon Launcher": {
+    "title": "Mini-Harpoon Launcher"
+  },
+  "Mirage-Launcher": {
+    "title": "Mirage-Launcher"
+  },
+  "Missile Array": {
+    "title": "Missile Array"
+  },
+  "Missile Battery": {
+    "title": "Missile Battery"
+  },
+  "Missile Launcher": {
+    "title": "Missile Launcher"
+  },
+  "Missile Long Pistol": {
+    "title": "Missile Long Pistol"
+  },
+  "Missile Rack": {
+    "title": "Missile Rack"
+  },
+  "Missile Salvo": {
+    "title": "Missile Salvo"
+  },
+  "Mission Critical": {
+    "title": "Mission Critical"
+  },
+  "Mission Critical - Leader": {
+    "title": "Mission Critical - Leader"
+  },
+  "Mob Madness": {
+    "title": "Mob Madness"
+  },
+  "Mod Fusion": {
+    "title": "Mod Fusion"
+  },
+  "Mod Lance-Flammes": {
+    "title": "Mod Lance-Flammes"
+  },
+  "Mod Plasma": {
+    "title": "Mod Plasma"
+  },
+  "Modification améliorée": {
+    "title": "Modification améliorée"
+  },
+  "Molded by War": {
+    "title": "Molded by War"
+  },
+  "Molded by War - Leader": {
+    "title": "Molded by War - Leader"
+  },
+  "Monolith Beam": {
+    "title": "Monolith Beam"
+  },
+  "Monolith Blast": {
+    "title": "Monolith Blast"
+  },
+  "Monster Hunter": {
+    "title": "Monster Hunter"
+  },
+  "Moonmire": {
+    "title": "Moonmire"
+  },
+  "Mortar Beast": {
+    "title": "Mortar Beast"
+  },
+  "Mortar Gun": {
+    "title": "Mortar Gun"
+  },
+  "Mouth": {
+    "title": "Mouth"
+  },
+  "Mouth-Cannon": {
+    "title": "Mouth-Cannon"
+  },
+  "Musician": {
+    "title": "Musician"
+  },
+  "Mutated Bulk": {
+    "title": "Mutated Bulk"
+  },
+  "Mutated Claws": {
+    "title": "Mutated Claws"
+  },
+  "Mutated Fist": {
+    "title": "Mutated Fist"
+  },
+  "Mutating Inferno": {
+    "title": "Mutating Inferno"
+  },
+  "Nade Launcher": {
+    "title": "Nade Launcher"
+  },
+  "Nanobot Shards": {
+    "title": "Nanobot Shards"
+  },
+  "Nasty Ambush": {
+    "title": "Nasty Ambush"
+  },
+  "Nasty Assassins": {
+    "title": "Nasty Assassins"
+  },
+  "Neck-Cannons": {
+    "title": "Neck-Cannons"
+  },
+  "Networked Target Lock": {
+    "title": "Networked Target Lock"
+  },
+  "Neural Claws": {
+    "title": "Neural Claws"
+  },
+  "Neural Psy-Blast": {
+    "title": "Neural Psy-Blast"
+  },
+  "Neural Psy-Burst": {
+    "title": "Neural Psy-Burst"
+  },
+  "Neural Tail": {
+    "title": "Neural Tail"
+  },
+  "Night Gunship": {
+    "title": "Night Gunship"
+  },
+  "Night Scouts": {
+    "title": "Night Scouts"
+  },
+  "Nimble": {
+    "title": "Nimble"
+  },
+  "Nova Shield": {
+    "title": "Nova Shield"
+  },
+  "Novice Leader": {
+    "title": "Novice Leader"
+  },
+  "Novice Sisters": {
+    "title": "Novice Sisters"
+  },
+  "Obliterate": {
+    "title": "Obliterate"
+  },
+  "Off-Road Bike": {
+    "title": "Off-Road Bike"
+  },
+  "Off-Road Tires": {
+    "title": "Off-Road Tires"
+  },
+  "Open Back": {
+    "title": "Open Back"
+  },
+  "Open Sides": {
+    "title": "Open Sides"
+  },
+  "Optimized Optics": {
+    "title": "Optimized Optics"
+  },
+  "Optimized Optics - Leader": {
+    "title": "Optimized Optics - Leader"
+  },
+  "Orbital Drop": {
+    "title": "Orbital Drop"
+  },
+  "Organ Missile Array": {
+    "title": "Organ Missile Array"
+  },
+  "Organ Mortar Array": {
+    "title": "Organ Mortar Array"
+  },
+  "Organ Tank": {
+    "title": "Organ Tank"
+  },
+  "Overheat Internals": {
+    "title": "Overheat Internals"
+  },
+  "Overpowering Lash": {
+    "title": "Overpowering Lash"
+  },
+  "Overrun": {
+    "title": "Overrun"
+  },
+  "Overseer": {
+    "title": "Overseer"
+  },
+  "Overseer Pilot": {
+    "title": "Overseer Pilot"
+  },
+  "Overtuned": {
+    "title": "Overtuned"
+  },
+  "Overwhelming Frappe": {
+    "title": "Overwhelming Frappe"
+  },
+  "Overwhelming Swarm": {
+    "title": "Overwhelming Swarm"
+  },
+  "Pacification Spores": {
+    "title": "Pacification Spores"
+  },
+  "Pack Jet": {
+    "title": "Pack Jet"
+  },
+  "Pack Jet Drop": {
+    "title": "Pack Jet Drop"
+  },
+  "Packmaster": {
+    "title": "Packmaster"
+  },
+  "Packmaster - Leader": {
+    "title": "Packmaster - Leader"
+  },
+  "Pain Sword": {
+    "title": "Pain Sword"
+  },
+  "Paladin Light Titan": {
+    "title": "Paladin Light Titan"
+  },
+  "Panoptic Staff": {
+    "title": "Panoptic Staff"
+  },
+  "Paradox Shielding Device": {
+    "title": "Paradox Shielding Device"
+  },
+  "Parasitic Nuisance": {
+    "title": "Parasitic Nuisance"
+  },
+  "Particle Wall": {
+    "title": "Particle Wall"
+  },
+  "Particle Walls": {
+    "title": "Particle Walls"
+  },
+  "Pathfinder": {
+    "title": "Pathfinder"
+  },
+  "Pathfinder Bikers": {
+    "title": "Pathfinder Bikers"
+  },
+  "Pathfinder Snipers": {
+    "title": "Pathfinder Snipers"
+  },
+  "Pathfinders": {
+    "title": "Pathfinders"
+  },
+  "Patient Stalker": {
+    "title": "Patient Stalker"
+  },
+  "Pavise Shield": {
+    "title": "Pavise Shield"
+  },
+  "Perfect Claws": {
+    "title": "Perfect Claws"
+  },
+  "Perfect Sword": {
+    "title": "Perfect Sword"
+  },
+  "Pest-Bug Volley-Pod": {
+    "title": "Pest-Bug Volley-Pod"
+  },
+  "Pester": {
+    "title": "Pester"
+  },
+  "Pet Companion": {
+    "title": "Pet Companion"
+  },
+  "Pet Giant Rat": {
+    "title": "Pet Giant Rat"
+  },
+  "Pet Raptor": {
+    "title": "Pet Raptor"
+  },
+  "Pet Technoaide": {
+    "title": "Pet Technoaide"
+  },
+  "Phantom Champion": {
+    "title": "Phantom Champion"
+  },
+  "Phase Core": {
+    "title": "Phase Core"
+  },
+  "Pheromone Host": {
+    "title": "Pheromone Host"
+  },
+  "Phoenix Warrior": {
+    "title": "Phoenix Warrior"
+  },
+  "Phosphor Machinegun": {
+    "title": "Phosphor Machinegun"
+  },
+  "Phosphor Spitters": {
+    "title": "Phosphor Spitters"
+  },
+  "Phosphor Sprayers": {
+    "title": "Phosphor Sprayers"
+  },
+  "Photon Artillery Gun": {
+    "title": "Photon Artillery Gun"
+  },
+  "Photon Cannon": {
+    "title": "Photon Cannon"
+  },
+  "Photon Gun": {
+    "title": "Photon Gun"
+  },
+  "Photon Gun Array": {
+    "title": "Photon Gun Array"
+  },
+  "Photon Rifle": {
+    "title": "Photon Rifle"
+  },
+  "Photon Turret-Array": {
+    "title": "Photon Turret-Array"
+  },
+  "Piercing Bots": {
+    "title": "Piercing Bots"
+  },
+  "Piercing Cannon": {
+    "title": "Piercing Cannon"
+  },
+  "Piercing Charge": {
+    "title": "Piercing Charge"
+  },
+  "Piercing Charge Aura": {
+    "title": "Piercing Charge Aura"
+  },
+  "Piercing Charge Buff": {
+    "title": "Piercing Charge Buff"
+  },
+  "Piercing Claws": {
+    "title": "Piercing Claws"
+  },
+  "Piercing Growth": {
+    "title": "Piercing Growth"
+  },
+  "Piercing Shooting Mark": {
+    "title": "Piercing Shooting Mark"
+  },
+  "Piercing Spike": {
+    "title": "Piercing Spike"
+  },
+  "Piercing Stinger": {
+    "title": "Piercing Stinger"
+  },
+  "Piercing Tail": {
+    "title": "Piercing Tail"
+  },
+  "Piercing Target": {
+    "title": "Piercing Target"
+  },
+  "Piercing Warrior": {
+    "title": "Piercing Warrior"
+  },
+  "Pig Chariot": {
+    "title": "Pig Chariot"
+  },
+  "Pilfered Relics": {
+    "title": "Pilfered Relics"
+  },
+  "Pilfered Relics - Leader": {
+    "title": "Pilfered Relics - Leader"
+  },
+  "Pilgrim Mini-Titan": {
+    "title": "Pilgrim Mini-Titan"
+  },
+  "Pintle Atom-Warper Cannon": {
+    "title": "Pintle Atom-Warper Cannon"
+  },
+  "Pintle Burst Cyclic Rifle": {
+    "title": "Pintle Burst Cyclic Rifle"
+  },
+  "Pintle Heavy Fusion Rifle": {
+    "title": "Pintle Heavy Fusion Rifle"
+  },
+  "Pistoleer Sisters": {
+    "title": "Pistoleer Sisters"
+  },
+  "Plague Barbarian Champion": {
+    "title": "Plague Barbarian Champion"
+  },
+  "Plague Barbarian Horsemen": {
+    "title": "Plague Barbarian Horsemen"
+  },
+  "Plague Barbarian Hunters": {
+    "title": "Plague Barbarian Hunters"
+  },
+  "Plague Barbarian Raiders": {
+    "title": "Plague Barbarian Raiders"
+  },
+  "Plague Beast": {
+    "title": "Plague Beast"
+  },
+  "Plague Beast Warriors": {
+    "title": "Plague Beast Warriors"
+  },
+  "Plague Boon": {
+    "title": "Plague Boon"
+  },
+  "Plague Cannon": {
+    "title": "Plague Cannon"
+  },
+  "Plague Chosen Havoc Master": {
+    "title": "Plague Chosen Havoc Master"
+  },
+  "Plague Chosen Warriors": {
+    "title": "Plague Chosen Warriors"
+  },
+  "Plague Claws": {
+    "title": "Plague Claws"
+  },
+  "Plague Favour": {
+    "title": "Plague Favour"
+  },
+  "Plague Fly Riders": {
+    "title": "Plague Fly Riders"
+  },
+  "Plague Furies": {
+    "title": "Plague Furies"
+  },
+  "Plague Gauntlet": {
+    "title": "Plague Gauntlet"
+  },
+  "Plague Harvester": {
+    "title": "Plague Harvester"
+  },
+  "Plague Havoc Chariot": {
+    "title": "Plague Havoc Chariot"
+  },
+  "Plague Havoc Hounds": {
+    "title": "Plague Havoc Hounds"
+  },
+  "Plague Havoc Knights": {
+    "title": "Plague Havoc Knights"
+  },
+  "Plague Havoc Master": {
+    "title": "Plague Havoc Master"
+  },
+  "Plague Havoc Shrine": {
+    "title": "Plague Havoc Shrine"
+  },
+  "Plague King Fly Rider": {
+    "title": "Plague King Fly Rider"
+  },
+  "Plague Kings": {
+    "title": "Plague Kings"
+  },
+  "Plague Lord": {
+    "title": "Plague Lord"
+  },
+  "Plague Malediction": {
+    "title": "Plague Malediction"
+  },
+  "Plague Mutants": {
+    "title": "Plague Mutants"
+  },
+  "Plague Pox Beast Rider": {
+    "title": "Plague Pox Beast Rider"
+  },
+  "Plague Scythe": {
+    "title": "Plague Scythe"
+  },
+  "Plague Slingers": {
+    "title": "Plague Slingers"
+  },
+  "Plague Soul Spawns": {
+    "title": "Plague Soul Spawns"
+  },
+  "Plague Swarms": {
+    "title": "Plague Swarms"
+  },
+  "Plague Sword": {
+    "title": "Plague Sword"
+  },
+  "Plague Warriors": {
+    "title": "Plague Warriors"
+  },
+  "Plaguebound": {
+    "title": "Plaguebound"
+  },
+  "Plas-Charge Cannon": {
+    "title": "Plas-Charge Cannon"
+  },
+  "Plas-Charge Pistol": {
+    "title": "Plas-Charge Pistol"
+  },
+  "Plas-Charge Rifle": {
+    "title": "Plas-Charge Rifle"
+  },
+  "Plas-Charge Sniper Carbine": {
+    "title": "Plas-Charge Sniper Carbine"
+  },
+  "Plasma Batons": {
+    "title": "Plasma Batons"
+  },
+  "Plasma Battle Cannon": {
+    "title": "Plasma Battle Cannon"
+  },
+  "Plasma Bio-Artillery": {
+    "title": "Plasma Bio-Artillery"
+  },
+  "Plasma Bio-Mortar": {
+    "title": "Plasma Bio-Mortar"
+  },
+  "Plasma Cannon": {
+    "title": "Plasma Cannon"
+  },
+  "Plasma Carbine": {
+    "title": "Plasma Carbine"
+  },
+  "Plasma Caster": {
+    "title": "Plasma Caster"
+  },
+  "Plasma Dual-Lance": {
+    "title": "Plasma Dual-Lance"
+  },
+  "Plasma Hallebarde": {
+    "title": "Plasma Hallebarde"
+  },
+  "Plasma Long Pistol": {
+    "title": "Plasma Long Pistol"
+  },
+  "Plasma Pistol": {
+    "title": "Plasma Pistol"
+  },
+  "Plasma Ray Cannon": {
+    "title": "Plasma Ray Cannon"
+  },
+  "Plasma Rifle": {
+    "title": "Plasma Rifle"
+  },
+  "Plasma Sniper Carbine": {
+    "title": "Plasma Sniper Carbine"
+  },
+  "Plasma-Mod": {
+    "title": "Plasma-Mod"
+  },
+  "Plasma-Shooter": {
+    "title": "Plasma-Shooter"
+  },
+  "Plasmabot": {
+    "title": "Plasmabot"
+  },
+  "Poison Spit": {
+    "title": "Poison Spit"
+  },
+  "Poisoned Knives": {
+    "title": "Poisoned Knives"
+  },
+  "Poisoned Spit": {
+    "title": "Poisoned Spit"
+  },
+  "Power Axe": {
+    "title": "Power Axe"
+  },
+  "Power Bolt": {
+    "title": "Power Bolt"
+  },
+  "Power Cannon": {
+    "title": "Power Cannon"
+  },
+  "Power Claws": {
+    "title": "Power Claws"
+  },
+  "Power Shrooms": {
+    "title": "Power Shrooms"
+  },
+  "Power Spiker Pistol": {
+    "title": "Power Spiker Pistol"
+  },
+  "Power Staff": {
+    "title": "Power Staff"
+  },
+  "Power Sword": {
+    "title": "Power Sword"
+  },
+  "Power Wave": {
+    "title": "Power Wave"
+  },
+  "Pox Spurt": {
+    "title": "Pox Spurt"
+  },
+  "Pox Tongue": {
+    "title": "Pox Tongue"
+  },
+  "Prankster Suit": {
+    "title": "Prankster Suit"
+  },
+  "Pranksters": {
+    "title": "Pranksters"
+  },
+  "Prayer Chanter": {
+    "title": "Prayer Chanter"
+  },
+  "Preacher": {
+    "title": "Preacher"
+  },
+  "Precision": {
+    "title": "Precision"
+  },
+  "Precision Attacks Buff": {
+    "title": "Precision Attacks Buff"
+  },
+  "Précision Bow": {
+    "title": "Précision Bow"
+  },
+  "Precision Fighter Buff": {
+    "title": "Precision Fighter Buff"
+  },
+  "Precision Fighting Mark": {
+    "title": "Precision Fighting Mark"
+  },
+  "Précision Rifle Crew": {
+    "title": "Précision Rifle Crew"
+  },
+  "Precision Shooter Buff": {
+    "title": "Precision Shooter Buff"
+  },
+  "Predator": {
+    "title": "Predator"
+  },
+  "Pride Capitaine": {
+    "title": "Pride Capitaine"
+  },
+  "Priest Staff": {
+    "title": "Priest Staff"
+  },
+  "Prime Warrior": {
+    "title": "Prime Warrior"
+  },
+  "Protected": {
+    "title": "Protected"
+  },
+  "Protection Feat": {
+    "title": "Protection Feat"
+  },
+  "Protective Aura": {
+    "title": "Protective Aura"
+  },
+  "Protective Dome": {
+    "title": "Protective Dome"
+  },
+  "Protege": {
+    "title": "Protege"
+  },
+  "Psy-Brain": {
+    "title": "Psy-Brain"
+  },
+  "Psy-Nemesis": {
+    "title": "Psy-Nemesis"
+  },
+  "Psychic Blast": {
+    "title": "Psychic Blast"
+  },
+  "Psychic Envoy": {
+    "title": "Psychic Envoy"
+  },
+  "Psychic Explosion": {
+    "title": "Psychic Explosion"
+  },
+  "Psychic Terror": {
+    "title": "Psychic Terror"
+  },
+  "Psychomancer": {
+    "title": "Psychomancer"
+  },
+  "Pump Plane": {
+    "title": "Pump Plane"
+  },
+  "Pump Wagon": {
+    "title": "Pump Wagon"
+  },
+  "Pursuit Predator": {
+    "title": "Pursuit Predator"
+  },
+  "Putrid Fist": {
+    "title": "Putrid Fist"
+  },
+  "Quick Shot": {
+    "title": "Quick Shot"
+  },
+  "Radium Autocannon": {
+    "title": "Radium Autocannon"
+  },
+  "Radium Cannon": {
+    "title": "Radium Cannon"
+  },
+  "Radium Pistol": {
+    "title": "Radium Pistol"
+  },
+  "Radium Pulse Gun": {
+    "title": "Radium Pulse Gun"
+  },
+  "Radium Ray": {
+    "title": "Radium Ray"
+  },
+  "Radium Ray Cannon": {
+    "title": "Radium Ray Cannon"
+  },
+  "Raid Master": {
+    "title": "Raid Master"
+  },
+  "Raid Wings": {
+    "title": "Raid Wings"
+  },
+  "Raider Cloak": {
+    "title": "Raider Cloak"
+  },
+  "Raider Wings": {
+    "title": "Raider Wings"
+  },
+  "Ranged Shrouding": {
+    "title": "Ranged Shrouding"
+  },
+  "Ranged Shrouding Aura": {
+    "title": "Ranged Shrouding Aura"
+  },
+  "Ranged Slayer": {
+    "title": "Ranged Slayer"
+  },
+  "Ranger Bow": {
+    "title": "Ranger Bow"
+  },
+  "Rapacious Beast": {
+    "title": "Rapacious Beast"
+  },
+  "Rapid Advance": {
+    "title": "Rapid Advance"
+  },
+  "Rapid Bow": {
+    "title": "Rapid Bow"
+  },
+  "Rapid Charge": {
+    "title": "Rapid Charge"
+  },
+  "Rapid Crossbow": {
+    "title": "Rapid Crossbow"
+  },
+  "Rapid Dark Crossbow": {
+    "title": "Rapid Dark Crossbow"
+  },
+  "Rapid Dark Handbow": {
+    "title": "Rapid Dark Handbow"
+  },
+  "Rapid Handbow": {
+    "title": "Rapid Handbow"
+  },
+  "Rapid Putrefaction": {
+    "title": "Rapid Putrefaction"
+  },
+  "Rapid Repeater Crossbow": {
+    "title": "Rapid Repeater Crossbow"
+  },
+  "Rapid Rush": {
+    "title": "Rapid Rush"
+  },
+  "Rapid Shortbow": {
+    "title": "Rapid Shortbow"
+  },
+  "Rapid Shortbow, Strike": {
+    "title": "Rapid Shortbow, Strike"
+  },
+  "Rapid Skimmer Module": {
+    "title": "Rapid Skimmer Module"
+  },
+  "Raptor Beast": {
+    "title": "Raptor Beast"
+  },
+  "Raptor Charge": {
+    "title": "Raptor Charge"
+  },
+  "Raptor Knights": {
+    "title": "Raptor Knights"
+  },
+  "Raptor Riders": {
+    "title": "Raptor Riders"
+  },
+  "Rat Ogre": {
+    "title": "Rat Ogre"
+  },
+  "Rat Swarms": {
+    "title": "Rat Swarms"
+  },
+  "Ratmen": {
+    "title": "Ratmen"
+  },
+  "Ratmen Clans": {
+    "title": "Ratmen Clans"
+  },
+  "Ravager Bio-Mortar": {
+    "title": "Ravager Bio-Mortar"
+  },
+  "Ravager Cannon": {
+    "title": "Ravager Cannon"
+  },
+  "Ravager Gun": {
+    "title": "Ravager Gun"
+  },
+  "Raven Assault": {
+    "title": "Raven Assault"
+  },
+  "Ravenous Beasts": {
+    "title": "Ravenous Beasts"
+  },
+  "Ray-Pistol": {
+    "title": "Ray-Pistol"
+  },
+  "Ray-Sniper Carbine": {
+    "title": "Ray-Sniper Carbine"
+  },
+  "Razor Claws": {
+    "title": "Razor Claws"
+  },
+  "Razor-Flail": {
+    "title": "Razor-Flail"
+  },
+  "Razor-Flail Chariot": {
+    "title": "Razor-Flail Chariot"
+  },
+  "Razor-Flail Crew": {
+    "title": "Razor-Flail Crew"
+  },
+  "Re-Animator": {
+    "title": "Re-Animator"
+  },
+  "Realm-Bow": {
+    "title": "Realm-Bow"
+  },
+  "Realm-Shortbow": {
+    "title": "Realm-Shortbow"
+  },
+  "Reanimation": {
+    "title": "Reanimation"
+  },
+  "Reanimation Aura": {
+    "title": "Reanimation Aura"
+  },
+  "Reaper Sniper Rifle": {
+    "title": "Reaper Sniper Rifle"
+  },
+  "Reaver Cavalry": {
+    "title": "Reaver Cavalry"
+  },
+  "Reaver Steed": {
+    "title": "Reaver Steed"
+  },
+  "Reckless Piercing": {
+    "title": "Reckless Piercing"
+  },
+  "Regeneration Aura": {
+    "title": "Regeneration Aura"
+  },
+  "Reinforced Clay": {
+    "title": "Reinforced Clay"
+  },
+  "Relentless Assault": {
+    "title": "Relentless Assault"
+  },
+  "Relentless Aura": {
+    "title": "Relentless Aura"
+  },
+  "Relic Dagger": {
+    "title": "Relic Dagger"
+  },
+  "Relic Guardian": {
+    "title": "Relic Guardian"
+  },
+  "Remplace Dual Hand Weapons": {
+    "title": "Remplace Dual Hand Weapons"
+  },
+  "Remplace Giant Infected Claws": {
+    "title": "Remplace Giant Infected Claws"
+  },
+  "Remplace Great Weapon": {
+    "title": "Remplace Great Weapon"
+  },
+  "Remplace Great Weapon Crew": {
+    "title": "Remplace Great Weapon Crew"
+  },
+  "Remplace Hand Weapon": {
+    "title": "Remplace Hand Weapon"
+  },
+  "Remplace Heavy Dark Bolts": {
+    "title": "Remplace Heavy Dark Bolts"
+  },
+  "Remplace Hell-Fire Cannon": {
+    "title": "Remplace Hell-Fire Cannon"
+  },
+  "Remplace Hell-Fire Gun": {
+    "title": "Remplace Hell-Fire Gun"
+  },
+  "Remplace Hexed Sword": {
+    "title": "Remplace Hexed Sword"
+  },
+  "Remplace Hooves et Chariot Shock": {
+    "title": "Remplace Hooves et Chariot Shock"
+  },
+  "Remplace Javelins": {
+    "title": "Remplace Javelins"
+  },
+  "Remplace jusqu'à deux Hand Weapons": {
+    "title": "Remplace jusqu'à deux Hand Weapons"
+  },
+  "Remplace jusqu'à deux Hexed Swords": {
+    "title": "Remplace jusqu'à deux Hexed Swords"
+  },
+  "Remplace n'importe quel Daemon Hammer": {
+    "title": "Remplace n'importe quel Daemon Hammer"
+  },
+  "Remplace Raid Master": {
+    "title": "Remplace Raid Master"
+  },
+  "Remplace Rapid Shortbow": {
+    "title": "Remplace Rapid Shortbow"
+  },
+  "Remplace Smashing Claws": {
+    "title": "Remplace Smashing Claws"
+  },
+  "Remplace Throwing Axes": {
+    "title": "Remplace Throwing Axes"
+  },
+  "Remplace tous les Bounding Advances": {
+    "title": "Remplace tous les Bounding Advances"
+  },
+  "Remplace tous les Daemon Swords": {
+    "title": "Remplace tous les Daemon Swords"
+  },
+  "Remplace tous les Dark Bolts": {
+    "title": "Remplace tous les Dark Bolts"
+  },
+  "Remplace tous les Dual Flail-Hammers": {
+    "title": "Remplace tous les Dual Flail-Hammers"
+  },
+  "Remplace tous les Dual Hand Weapons": {
+    "title": "Remplace tous les Dual Hand Weapons"
+  },
+  "Remplace tous les Dual Hand Weapons et Tramples": {
+    "title": "Remplace tous les Dual Hand Weapons et Tramples"
+  },
+  "Remplace tous les Great Weapons": {
+    "title": "Remplace tous les Great Weapons"
+  },
+  "Remplace tous les Hand Weapons": {
+    "title": "Remplace tous les Hand Weapons"
+  },
+  "Remplace tous les Hand Weapons et Heavy Tramples": {
+    "title": "Remplace tous les Hand Weapons et Heavy Tramples"
+  },
+  "Remplace tous les Hand Weapons et Tramples": {
+    "title": "Remplace tous les Hand Weapons et Tramples"
+  },
+  "Remplace tous les Hexed Bows": {
+    "title": "Remplace tous les Hexed Bows"
+  },
+  "Remplace tous les Hexed Swords": {
+    "title": "Remplace tous les Hexed Swords"
+  },
+  "Remplace tous les Infected Bites": {
+    "title": "Remplace tous les Infected Bites"
+  },
+  "Remplace tous les Jagged Teeths": {
+    "title": "Remplace tous les Jagged Teeths"
+  },
+  "Remplace tous les Javelins": {
+    "title": "Remplace tous les Javelins"
+  },
+  "Remplace tous les Lances": {
+    "title": "Remplace tous les Lances"
+  },
+  "Remplace tous les Sharp Claws": {
+    "title": "Remplace tous les Sharp Claws"
+  },
+  "Remplace tous les Throw Rocks et Strikes": {
+    "title": "Remplace tous les Throw Rocks et Strikes"
+  },
+  "Remplace Triple Jaws": {
+    "title": "Remplace Triple Jaws"
+  },
+  "Remplace un Dual Hand Weapons": {
+    "title": "Remplace un Dual Hand Weapons"
+  },
+  "Remplace un Hand Weapon": {
+    "title": "Remplace un Hand Weapon"
+  },
+  "Remplace un Sharp Claws": {
+    "title": "Remplace un Sharp Claws"
+  },
+  "Remplace Vortex of Mutation": {
+    "title": "Remplace Vortex of Mutation"
+  },
+  "Rending in Melee": {
+    "title": "Rending in Melee"
+  },
+  "Repair Nanobots": {
+    "title": "Repair Nanobots"
+  },
+  "Repeater Bolt Thrower": {
+    "title": "Repeater Bolt Thrower"
+  },
+  "Repeater Crossbow": {
+    "title": "Repeater Crossbow"
+  },
+  "Repeater Crossbow Crew": {
+    "title": "Repeater Crossbow Crew"
+  },
+  "Repeater Handbow": {
+    "title": "Repeater Handbow"
+  },
+  "Repeater Realm-Bolt Thrower": {
+    "title": "Repeater Realm-Bolt Thrower"
+  },
+  "Repel Ambushers": {
+    "title": "Repel Ambushers"
+  },
+  "Retaliate": {
+    "title": "Retaliate"
+  },
+  "Retreating Strike": {
+    "title": "Retreating Strike"
+  },
+  "Retriever Hound": {
+    "title": "Retriever Hound"
+  },
+  "Ripper Bio-Mortar": {
+    "title": "Ripper Bio-Mortar"
+  },
+  "Ripper Cannon": {
+    "title": "Ripper Cannon"
+  },
+  "Ripper Gun": {
+    "title": "Ripper Gun"
+  },
+  "Ripper Psy-Blast": {
+    "title": "Ripper Psy-Blast"
+  },
+  "Ripper Psy-Burst": {
+    "title": "Ripper Psy-Burst"
+  },
+  "Ripper Stingers": {
+    "title": "Ripper Stingers"
+  },
+  "Ripper-Spine Launcher": {
+    "title": "Ripper-Spine Launcher"
+  },
+  "Ripper-Spine Shooter": {
+    "title": "Ripper-Spine Shooter"
+  },
+  "Ritual Blade": {
+    "title": "Ritual Blade"
+  },
+  "Ritual Cannon": {
+    "title": "Ritual Cannon"
+  },
+  "Ritual Claws": {
+    "title": "Ritual Claws"
+  },
+  "Ritual Sword": {
+    "title": "Ritual Sword"
+  },
+  "Robo-Frame Horse": {
+    "title": "Robo-Frame Horse"
+  },
+  "Robo-Hulk": {
+    "title": "Robo-Hulk"
+  },
+  "Robot Lord": {
+    "title": "Robot Lord"
+  },
+  "Robot Snakes": {
+    "title": "Robot Snakes"
+  },
+  "Rock Breed": {
+    "title": "Rock Breed"
+  },
+  "Rock Storm": {
+    "title": "Rock Storm"
+  },
+  "Rocket Battery": {
+    "title": "Rocket Battery"
+  },
+  "Rocket Launcher": {
+    "title": "Rocket Launcher"
+  },
+  "Rocket Pistol": {
+    "title": "Rocket Pistol"
+  },
+  "Rocket Salvo": {
+    "title": "Rocket Salvo"
+  },
+  "Roller Shock": {
+    "title": "Roller Shock"
+  },
+  "Rot Wave": {
+    "title": "Rot Wave"
+  },
+  "Royal Dragon": {
+    "title": "Royal Dragon"
+  },
+  "Rusted Claws": {
+    "title": "Rusted Claws"
+  },
+  "Rusty Blade": {
+    "title": "Rusty Blade"
+  },
+  "Sabertooth Titan": {
+    "title": "Sabertooth Titan"
+  },
+  "Sacred Mirror": {
+    "title": "Sacred Mirror"
+  },
+  "Salve de Rocket": {
+    "title": "Salve de Rocket"
+  },
+  "Sans peur": {
+    "title": "Sans peur"
+  },
+  "Sans Peur": {
+    "title": "Sans Peur"
+  },
+  "Sawblade Drone": {
+    "title": "Sawblade Drone"
+  },
+  "Scatter Cannon": {
+    "title": "Scatter Cannon"
+  },
+  "Scatter-Sling": {
+    "title": "Scatter-Sling"
+  },
+  "Scavenger Beast": {
+    "title": "Scavenger Beast"
+  },
+  "Scourge": {
+    "title": "Scourge"
+  },
+  "Scout": {
+    "title": "Scout"
+  },
+  "Scout Aura": {
+    "title": "Scout Aura"
+  },
+  "Scrap Pistol": {
+    "title": "Scrap Pistol"
+  },
+  "Scrap Rifle": {
+    "title": "Scrap Rifle"
+  },
+  "Scrap Sniper Carbine": {
+    "title": "Scrap Sniper Carbine"
+  },
+  "Scrap Sniper Rifle": {
+    "title": "Scrap Sniper Rifle"
+  },
+  "Screecher Chariot": {
+    "title": "Screecher Chariot"
+  },
+  "Screechers": {
+    "title": "Screechers"
+  },
+  "Screened": {
+    "title": "Screened"
+  },
+  "Sea Drake": {
+    "title": "Sea Drake"
+  },
+  "Sea Guard": {
+    "title": "Sea Guard"
+  },
+  "Sea Guardian": {
+    "title": "Sea Guardian"
+  },
+  "Sea Master": {
+    "title": "Sea Master"
+  },
+  "Sea Passage": {
+    "title": "Sea Passage"
+  },
+  "Sea Storm": {
+    "title": "Sea Storm"
+  },
+  "Sea-Wyrm": {
+    "title": "Sea-Wyrm"
+  },
+  "Searing Beam": {
+    "title": "Searing Beam"
+  },
+  "Searing Burst": {
+    "title": "Searing Burst"
+  },
+  "Seductive Reflection": {
+    "title": "Seductive Reflection"
+  },
+  "Seeker Bow": {
+    "title": "Seeker Bow"
+  },
+  "Seer Staff": {
+    "title": "Seer Staff"
+  },
+  "Seer Sword": {
+    "title": "Seer Sword"
+  },
+  "Self-Destruct": {
+    "title": "Self-Destruct"
+  },
+  "Self-Repair": {
+    "title": "Self-Repair"
+  },
+  "Sense Magic": {
+    "title": "Sense Magic"
+  },
+  "Sergeant": {
+    "title": "Sergeant"
+  },
+  "Serrated Blade": {
+    "title": "Serrated Blade"
+  },
+  "Serrated Claws": {
+    "title": "Serrated Claws"
+  },
+  "Serrated Tail": {
+    "title": "Serrated Tail"
+  },
+  "Sgt. Pistol": {
+    "title": "Sgt. Pistol"
+  },
+  "Sgt. Rifle": {
+    "title": "Sgt. Rifle"
+  },
+  "Shade Scouts": {
+    "title": "Shade Scouts"
+  },
+  "Shadow Brothers": {
+    "title": "Shadow Brothers"
+  },
+  "Shadow Daggers": {
+    "title": "Shadow Daggers"
+  },
+  "Shadow Dance": {
+    "title": "Shadow Dance"
+  },
+  "Shadow Hunter": {
+    "title": "Shadow Hunter"
+  },
+  "Shadow Leapers": {
+    "title": "Shadow Leapers"
+  },
+  "Shadow Sisters": {
+    "title": "Shadow Sisters"
+  },
+  "Shadow Synapses": {
+    "title": "Shadow Synapses"
+  },
+  "Shaman": {
+    "title": "Shaman"
+  },
+  "Shaman Staff": {
+    "title": "Shaman Staff"
+  },
+  "Shark Attack": {
+    "title": "Shark Attack"
+  },
+  "Sharp Beak": {
+    "title": "Sharp Beak"
+  },
+  "Sharp Claws": {
+    "title": "Sharp Claws"
+  },
+  "Sharp Claws, Effrayant (1), Volant, Coriace (6)": {
+    "title": "Sharp Claws, Effrayant (1), Volant, Coriace (6)"
+  },
+  "Sharp Claws, Rapide, Effrayant (1), Coriace (3)": {
+    "title": "Sharp Claws, Rapide, Effrayant (1), Coriace (3)"
+  },
+  "Sharp Pincers": {
+    "title": "Sharp Pincers"
+  },
+  "Sharp Teeth": {
+    "title": "Sharp Teeth"
+  },
+  "Sharptongue": {
+    "title": "Sharptongue"
+  },
+  "Shatter": {
+    "title": "Shatter"
+  },
+  "Shield of Vengeance": {
+    "title": "Shield of Vengeance"
+  },
+  "Shielded": {
+    "title": "Shielded"
+  },
+  "Shifting Form": {
+    "title": "Shifting Form"
+  },
+  "Shock Bolt Ballista": {
+    "title": "Shock Bolt Ballista"
+  },
+  "Shooter Brood": {
+    "title": "Shooter Brood"
+  },
+  "Shooter Grunts": {
+    "title": "Shooter Grunts"
+  },
+  "Shortbow": {
+    "title": "Shortbow"
+  },
+  "Shortbow, Strike": {
+    "title": "Shortbow, Strike"
+  },
+  "Shortling Ambush": {
+    "title": "Shortling Ambush"
+  },
+  "Shotbow": {
+    "title": "Shotbow"
+  },
+  "Shotgun": {
+    "title": "Shotgun"
+  },
+  "Shoulder-Cannons": {
+    "title": "Shoulder-Cannons"
+  },
+  "Shrapnel Bombs": {
+    "title": "Shrapnel Bombs"
+  },
+  "Shred Long Pistol": {
+    "title": "Shred Long Pistol"
+  },
+  "Shred when Shooting Aura": {
+    "title": "Shred when Shooting Aura"
+  },
+  "Shredder Bio-Artillery": {
+    "title": "Shredder Bio-Artillery"
+  },
+  "Shredder Bio-Mortar": {
+    "title": "Shredder Bio-Mortar"
+  },
+  "Shredder Cannon": {
+    "title": "Shredder Cannon"
+  },
+  "Shredder Gun": {
+    "title": "Shredder Gun"
+  },
+  "Shredder Gun Array": {
+    "title": "Shredder Gun Array"
+  },
+  "Shredder Pistol": {
+    "title": "Shredder Pistol"
+  },
+  "Shredder Rifle": {
+    "title": "Shredder Rifle"
+  },
+  "Shredder-Shooter": {
+    "title": "Shredder-Shooter"
+  },
+  "Shrouding Mist": {
+    "title": "Shrouding Mist"
+  },
+  "Side-Cannon Array": {
+    "title": "Side-Cannon Array"
+  },
+  "Siege-Breaker Hammer": {
+    "title": "Siege-Breaker Hammer"
+  },
+  "Siege-Breaker Sword": {
+    "title": "Siege-Breaker Sword"
+  },
+  "Silent Assassin": {
+    "title": "Silent Assassin"
+  },
+  "Silver Cavalry": {
+    "title": "Silver Cavalry"
+  },
+  "Silver Steed": {
+    "title": "Silver Steed"
+  },
+  "Skewer Launcher": {
+    "title": "Skewer Launcher"
+  },
+  "Skewer-Lance": {
+    "title": "Skewer-Lance"
+  },
+  "Skimmer Bike": {
+    "title": "Skimmer Bike"
+  },
+  "Skull-Shot Cannon": {
+    "title": "Skull-Shot Cannon"
+  },
+  "Sky Blaze": {
+    "title": "Sky Blaze"
+  },
+  "Slashing Blade": {
+    "title": "Slashing Blade"
+  },
+  "Slashing Claws": {
+    "title": "Slashing Claws"
+  },
+  "Slaughter Beast": {
+    "title": "Slaughter Beast"
+  },
+  "Slaughter Claws": {
+    "title": "Slaughter Claws"
+  },
+  "Slaughter Master": {
+    "title": "Slaughter Master"
+  },
+  "Slayer": {
+    "title": "Slayer"
+  },
+  "Slayer Mark": {
+    "title": "Slayer Mark"
+  },
+  "Slayerbolt Crossbow": {
+    "title": "Slayerbolt Crossbow"
+  },
+  "Slayerbolt Crossbow Crew": {
+    "title": "Slayerbolt Crossbow Crew"
+  },
+  "Slimey Beast": {
+    "title": "Slimey Beast"
+  },
+  "Sling": {
+    "title": "Sling"
+  },
+  "Slingshot": {
+    "title": "Slingshot"
+  },
+  "Smasher Gun": {
+    "title": "Smasher Gun"
+  },
+  "Smashing Claws": {
+    "title": "Smashing Claws"
+  },
+  "Smashing Club": {
+    "title": "Smashing Club"
+  },
+  "Smoke Bombs": {
+    "title": "Smoke Bombs"
+  },
+  "Snake Master": {
+    "title": "Snake Master"
+  },
+  "Snake Swarms": {
+    "title": "Snake Swarms"
+  },
+  "Snatcher Lord": {
+    "title": "Snatcher Lord"
+  },
+  "Sniff Out Threats": {
+    "title": "Sniff Out Threats"
+  },
+  "Sniper Carbine": {
+    "title": "Sniper Carbine"
+  },
+  "Sniper Rifle": {
+    "title": "Sniper Rifle"
+  },
+  "Sniper Shotgun": {
+    "title": "Sniper Shotgun"
+  },
+  "Solar Great Sword": {
+    "title": "Solar Great Sword"
+  },
+  "Solitaire Assassin": {
+    "title": "Solitaire Assassin"
+  },
+  "Solitaire Suit": {
+    "title": "Solitaire Suit"
+  },
+  "Song of Banishment": {
+    "title": "Song of Banishment"
+  },
+  "Song of War": {
+    "title": "Song of War"
+  },
+  "Sorcerer": {
+    "title": "Sorcerer"
+  },
+  "Sorcerer Staff": {
+    "title": "Sorcerer Staff"
+  },
+  "Soul Cannon": {
+    "title": "Soul Cannon"
+  },
+  "Soul Claws": {
+    "title": "Soul Claws"
+  },
+  "Soul Collector": {
+    "title": "Soul Collector"
+  },
+  "Soul Daemon of Change": {
+    "title": "Soul Daemon of Change"
+  },
+  "Soul Daemon of Lust": {
+    "title": "Soul Daemon of Lust"
+  },
+  "Soul Daemon of Plague": {
+    "title": "Soul Daemon of Plague"
+  },
+  "Soul Daemon of War": {
+    "title": "Soul Daemon of War"
+  },
+  "Soul Sword": {
+    "title": "Soul Sword"
+  },
+  "Soul-Snatchers": {
+    "title": "Soul-Snatchers"
+  },
+  "Spark-Pulse Caster": {
+    "title": "Spark-Pulse Caster"
+  },
+  "Spark-Sniper Carbine": {
+    "title": "Spark-Sniper Carbine"
+  },
+  "Spawn": {
+    "title": "Spawn"
+  },
+  "Spawning Great Beast": {
+    "title": "Spawning Great Beast"
+  },
+  "Spear": {
+    "title": "Spear"
+  },
+  "Spear Crew": {
+    "title": "Spear Crew"
+  },
+  "Spectacle of Death": {
+    "title": "Spectacle of Death"
+  },
+  "Spell Conduit": {
+    "title": "Spell Conduit"
+  },
+  "Spell Drain": {
+    "title": "Spell Drain"
+  },
+  "Spell Master": {
+    "title": "Spell Master"
+  },
+  "Spell Resistance": {
+    "title": "Spell Resistance"
+  },
+  "Spew Bile": {
+    "title": "Spew Bile"
+  },
+  "Spider Clan": {
+    "title": "Spider Clan"
+  },
+  "Spider Fangs": {
+    "title": "Spider Fangs"
+  },
+  "Spider Shrine": {
+    "title": "Spider Shrine"
+  },
+  "Spider Walker": {
+    "title": "Spider Walker"
+  },
+  "Spike-Shooter": {
+    "title": "Spike-Shooter"
+  },
+  "Spiked Claws": {
+    "title": "Spiked Claws"
+  },
+  "Spiked Collar": {
+    "title": "Spiked Collar"
+  },
+  "Spiked Collars": {
+    "title": "Spiked Collars"
+  },
+  "Spiked Tail": {
+    "title": "Spiked Tail"
+  },
+  "Spiked Tentacles": {
+    "title": "Spiked Tentacles"
+  },
+  "Spirit Armor": {
+    "title": "Spirit Armor"
+  },
+  "Spirit Host": {
+    "title": "Spirit Host"
+  },
+  "Spirit Wind": {
+    "title": "Spirit Wind"
+  },
+  "Spit Flames": {
+    "title": "Spit Flames"
+  },
+  "Spit Venom": {
+    "title": "Spit Venom"
+  },
+  "Spite Blades": {
+    "title": "Spite Blades"
+  },
+  "Splash": {
+    "title": "Splash"
+  },
+  "Splinter-Barb Bow": {
+    "title": "Splinter-Barb Bow"
+  },
+  "Sponson Heavy Flamer": {
+    "title": "Sponson Heavy Flamer"
+  },
+  "Sponson Heavy Flamer Cannons": {
+    "title": "Sponson Heavy Flamer Cannons"
+  },
+  "Sponson Heavy Flamers": {
+    "title": "Sponson Heavy Flamers"
+  },
+  "Sponson Heavy Laser Cannons": {
+    "title": "Sponson Heavy Laser Cannons"
+  },
+  "Sponson Heavy Machineguns": {
+    "title": "Sponson Heavy Machineguns"
+  },
+  "Sponson Laser Cannons": {
+    "title": "Sponson Laser Cannons"
+  },
+  "Sponson Linked Heavy Rifle-Arrays": {
+    "title": "Sponson Linked Heavy Rifle-Arrays"
+  },
+  "Spore Bombs": {
+    "title": "Spore Bombs"
+  },
+  "Spore Burst": {
+    "title": "Spore Burst"
+  },
+  "Spore Cannon": {
+    "title": "Spore Cannon"
+  },
+  "Spore Carrier": {
+    "title": "Spore Carrier"
+  },
+  "Spore Mortar": {
+    "title": "Spore Mortar"
+  },
+  "Spotter Rat": {
+    "title": "Spotter Rat"
+  },
+  "Spout Flames": {
+    "title": "Spout Flames"
+  },
+  "Spread Madness": {
+    "title": "Spread Madness"
+  },
+  "Spy-Assassin Sniper": {
+    "title": "Spy-Assassin Sniper"
+  },
+  "Stalk Master": {
+    "title": "Stalk Master"
+  },
+  "Star Greatmace": {
+    "title": "Star Greatmace"
+  },
+  "Star-Spear": {
+    "title": "Star-Spear"
+  },
+  "Steadfast": {
+    "title": "Steadfast"
+  },
+  "Steadfast Aura": {
+    "title": "Steadfast Aura"
+  },
+  "Steady Vanguard": {
+    "title": "Steady Vanguard"
+  },
+  "Stealth Aura": {
+    "title": "Stealth Aura"
+  },
+  "Stealth Buff": {
+    "title": "Stealth Buff"
+  },
+  "Steam Tank of Water": {
+    "title": "Steam Tank of Water"
+  },
+  "Stomp": {
+    "title": "Stomp"
+  },
+  "Stone Thrower": {
+    "title": "Stone Thrower"
+  },
+  "Stone Tribe": {
+    "title": "Stone Tribe"
+  },
+  "Storm Caller": {
+    "title": "Storm Caller"
+  },
+  "Storm Chariot": {
+    "title": "Storm Chariot"
+  },
+  "Storm of Change": {
+    "title": "Storm of Change"
+  },
+  "Storm of Lust": {
+    "title": "Storm of Lust"
+  },
+  "Storm of Plague": {
+    "title": "Storm of Plague"
+  },
+  "Storm of War": {
+    "title": "Storm of War"
+  },
+  "Storm Sword": {
+    "title": "Storm Sword"
+  },
+  "Storm Tridents": {
+    "title": "Storm Tridents"
+  },
+  "Storm Wave": {
+    "title": "Storm Wave"
+  },
+  "Strafing AA-Missiles": {
+    "title": "Strafing AA-Missiles"
+  },
+  "Strafing Acid Launchers": {
+    "title": "Strafing Acid Launchers"
+  },
+  "Strafing Gatling Cannons": {
+    "title": "Strafing Gatling Cannons"
+  },
+  "Strafing Heavy Fusion Rifles": {
+    "title": "Strafing Heavy Fusion Rifles"
+  },
+  "Strafing Heavy Machineguns": {
+    "title": "Strafing Heavy Machineguns"
+  },
+  "Strafing Hook-Claw Launchers": {
+    "title": "Strafing Hook-Claw Launchers"
+  },
+  "Strafing Interceptor AA-Cannon": {
+    "title": "Strafing Interceptor AA-Cannon"
+  },
+  "Strafing Ion Rifle Array": {
+    "title": "Strafing Ion Rifle Array"
+  },
+  "Strafing Laser Cannons": {
+    "title": "Strafing Laser Cannons"
+  },
+  "Strafing Laser Machinegun": {
+    "title": "Strafing Laser Machinegun"
+  },
+  "Strafing Light Laser Cannon": {
+    "title": "Strafing Light Laser Cannon"
+  },
+  "Strafing Linked Heavy Rifle-Arrays": {
+    "title": "Strafing Linked Heavy Rifle-Arrays"
+  },
+  "Strafing Linked Missile-Arrays": {
+    "title": "Strafing Linked Missile-Arrays"
+  },
+  "Strafing Photon Cannons": {
+    "title": "Strafing Photon Cannons"
+  },
+  "Strafing Photon Gun Array": {
+    "title": "Strafing Photon Gun Array"
+  },
+  "Strafing Plasma Cannons": {
+    "title": "Strafing Plasma Cannons"
+  },
+  "Strafing Radium Ray Cannon": {
+    "title": "Strafing Radium Ray Cannon"
+  },
+  "Strafing Ripper Guns": {
+    "title": "Strafing Ripper Guns"
+  },
+  "Strafing Rocket Launcher": {
+    "title": "Strafing Rocket Launcher"
+  },
+  "Strafing Stalker-Bugs": {
+    "title": "Strafing Stalker-Bugs"
+  },
+  "Strafing Toxin Breath": {
+    "title": "Strafing Toxin Breath"
+  },
+  "Strafing Transonic Cannons": {
+    "title": "Strafing Transonic Cannons"
+  },
+  "Strafing Uranium Blaster": {
+    "title": "Strafing Uranium Blaster"
+  },
+  "Strangle-Root": {
+    "title": "Strangle-Root"
+  },
+  "Strike": {
+    "title": "Strike"
+  },
+  "Suit-Carabines à Fusion de Coque": {
+    "title": "Suit-Carabines à Fusion de Coque"
+  },
+  "Suit-Fusers": {
+    "title": "Suit-Fusers"
+  },
+  "Suit-Fusils Broyeurs de Coque": {
+    "title": "Suit-Fusils Broyeurs de Coque"
+  },
+  "Suit-Guns": {
+    "title": "Suit-Guns"
+  },
+  "Suit-Helixes": {
+    "title": "Suit-Helixes"
+  },
+  "Suit-Hull Long Rifles": {
+    "title": "Suit-Hull Long Rifles"
+  },
+  "Suit-Hull Plasma Rifles": {
+    "title": "Suit-Hull Plasma Rifles"
+  },
+  "Suit-Hypersonics": {
+    "title": "Suit-Hypersonics"
+  },
+  "Suit-Lance-Flammes de Coque": {
+    "title": "Suit-Lance-Flammes de Coque"
+  },
+  "Suit-Missiles": {
+    "title": "Suit-Missiles"
+  },
+  "Suit-Mortars": {
+    "title": "Suit-Mortars"
+  },
+  "Suit-Mortiers de Coque": {
+    "title": "Suit-Mortiers de Coque"
+  },
+  "Suit-Plasmas": {
+    "title": "Suit-Plasmas"
+  },
+  "Suit-Salves de Missiles de Coque": {
+    "title": "Suit-Salves de Missiles de Coque"
+  },
+  "Suit-Shredders": {
+    "title": "Suit-Shredders"
+  },
+  "Summon": {
+    "title": "Summon"
+  },
+  "Summon Storm": {
+    "title": "Summon Storm"
+  },
+  "Summoned Tendrils": {
+    "title": "Summoned Tendrils"
+  },
+  "Super-Heavy Cannon": {
+    "title": "Super-Heavy Cannon"
+  },
+  "Support Bike": {
+    "title": "Support Bike"
+  },
+  "Support Brothers": {
+    "title": "Support Brothers"
+  },
+  "Support Crossbow": {
+    "title": "Support Crossbow"
+  },
+  "Support Grunts": {
+    "title": "Support Grunts"
+  },
+  "Support Platform": {
+    "title": "Support Platform"
+  },
+  "Support Wagon": {
+    "title": "Support Wagon"
+  },
+  "Surprise Attack": {
+    "title": "Surprise Attack"
+  },
+  "Swarm Brood": {
+    "title": "Swarm Brood"
+  },
+  "Swarm Carrier": {
+    "title": "Swarm Carrier"
+  },
+  "Swarm-Bringer Beast": {
+    "title": "Swarm-Bringer Beast"
+  },
+  "Sweeping Titan Strike": {
+    "title": "Sweeping Titan Strike"
+  },
+  "Swift": {
+    "title": "Swift"
+  },
+  "Swift Buff": {
+    "title": "Swift Buff"
+  },
+  "Symbol of Change": {
+    "title": "Symbol of Change"
+  },
+  "Symbol of Lust": {
+    "title": "Symbol of Lust"
+  },
+  "Symbol of Plague": {
+    "title": "Symbol of Plague"
+  },
+  "Symbol of War": {
+    "title": "Symbol of War"
+  },
+  "Synapse Beasts": {
+    "title": "Synapse Beasts"
+  },
+  "Synapse Burrower": {
+    "title": "Synapse Burrower"
+  },
+  "Synapse Tyrant": {
+    "title": "Synapse Tyrant"
+  },
+  "Synaptic Psy-Blast": {
+    "title": "Synaptic Psy-Blast"
+  },
+  "Synaptic Psy-Burst": {
+    "title": "Synaptic Psy-Burst"
+  },
+  "Synaptic Relay": {
+    "title": "Synaptic Relay"
+  },
+  "Tail Spike": {
+    "title": "Tail Spike"
+  },
+  "Tail Strike": {
+    "title": "Tail Strike"
+  },
+  "Takedown Shot": {
+    "title": "Takedown Shot"
+  },
+  "Takedown Strike": {
+    "title": "Takedown Strike"
+  },
+  "Tank Cannon": {
+    "title": "Tank Cannon"
+  },
+  "Targeting Array": {
+    "title": "Targeting Array"
+  },
+  "Technomancer": {
+    "title": "Technomancer"
+  },
+  "Technomancer Staff": {
+    "title": "Technomancer Staff"
+  },
+  "Teleport": {
+    "title": "Teleport"
+  },
+  "Teleport Aura": {
+    "title": "Teleport Aura"
+  },
+  "Teleport Jetpack": {
+    "title": "Teleport Jetpack"
+  },
+  "Terrifying Fireworks": {
+    "title": "Terrifying Fireworks"
+  },
+  "Terrifying Fury": {
+    "title": "Terrifying Fury"
+  },
+  "Terrifying Roar": {
+    "title": "Terrifying Roar"
+  },
+  "Territorial Beast": {
+    "title": "Territorial Beast"
+  },
+  "Terror Seeker": {
+    "title": "Terror Seeker"
+  },
+  "The Founder's Banner": {
+    "title": "The Founder's Banner"
+  },
+  "Thorn Field": {
+    "title": "Thorn Field"
+  },
+  "Throne Crew": {
+    "title": "Throne Crew"
+  },
+  "Throne of Blood": {
+    "title": "Throne of Blood"
+  },
+  "Throne of Plague": {
+    "title": "Throne of Plague"
+  },
+  "Throw Rocks": {
+    "title": "Throw Rocks"
+  },
+  "Throwing Axes": {
+    "title": "Throwing Axes"
+  },
+  "Throwing Axes, Hand Weapon": {
+    "title": "Throwing Axes, Hand Weapon"
+  },
+  "Throwing Darts": {
+    "title": "Throwing Darts"
+  },
+  "Throwing Knives": {
+    "title": "Throwing Knives"
+  },
+  "Throwing Stars": {
+    "title": "Throwing Stars"
+  },
+  "Thruster Bike": {
+    "title": "Thruster Bike"
+  },
+  "Thunder Bolt Ballista": {
+    "title": "Thunder Bolt Ballista"
+  },
+  "Thunder Crossbow": {
+    "title": "Thunder Crossbow"
+  },
+  "Thunder Handbow": {
+    "title": "Thunder Handbow"
+  },
+  "Tidemage": {
+    "title": "Tidemage"
+  },
+  "Tidemage Staff": {
+    "title": "Tidemage Staff"
+  },
+  "Tinkering Inventor": {
+    "title": "Tinkering Inventor"
+  },
+  "Titan Dual-Glaive": {
+    "title": "Titan Dual-Glaive"
+  },
+  "Titan Fist": {
+    "title": "Titan Fist"
+  },
+  "Titan Great Mace": {
+    "title": "Titan Great Mace"
+  },
+  "Titan Jade Hammer": {
+    "title": "Titan Jade Hammer"
+  },
+  "Titan Mecha-Beast": {
+    "title": "Titan Mecha-Beast"
+  },
+  "Titan Sword": {
+    "title": "Titan Sword"
+  },
+  "Titanic Crushing": {
+    "title": "Titanic Crushing"
+  },
+  "Titanic Pounding": {
+    "title": "Titanic Pounding"
+  },
+  "Total Seizure": {
+    "title": "Total Seizure"
+  },
+  "Town Chief": {
+    "title": "Town Chief"
+  },
+  "Toxic Potions": {
+    "title": "Toxic Potions"
+  },
+  "Toxin Blaster": {
+    "title": "Toxin Blaster"
+  },
+  "Toxin Bombs": {
+    "title": "Toxin Bombs"
+  },
+  "Toxin Carbine": {
+    "title": "Toxin Carbine"
+  },
+  "Toxin Catapult": {
+    "title": "Toxin Catapult"
+  },
+  "Toxin Claws": {
+    "title": "Toxin Claws"
+  },
+  "Toxin Claws, Coriace (3)": {
+    "title": "Toxin Claws, Coriace (3)"
+  },
+  "Toxin Fangs": {
+    "title": "Toxin Fangs"
+  },
+  "Toxin Jaws": {
+    "title": "Toxin Jaws"
+  },
+  "Toxin Maw": {
+    "title": "Toxin Maw"
+  },
+  "Toxin Mortar": {
+    "title": "Toxin Mortar"
+  },
+  "Toxin Pistol": {
+    "title": "Toxin Pistol"
+  },
+  "Toxin Spit": {
+    "title": "Toxin Spit"
+  },
+  "Toxin Stinger": {
+    "title": "Toxin Stinger"
+  },
+  "Toxin Vomit": {
+    "title": "Toxin Vomit"
+  },
+  "Toxin Whip": {
+    "title": "Toxin Whip"
+  },
+  "Toxin Whip & Serrated Blade": {
+    "title": "Toxin Whip & Serrated Blade"
+  },
+  "Toxin Whip & Slashing Blade": {
+    "title": "Toxin Whip & Slashing Blade"
+  },
+  "Toxin Whip-Limbs": {
+    "title": "Toxin Whip-Limbs"
+  },
+  "Toxin Whip-Tail": {
+    "title": "Toxin Whip-Tail"
+  },
+  "Trample": {
+    "title": "Trample"
+  },
+  "Transonic Cannon": {
+    "title": "Transonic Cannon"
+  },
+  "Transonic Carbine": {
+    "title": "Transonic Carbine"
+  },
+  "Transonic Pistol": {
+    "title": "Transonic Pistol"
+  },
+  "Transonic Scourges": {
+    "title": "Transonic Scourges"
+  },
+  "Transonic Turret-Array": {
+    "title": "Transonic Turret-Array"
+  },
+  "Transport Tank": {
+    "title": "Transport Tank"
+  },
+  "Trapper Net": {
+    "title": "Trapper Net"
+  },
+  "Tree Breed": {
+    "title": "Tree Breed"
+  },
+  "Tree Stomp": {
+    "title": "Tree Stomp"
+  },
+  "Treeman": {
+    "title": "Treeman"
+  },
+  "Trench Rifle": {
+    "title": "Trench Rifle"
+  },
+  "Tri-Hound Champion": {
+    "title": "Tri-Hound Champion"
+  },
+  "Tri-Scorpion Lord": {
+    "title": "Tri-Scorpion Lord"
+  },
+  "Tri-Scorpion Pistoleer": {
+    "title": "Tri-Scorpion Pistoleer"
+  },
+  "Triangulation Bots": {
+    "title": "Triangulation Bots"
+  },
+  "Trickster Assassin": {
+    "title": "Trickster Assassin"
+  },
+  "Trickster Suit": {
+    "title": "Trickster Suit"
+  },
+  "Triple Claws": {
+    "title": "Triple Claws"
+  },
+  "Triple Jaws": {
+    "title": "Triple Jaws"
+  },
+  "Triple Shortbow": {
+    "title": "Triple Shortbow"
+  },
+  "Tripod Queen": {
+    "title": "Tripod Queen"
+  },
+  "Tripod Walker": {
+    "title": "Tripod Walker"
+  },
+  "Troll Boss": {
+    "title": "Troll Boss"
+  },
+  "Troll Riders": {
+    "title": "Troll Riders"
+  },
+  "Troll Spears": {
+    "title": "Troll Spears"
+  },
+  "Troupe Lord": {
+    "title": "Troupe Lord"
+  },
+  "Turret Crossbow": {
+    "title": "Turret Crossbow"
+  },
+  "Turret Gunner": {
+    "title": "Turret Gunner"
+  },
+  "Twin Assault Fusion Rifles": {
+    "title": "Twin Assault Fusion Rifles"
+  },
+  "Twin Autocannon": {
+    "title": "Twin Autocannon"
+  },
+  "Twin Burst Cyclic Rifle": {
+    "title": "Twin Burst Cyclic Rifle"
+  },
+  "Twin Flamer Cannon": {
+    "title": "Twin Flamer Cannon"
+  },
+  "Twin Grenade Launchers": {
+    "title": "Twin Grenade Launchers"
+  },
+  "Twin Heavy Fusion Rifle": {
+    "title": "Twin Heavy Fusion Rifle"
+  },
+  "Twin Heavy Machinegun": {
+    "title": "Twin Heavy Machinegun"
+  },
+  "Twin Laser Cannon": {
+    "title": "Twin Laser Cannon"
+  },
+  "Twin Missile Launcher": {
+    "title": "Twin Missile Launcher"
+  },
+  "Twin Ripper Machinegun": {
+    "title": "Twin Ripper Machinegun"
+  },
+  "Twin Ripper Machineguns": {
+    "title": "Twin Ripper Machineguns"
+  },
+  "Twisted Illusion": {
+    "title": "Twisted Illusion"
+  },
+  "Tyrant Great Beast": {
+    "title": "Tyrant Great Beast"
+  },
+  "Unpredictable": {
+    "title": "Unpredictable"
+  },
+  "Unpredictable Fighter": {
+    "title": "Unpredictable Fighter"
+  },
+  "Unpredictable Fighter Aura": {
+    "title": "Unpredictable Fighter Aura"
+  },
+  "Unpredictable Fighter Mark": {
+    "title": "Unpredictable Fighter Mark"
+  },
+  "Unpredictable Shooter Aura": {
+    "title": "Unpredictable Shooter Aura"
+  },
+  "Unstoppable": {
+    "title": "Unstoppable"
+  },
+  "Unstoppable in Melee Aura": {
+    "title": "Unstoppable in Melee Aura"
+  },
+  "Unstoppable Mark": {
+    "title": "Unstoppable Mark"
+  },
+  "Unstoppable when Shooting": {
+    "title": "Unstoppable when Shooting"
+  },
+  "Unwieldy": {
+    "title": "Unwieldy"
+  },
+  "Uranium Blaster": {
+    "title": "Uranium Blaster"
+  },
+  "Uranium Blaster Cannon": {
+    "title": "Uranium Blaster Cannon"
+  },
+  "Uranium Dagger": {
+    "title": "Uranium Dagger"
+  },
+  "Uranium Shards": {
+    "title": "Uranium Shards"
+  },
+  "Vanguard": {
+    "title": "Vanguard"
+  },
+  "Vanguard Snake Master": {
+    "title": "Vanguard Snake Master"
+  },
+  "Veil of Madness": {
+    "title": "Veil of Madness"
+  },
+  "Venom Beasts": {
+    "title": "Venom Beasts"
+  },
+  "Venom Blast": {
+    "title": "Venom Blast"
+  },
+  "Venom Burrower": {
+    "title": "Venom Burrower"
+  },
+  "Venom Jaws": {
+    "title": "Venom Jaws"
+  },
+  "Venom Jaws, Rapide": {
+    "title": "Venom Jaws, Rapide"
+  },
+  "Venom Spurt": {
+    "title": "Venom Spurt"
+  },
+  "Venom-Dragonfly": {
+    "title": "Venom-Dragonfly"
+  },
+  "Versatile Defense": {
+    "title": "Versatile Defense"
+  },
+  "Versatile Defense Aura": {
+    "title": "Versatile Defense Aura"
+  },
+  "Versatile Expert": {
+    "title": "Versatile Expert"
+  },
+  "Versatile Reach": {
+    "title": "Versatile Reach"
+  },
+  "Veteran Assault Brothers": {
+    "title": "Veteran Assault Brothers"
+  },
+  "Veteran Battle Brothers": {
+    "title": "Veteran Battle Brothers"
+  },
+  "Veteran Combat Walker": {
+    "title": "Veteran Combat Walker"
+  },
+  "Veteran Master Brother": {
+    "title": "Veteran Master Brother"
+  },
+  "Vicious Fist": {
+    "title": "Vicious Fist"
+  },
+  "Vicious Jaws": {
+    "title": "Vicious Jaws"
+  },
+  "Vinci Artillery": {
+    "title": "Vinci Artillery"
+  },
+  "Vinci Leader": {
+    "title": "Vinci Leader"
+  },
+  "Vinci Scholar": {
+    "title": "Vinci Scholar"
+  },
+  "Vinci Tech": {
+    "title": "Vinci Tech"
+  },
+  "Voidspace Reapers": {
+    "title": "Voidspace Reapers"
+  },
+  "Volley Crossbow": {
+    "title": "Volley Crossbow"
+  },
+  "Volley Gun": {
+    "title": "Volley Gun"
+  },
+  "Volt-Cannon": {
+    "title": "Volt-Cannon"
+  },
+  "Volt-Rifle": {
+    "title": "Volt-Rifle"
+  },
+  "Voracious Jaws": {
+    "title": "Voracious Jaws"
+  },
+  "Vortex Beast": {
+    "title": "Vortex Beast"
+  },
+  "Vortex of Destruction": {
+    "title": "Vortex of Destruction"
+  },
+  "Vortex of Mutation": {
+    "title": "Vortex of Mutation"
+  },
+  "Walker Combat Fist": {
+    "title": "Walker Combat Fist"
+  },
+  "Walker Fist": {
+    "title": "Walker Fist"
+  },
+  "Wandering Chamane": {
+    "title": "Wandering Chamane"
+  },
+  "War Barbarian Champion": {
+    "title": "War Barbarian Champion"
+  },
+  "War Barbarian Horsemen": {
+    "title": "War Barbarian Horsemen"
+  },
+  "War Barbarian Hunters": {
+    "title": "War Barbarian Hunters"
+  },
+  "War Barbarian Raiders": {
+    "title": "War Barbarian Raiders"
+  },
+  "War Beast": {
+    "title": "War Beast"
+  },
+  "War Boon": {
+    "title": "War Boon"
+  },
+  "War Chariot": {
+    "title": "War Chariot"
+  },
+  "War Chosen Havoc Master": {
+    "title": "War Chosen Havoc Master"
+  },
+  "War Chosen Warriors": {
+    "title": "War Chosen Warriors"
+  },
+  "War Death-Mongers": {
+    "title": "War Death-Mongers"
+  },
+  "War Death-Reapers": {
+    "title": "War Death-Reapers"
+  },
+  "War Favour": {
+    "title": "War Favour"
+  },
+  "War Furies": {
+    "title": "War Furies"
+  },
+  "War Gore Reavers": {
+    "title": "War Gore Reavers"
+  },
+  "War Gore Warriors": {
+    "title": "War Gore Warriors"
+  },
+  "War Havoc Chariot": {
+    "title": "War Havoc Chariot"
+  },
+  "War Havoc Hounds": {
+    "title": "War Havoc Hounds"
+  },
+  "War Havoc Knights": {
+    "title": "War Havoc Knights"
+  },
+  "War Havoc Master": {
+    "title": "War Havoc Master"
+  },
+  "War Havoc Shrine": {
+    "title": "War Havoc Shrine"
+  },
+  "War Master": {
+    "title": "War Master"
+  },
+  "War Mutants": {
+    "title": "War Mutants"
+  },
+  "War Prince": {
+    "title": "War Prince"
+  },
+  "War Soul Spawns": {
+    "title": "War Soul Spawns"
+  },
+  "War Throne": {
+    "title": "War Throne"
+  },
+  "War Warriors": {
+    "title": "War Warriors"
+  },
+  "War Whip": {
+    "title": "War Whip"
+  },
+  "War Wrath Beast": {
+    "title": "War Wrath Beast"
+  },
+  "War-Shark Riders": {
+    "title": "War-Shark Riders"
+  },
+  "Warbound": {
+    "title": "Warbound"
+  },
+  "Warden": {
+    "title": "Warden"
+  },
+  "Wardroid": {
+    "title": "Wardroid"
+  },
+  "Warlock": {
+    "title": "Warlock"
+  },
+  "Warp Gate": {
+    "title": "Warp Gate"
+  },
+  "Warrior Envoy": {
+    "title": "Warrior Envoy"
+  },
+  "Warriors": {
+    "title": "Warriors"
+  },
+  "Watch Master": {
+    "title": "Watch Master"
+  },
+  "Wave Spurt": {
+    "title": "Wave Spurt"
+  },
+  "Wave Strike": {
+    "title": "Wave Strike"
+  },
+  "Wave-Step": {
+    "title": "Wave-Step"
+  },
+  "Weapon Master": {
+    "title": "Weapon Master"
+  },
+  "Weapon Team": {
+    "title": "Weapon Team"
+  },
+  "Weaving Branch": {
+    "title": "Weaving Branch"
+  },
+  "Web Catapult": {
+    "title": "Web Catapult"
+  },
+  "Whip-Root": {
+    "title": "Whip-Root"
+  },
+  "Whirling Blades": {
+    "title": "Whirling Blades"
+  },
+  "Widowmaker": {
+    "title": "Widowmaker"
+  },
+  "Wild Hunter": {
+    "title": "Wild Hunter"
+  },
+  "Winged Hound": {
+    "title": "Winged Hound"
+  },
+  "Winged Titan": {
+    "title": "Winged Titan"
+  },
+  "Winged Wardens": {
+    "title": "Winged Wardens"
+  },
+  "Wings": {
+    "title": "Wings"
+  },
+  "Witch Crew": {
+    "title": "Witch Crew"
+  },
+  "Witch Master": {
+    "title": "Witch Master"
+  },
+  "Wizard": {
+    "title": "Wizard"
+  },
+  "Wolf Chariot": {
+    "title": "Wolf Chariot"
+  },
+  "Wolf Clan": {
+    "title": "Wolf Clan"
+  },
+  "Wood Elves": {
+    "title": "Wood Elves"
+  },
+  "Wraith Seer": {
+    "title": "Wraith Seer"
+  },
+  "Wraith Spear": {
+    "title": "Wraith Spear"
+  },
+  "Wraith Staff": {
+    "title": "Wraith Staff"
+  },
+  "Wraith Strike": {
+    "title": "Wraith Strike"
+  },
+  "Wraith-Shard": {
+    "title": "Wraith-Shard"
+  },
+  "Wraith-Shard Vault": {
+    "title": "Wraith-Shard Vault"
+  },
+  "Wrathful Blade": {
+    "title": "Wrathful Blade"
+  },
+  "Wrecking Ball": {
+    "title": "Wrecking Ball"
+  },
+  "Wrecking Shroom": {
+    "title": "Wrecking Shroom"
+  },
+  "Wrist-Plasma": {
+    "title": "Wrist-Plasma"
+  },
+  "Wrist-Spark": {
+    "title": "Wrist-Spark"
+  },
+  "Zapper Gun": {
+    "title": "Zapper Gun"
+  },
+  "Zapper Pistol": {
+    "title": "Zapper Pistol"
+  }
+}

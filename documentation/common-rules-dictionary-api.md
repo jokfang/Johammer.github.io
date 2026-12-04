@@ -11,9 +11,16 @@ Exemples :
 - `GET /api/dictionary/rules/fr?version=3.5.3&system=GF`
 - `GET /api/dictionary/spells?version=3.5.3`
 - `GET /api/dictionary/spells/fr?version=3.5.3&system=AOF`
+- `GET /api/dictionary/weapons`
+- `GET /api/dictionary/weapons/fr`
 
 Sans paramètre `version`, ou avec `version=current`, les routes renvoient le
 dictionnaire courant. Une version inconnue renvoie une réponse `400`.
+
+Le dictionnaire `weapons`, ajouté à la version courante, associe chaque nom
+anglais à un objet contenant son `title` traduit. Il n'est pas filtré par
+système. Les versions archivées antérieures à son ajout renvoient un objet
+vide pour ce dictionnaire.
 
 Avec `system`, les descriptions propres au système sont renvoyées sous le tag
 du système demandé. Les descriptions génériques conservent le tag `all` afin de

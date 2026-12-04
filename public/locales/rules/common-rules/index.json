@@ -15,5 +15,9 @@
   "factions": {
     "en": "factions.en.json",
     "fr": "factions.fr.json"
+  },
+  "weapons": {
+    "en": "weapons.en.json",
+    "fr": "weapons.fr.json"
   }
 }

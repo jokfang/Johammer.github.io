@@ -11,6 +11,8 @@ import type {
   RulesByLanguage,
   SpellTranslationEntry,
   SpellsByLanguage,
+  WeaponTranslationEntry,
+  WeaponsByLanguage,
 } from "../../../public/locales/rules/common-rules.types";
 import {
   containsSystemTag,
@@ -20,6 +22,8 @@ import {
   getCommonRulesDictionary,
   getCommonSpellTranslations,
   getCommonSpellsDictionary,
+  getCommonWeaponTranslations,
+  getCommonWeaponsDictionary,
   getFactionData,
   normalizeLanguage,
 } from "../../../src/services/common-rules-api";
@@ -107,6 +111,13 @@ export const getVersionedFactionData = (
   );
 };
 
+export const getVersionedCommonWeaponsDictionary = (
+  version?: string
+): WeaponsByLanguage => {
+  const archivedVersion = getArchivedVersion(version);
+  return archivedVersion ? {} : getCommonWeaponsDictionary();
+};
+
 export const getVersionedCommonRuleTranslations = (
   language: string,
   system?: string,
@@ -139,4 +150,12 @@ export const getVersionedCommonSpellTranslations = (
     dictionary[normalizedLanguage] || dictionary.en || {},
     system
   );
+};
+
+export const getVersionedCommonWeaponTranslations = (
+  language: string,
+  version?: string
+): Record<string, WeaponTranslationEntry> => {
+  const archivedVersion = getArchivedVersion(version);
+  return archivedVersion ? {} : getCommonWeaponTranslations(language);
 };

@@ -5,6 +5,8 @@ import spellsEn from "../../public/locales/rules/common-rules/spells.en.json";
 import spellsFr from "../../public/locales/rules/common-rules/spells.fr.json";
 import factionsEn from "../../public/locales/rules/common-rules/factions.en.json";
 import factionsFr from "../../public/locales/rules/common-rules/factions.fr.json";
+import weaponsEn from "../../public/locales/rules/common-rules/weapons.en.json";
+import weaponsFr from "../../public/locales/rules/common-rules/weapons.fr.json";
 import type {
   FactionData,
   FactionDataByLanguage,
@@ -12,6 +14,8 @@ import type {
   RulesByLanguage,
   SpellTranslationEntry,
   SpellsByLanguage,
+  WeaponTranslationEntry,
+  WeaponsByLanguage,
 } from "../../public/locales/rules/common-rules.types";
 
 export const normalizeLanguage = (language?: string) =>
@@ -31,6 +35,11 @@ const commonSpellsDictionary: SpellsByLanguage = {
 const factionData: FactionDataByLanguage = {
   en: factionsEn,
   fr: factionsFr,
+};
+
+const commonWeaponsDictionary: WeaponsByLanguage = {
+  en: weaponsEn,
+  fr: weaponsFr,
 };
 
 export const containsSystemTag = (value: string, normalizedSystem: string) =>
@@ -188,6 +197,9 @@ export const getFactionData = (system?: string): FactionDataByLanguage => {
   );
 };
 
+export const getCommonWeaponsDictionary = (): WeaponsByLanguage =>
+  commonWeaponsDictionary;
+
 export const getCommonRuleTranslations = (
   language: string,
   system?: string
@@ -210,6 +222,17 @@ export const getCommonSpellTranslations = (
   return filterTranslationsBySystem(translations, system);
 };
 
+export const getCommonWeaponTranslations = (
+  language: string
+): Record<string, WeaponTranslationEntry> => {
+  const normalizedLanguage = normalizeLanguage(language);
+  return (
+    commonWeaponsDictionary[normalizedLanguage] ||
+    commonWeaponsDictionary.en ||
+    {}
+  );
+};
+
 export const fetchCommonRulesDictionary = async (
   system?: string
 ): Promise<RulesByLanguage> => getCommonRulesDictionary(system);
@@ -218,6 +241,9 @@ export const fetchCommonSpellsDictionary = async (
   system?: string
 ): Promise<SpellsByLanguage> => getCommonSpellsDictionary(system);
 
+export const fetchCommonWeaponsDictionary = async (): Promise<WeaponsByLanguage> =>
+  getCommonWeaponsDictionary();
+
 export type {
   FactionData,
   FactionDataByLanguage,
@@ -225,4 +251,6 @@ export type {
   RulesByLanguage,
   SpellTranslationEntry,
   SpellsByLanguage,
+  WeaponTranslationEntry,
+  WeaponsByLanguage,
 };

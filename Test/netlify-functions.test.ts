@@ -97,6 +97,7 @@ describe("netlify dictionary handler", () => {
     const body = JSON.parse((res as any).body);
     expect(body.commonRules.en.Hero.title).toBe("Hero");
     expect(Object.keys(body.commonSpells.en).length).toBeGreaterThan(0);
+    expect(body.commonWeapons.fr["Acid Launcher"].title).toBe("Lanceur d'Acide");
     expect(body.factionData.en.length).toBeGreaterThan(0);
   });
 
@@ -139,6 +140,7 @@ describe("netlify dictionary handler", () => {
 
     expect(archivedRes.statusCode).toBe(200);
     expect(badlandNomads.introduction).toContain("Gangs of New Eden");
+    expect(archivedBody.commonWeapons).toEqual({});
 
     const unsupportedRes = await handler(
       { httpMethod: "GET", queryStringParameters: { version: "3.5.2" } } as any,
@@ -277,6 +279,45 @@ describe("netlify dictionary-spells handler", () => {
 
     expect(res.statusCode).toBe(405);
     expect(JSON.parse((res as any).body).error).toBe("Method not allowed");
+  });
+});
+
+describe("netlify dictionary-weapons handlers", () => {
+  beforeEach(() => {
+    vi.resetModules();
+  });
+
+  it("returns the weapon dictionaries", async () => {
+    const { handler } = await import(
+      "../netlify/functions/dictionary-weapons/dictionary-weapons"
+    );
+    const res = await handler({ httpMethod: "GET" } as any, {} as any);
+    const body = JSON.parse((res as any).body);
+
+    expect(res.statusCode).toBe(200);
+    expect(body.en["Acid Launcher"].title).toBe("Acid Launcher");
+    expect(body.fr["Acid Launcher"].title).toBe("Lanceur d'Acide");
+  });
+
+  it("returns one language with an english fallback", async () => {
+    const { handler } = await import(
+      "../netlify/functions/dictionary-weapons-language/dictionary-weapons-language"
+    );
+    const frenchRes = await handler(
+      { httpMethod: "GET", queryStringParameters: { language: "fr-FR" } } as any,
+      {} as any
+    );
+    const fallbackRes = await handler(
+      { httpMethod: "GET", queryStringParameters: { language: "es-ES" } } as any,
+      {} as any
+    );
+
+    expect(JSON.parse((frenchRes as any).body)["Acid Launcher"].title).toBe(
+      "Lanceur d'Acide"
+    );
+    expect(JSON.parse((fallbackRes as any).body)["Acid Launcher"].title).toBe(
+      "Acid Launcher"
+    );
   });
 });
 
