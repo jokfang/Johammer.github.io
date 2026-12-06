@@ -28,7 +28,7 @@ describe("common-rules-api", () => {
   it("returns weapon names with language fallback", async () => {
     const weapons = getCommonWeaponsDictionary();
 
-    expect(Object.keys(weapons.en)).toHaveLength(2240);
+    expect(Object.keys(weapons.en)).toHaveLength(5591);
     expect(weapons.en["Acid Launcher"].title).toBe("Acid Launcher");
     expect(weapons.fr["Acid Launcher"].title).toBe("Lanceur d'Acide");
     expect(weapons.fr["Hit & Run Fighter"].title).toBe("Combattant Éclair");
