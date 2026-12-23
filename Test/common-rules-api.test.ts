@@ -28,10 +28,12 @@ describe("common-rules-api", () => {
   it("returns weapon names with language fallback", async () => {
     const weapons = getCommonWeaponsDictionary();
 
-    expect(Object.keys(weapons.en)).toHaveLength(5591);
+    expect(Object.keys(weapons.en)).toHaveLength(5659);
     expect(weapons.en["Acid Launcher"].title).toBe("Acid Launcher");
     expect(weapons.fr["Acid Launcher"].title).toBe("Lanceur d'Acide");
     expect(weapons.fr["Hit & Run Fighter"].title).toBe("Combattant Éclair");
+    expect(weapons.fr["Khīkhī the Spore"].title).toBe("Khīkhī la Spore");
+    expect(weapons.fr["Tyrant’s Sabre"].title).toBe("Sabre du tyran");
     expect(getCommonWeaponTranslations("fr-FR")).toBe(weapons.fr);
     expect(getCommonWeaponTranslations("es-ES")).toBe(weapons.en);
     await expect(fetchCommonWeaponsDictionary()).resolves.toBe(weapons);
@@ -162,7 +164,7 @@ describe("common-rules-api", () => {
       "AOFR"
     );
     expect(rapidPutrefaction?.text).toContain(
-      "takes 2 hits with AP (1) and Decimate."
+      "takes 3 hits with Decimate."
     );
 
     const battleBrothersAmmo = pickTranslationDescription(

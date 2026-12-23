@@ -8918,8 +8918,8 @@
   "Kentaurian Glaives": {
     "title": "Kentaurian Glaives"
   },
-  "KhÄ«khÄ« the Spore": {
-    "title": "KhÄ«khÄ« the Spore"
+  "Khīkhī the Spore": {
+    "title": "Khīkhī the Spore"
   },
   "Kill-Bow": {
     "title": "Kill-Bow"
@@ -15890,8 +15890,8 @@
   "Tyrant of Svalidraz - Leader": {
     "title": "Tyrant of Svalidraz - Leader"
   },
-  "Tyrantâ€™s Sabre": {
-    "title": "Tyrantâ€™s Sabre"
+  "Tyrant’s Sabre": {
+    "title": "Tyrant’s Sabre"
   },
   "Ultra Axe": {
     "title": "Ultra Axe"
@@ -16771,5 +16771,73 @@
   },
   "Zombie Hauler": {
     "title": "Zombie Hauler"
-  }
+  },
+  "Alliance Captain": { "title": "Alliance Captain" },
+  "Alliance Pact": { "title": "Alliance Pact" },
+  "Arcane Weapon": { "title": "Arcane Weapon" },
+  "Artefact Broker": { "title": "Artefact Broker" },
+  "Assault Dagger": { "title": "Assault Dagger" },
+  "Augments Trader": { "title": "Augments Trader" },
+  "Blood-Scent Tracker": { "title": "Blood-Scent Tracker" },
+  "Charmer Staff": { "title": "Charmer Staff" },
+  "Craftsman": { "title": "Craftsman" },
+  "Druid": { "title": "Druid" },
+  "Druid Staff": { "title": "Druid Staff" },
+  "Dual Fang Handbows": { "title": "Dual Fang Handbows" },
+  "Dual Flail-Hammer": { "title": "Dual Flail-Hammer" },
+  "Dual Rapid Fang Handbows": { "title": "Dual Rapid Fang Handbows" },
+  "Eager Explorers": { "title": "Eager Explorers" },
+  "Enchanted Bombs": { "title": "Enchanted Bombs" },
+  "Enchanted Bow": { "title": "Enchanted Bow" },
+  "Expert Hunter": { "title": "Expert Hunter" },
+  "Fang Crossbow": { "title": "Fang Crossbow" },
+  "Fang Crossbows": { "title": "Fang Crossbows" },
+  "Fang Handbow": { "title": "Fang Handbow" },
+  "Fang Handbows": { "title": "Fang Handbows" },
+  "Federation Captain": { "title": "Federation Captain" },
+  "Flight Rig": { "title": "Flight Rig" },
+  "Glaive of Serpent": { "title": "Glaive of Serpent" },
+  "Great Flight Rig": { "title": "Great Flight Rig" },
+  "Heartwood Tracker": { "title": "Heartwood Tracker" },
+  "Heavy Killer Claws": { "title": "Heavy Killer Claws" },
+  "Hired Assassin": { "title": "Hired Assassin" },
+  "Hunting Tactic": { "title": "Hunting Tactic" },
+  "Intimidating Roar": { "title": "Intimidating Roar" },
+  "Killer Claws": { "title": "Killer Claws" },
+  "Master Glaive of Serpent": { "title": "Master Glaive of Serpent" },
+  "Master Nomadic Shaman": { "title": "Master Nomadic Shaman" },
+  "Master Planner": { "title": "Master Planner" },
+  "Mercenary Backup": { "title": "Mercenary Backup" },
+  "Mystic Charmer": { "title": "Mystic Charmer" },
+  "Nomadic Shaman": { "title": "Nomadic Shaman" },
+  "Outskirts Pathfinder": { "title": "Outskirts Pathfinder" },
+  "Pilfered Relic": { "title": "Pilfered Relic" },
+  "Raider Flight Rig": { "title": "Raider Flight Rig" },
+  "Raider Lookout": { "title": "Raider Lookout" },
+  "Raider Pact": { "title": "Raider Pact" },
+  "Rapid Enchanted Bow": { "title": "Rapid Enchanted Bow" },
+  "Rapid Fang Crossbow": { "title": "Rapid Fang Crossbow" },
+  "Relic Warlock": { "title": "Relic Warlock" },
+  "Rival Spotter": { "title": "Rival Spotter" },
+  "Shortling Fury": { "title": "Shortling Fury" },
+  "Sky Cutter": { "title": "Sky Cutter" },
+  "Smuggler": { "title": "Smuggler" },
+  "Snake Charmer": { "title": "Snake Charmer" },
+  "Stalker Blade": { "title": "Stalker Blade" },
+  "Talon Grinder": { "title": "Talon Grinder" },
+  "Talon Sickle": { "title": "Talon Sickle" },
+  "Throwing Dagger": { "title": "Throwing Dagger" },
+  "Throwing Dart": { "title": "Throwing Dart" },
+  "Throwing Magma-Axe": { "title": "Throwing Magma-Axe" },
+  "Throwing Spear": { "title": "Throwing Spear" },
+  "Top Raptor": { "title": "Top Raptor" },
+  "Treasure Guard": { "title": "Treasure Guard" },
+  "Trophy Hunter": { "title": "Trophy Hunter" },
+  "Twin Serpent Totem": { "title": "Twin Serpent Totem" },
+  "Untamed Leader": { "title": "Untamed Leader" },
+  "Venom Master": { "title": "Venom Master" },
+  "Volcanic Bomb": { "title": "Volcanic Bomb" },
+  "Vulture's Mark": { "title": "Vulture's Mark" },
+  "Weapon Trafficker": { "title": "Weapon Trafficker" },
+  "Wolf Bite": { "title": "Wolf Bite" }
 }

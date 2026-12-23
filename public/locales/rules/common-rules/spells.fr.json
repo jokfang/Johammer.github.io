@@ -1198,7 +1198,7 @@
       {
         "system": "AOFR",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 2 touches avec PA (1) et Décimation."
+        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 touches avec Décimation."
       }
     ]
   },
@@ -2564,7 +2564,7 @@
         "system": "AOFS",
         "faction": "Kingdom of Angels",
         "cost": 3,
-        "text": "Choisissez une unité ennemie à moins de 18\" en ligne de vue, qui subit 6 coups avec PA(1) et Fracasse."
+        "text": "Choisissez une unité ennemie à moins de 18\" en ligne de vue, qui subit 6 coups avec PA (1) et Fracasse. Lancez autant de dés que de coups pour voir si les effets \"sur un jet de 6\" se déclenchent."
       }
     ]
   },
@@ -3665,7 +3665,7 @@
       {
         "system": "AOFS",
         "cost": 1,
-        "text": "Choisissez une unité ennemie dans un rayon de 6\", qui subit 1 coup avec Mortel(3) et Dangereux."
+        "text": "Choisissez une unité ennemie dans un rayon de 6\", qui subit 1 coup avec Mortel (3) et Dangereux. Lancez autant de dés que de coups pour voir si les effets \"sur un jet de 1\" se déclenchent."
       }
     ]
   },

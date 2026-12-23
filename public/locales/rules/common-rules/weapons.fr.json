@@ -8915,8 +8915,8 @@
   "Kentaurian Glaives": {
     "title": "Glaives kentauriens"
   },
-  "KhÄ«khÄ« the Spore": {
-    "title": "KhÄ« khÄ« la Spore"
+  "Khīkhī the Spore": {
+    "title": "Khīkhī la Spore"
   },
   "Kill-Bow": {
     "title": "Arc de Mise à Mort"
@@ -15887,7 +15887,7 @@
   "Tyrant of Svalidraz - Leader": {
     "title": "Tyran de Svalidraz - Chef"
   },
-  "Tyrantâ€™s Sabre": {
+  "Tyrant’s Sabre": {
     "title": "Sabre du tyran"
   },
   "Ultra Axe": {
@@ -16771,5 +16771,73 @@
   },
   "Combat Bio-Engineer": {
     "title": "Bio-ingénieur de combat"
-  }
+  },
+  "Alliance Captain": { "title": "Capitaine de l'Alliance" },
+  "Alliance Pact": { "title": "Pacte d'alliance" },
+  "Arcane Weapon": { "title": "Arme arcanique" },
+  "Artefact Broker": { "title": "Courtier en artefacts" },
+  "Assault Dagger": { "title": "Dague d'assaut" },
+  "Augments Trader": { "title": "Marchand d'augmentations" },
+  "Blood-Scent Tracker": { "title": "Traqueur à l'odeur du sang" },
+  "Charmer Staff": { "title": "Bâton de charmeur" },
+  "Craftsman": { "title": "Artisan" },
+  "Druid": { "title": "Druide" },
+  "Druid Staff": { "title": "Bâton de druide" },
+  "Dual Fang Handbows": { "title": "Arcs à main crocs jumelés" },
+  "Dual Flail-Hammer": { "title": "Double fléau-marteau" },
+  "Dual Rapid Fang Handbows": { "title": "Arcs à main crocs rapides jumelés" },
+  "Eager Explorers": { "title": "Explorateurs enthousiastes" },
+  "Enchanted Bombs": { "title": "Bombes enchantées" },
+  "Enchanted Bow": { "title": "Arc enchanté" },
+  "Expert Hunter": { "title": "Chasseur expert" },
+  "Fang Crossbow": { "title": "Arbalète croc" },
+  "Fang Crossbows": { "title": "Arbalètes crocs" },
+  "Fang Handbow": { "title": "Arc à main croc" },
+  "Fang Handbows": { "title": "Arcs à main crocs" },
+  "Federation Captain": { "title": "Capitaine de la Fédération" },
+  "Flight Rig": { "title": "Harnais de vol" },
+  "Glaive of Serpent": { "title": "Glaive du Serpent" },
+  "Great Flight Rig": { "title": "Grand harnais de vol" },
+  "Heartwood Tracker": { "title": "Traqueur de bois de cœur" },
+  "Heavy Killer Claws": { "title": "Griffes tueuses lourdes" },
+  "Hired Assassin": { "title": "Assassin à gages" },
+  "Hunting Tactic": { "title": "Tactique de chasse" },
+  "Intimidating Roar": { "title": "Rugissement intimidant" },
+  "Killer Claws": { "title": "Griffes tueuses" },
+  "Master Glaive of Serpent": { "title": "Maître Glaive du Serpent" },
+  "Master Nomadic Shaman": { "title": "Maître chaman nomade" },
+  "Master Planner": { "title": "Maître stratège" },
+  "Mercenary Backup": { "title": "Renfort mercenaire" },
+  "Mystic Charmer": { "title": "Charmeur mystique" },
+  "Nomadic Shaman": { "title": "Chaman nomade" },
+  "Outskirts Pathfinder": { "title": "Éclaireur des périphéries" },
+  "Pilfered Relic": { "title": "Relique pillée" },
+  "Raider Flight Rig": { "title": "Harnais de vol de pillard" },
+  "Raider Lookout": { "title": "Guetteur pillard" },
+  "Raider Pact": { "title": "Pacte de pillards" },
+  "Rapid Enchanted Bow": { "title": "Arc enchanté rapide" },
+  "Rapid Fang Crossbow": { "title": "Arbalète croc rapide" },
+  "Relic Warlock": { "title": "Sorcier des reliques" },
+  "Rival Spotter": { "title": "Observateur rival" },
+  "Shortling Fury": { "title": "Fureur des Petites Gens" },
+  "Sky Cutter": { "title": "Fendeur des cieux" },
+  "Smuggler": { "title": "Contrebandier" },
+  "Snake Charmer": { "title": "Charmeur de serpents" },
+  "Stalker Blade": { "title": "Lame de traqueur" },
+  "Talon Grinder": { "title": "Broyeur à serres" },
+  "Talon Sickle": { "title": "Faucille-serre" },
+  "Throwing Dagger": { "title": "Poignard de lancer" },
+  "Throwing Dart": { "title": "Dard de lancer" },
+  "Throwing Magma-Axe": { "title": "Hache magmatique de lancer" },
+  "Throwing Spear": { "title": "Lance de lancer" },
+  "Top Raptor": { "title": "Rapace suprême" },
+  "Treasure Guard": { "title": "Garde du trésor" },
+  "Trophy Hunter": { "title": "Chasseur de trophées" },
+  "Twin Serpent Totem": { "title": "Totem serpent jumeau" },
+  "Untamed Leader": { "title": "Chef indompté" },
+  "Venom Master": { "title": "Maître du venin" },
+  "Volcanic Bomb": { "title": "Bombe volcanique" },
+  "Vulture's Mark": { "title": "Marque du vautour" },
+  "Weapon Trafficker": { "title": "Trafiquant d'armes" },
+  "Wolf Bite": { "title": "Morsure de loup" }
 }

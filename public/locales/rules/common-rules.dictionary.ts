@@ -28043,7 +28043,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "all",
-          "text": "Lorsdque cette figurine tire sur un ennemi à plus de 9”, il obtient +1 aux jets pour toucher."
+          "text": "Lorsque cette figurine tire sur un ennemi à plus de 9”, il obtient +1 aux jets pour toucher."
         },
         {
           "system": "GF",
