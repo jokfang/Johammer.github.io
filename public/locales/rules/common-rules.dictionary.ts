@@ -214,11 +214,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -394,11 +394,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -732,11 +732,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -952,11 +952,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -970,11 +970,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         }
       ]
     },
@@ -1382,7 +1382,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -1466,23 +1466,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         }
       ]
     },
@@ -1560,7 +1560,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -3540,23 +3540,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -3894,23 +3894,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "This model gets +X to Defense rolls."
+          "text": "Counts as having Defense X+."
         },
         {
           "system": "GFF",
-          "text": "This model gets +X to Defense rolls."
+          "text": "Counts as having Defense X+."
         },
         {
           "system": "AOF",
-          "text": "This model gets +X to Defense rolls."
+          "text": "Counts as having Defense X+."
         },
         {
           "system": "AOFR",
-          "text": "This model gets +X to Defense rolls."
+          "text": "Counts as having Defense X+."
         },
         {
           "system": "AOFS",
-          "text": "This model gets +X to Defense rolls."
+          "text": "Counts as having Defense X+."
         }
       ]
     },
@@ -4192,11 +4192,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Gets +1 to hit when attacking."
+          "text": "Gets +1 to hit rolls when attacking."
         },
         {
           "system": "AOFR",
-          "text": "Gets +1 to hit when attacking."
+          "text": "Gets +1 to hit rolls when attacking."
+        },
+        {
+          "system": "GF",
+          "text": "Gets +1 to hit rolls when attacking."
+        },
+        {
+          "system": "AOF",
+          "text": "Gets +1 to hit rolls when attacking."
+        },
+        {
+          "system": "AOFS",
+          "text": "Gets +1 to hit rolls when attacking."
         }
       ]
     },
@@ -4213,15 +4225,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -8162,23 +8174,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ],
       "specialRule": [
@@ -8472,15 +8484,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ],
       "specialRule": [
@@ -8771,23 +8783,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ],
       "specialRule": [
@@ -9450,23 +9462,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+          "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
         }
       ],
       "specialRule": [
@@ -9488,23 +9500,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ],
       "specialRule": [
@@ -9592,23 +9604,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         }
       ],
       "specialRule": [
@@ -10328,15 +10340,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         }
       ],
       "specialRule": [
@@ -10603,23 +10615,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ],
       "specialRule": [
@@ -11009,23 +11021,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ],
       "specialRule": [
@@ -12475,23 +12487,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+          "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -12501,23 +12513,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+          "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -12753,7 +12765,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+          "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
         }
       ]
     },
@@ -12833,7 +12845,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -12893,23 +12905,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Gets -1 to hit when attacking."
+          "text": "Gets -1 to hit rolls when attacking."
         },
         {
           "system": "GFF",
-          "text": "Gets -1 to hit when attacking."
+          "text": "Gets -1 to hit rolls when attacking."
         },
         {
           "system": "AOF",
-          "text": "Gets -1 to hit when attacking."
+          "text": "Gets -1 to hit rolls when attacking."
         },
         {
           "system": "AOFR",
-          "text": "Gets -1 to hit when attacking."
+          "text": "Gets -1 to hit rolls when attacking."
         },
         {
           "system": "AOFS",
-          "text": "Gets -1 to hit when attacking."
+          "text": "Gets -1 to hit rolls when attacking."
         }
       ]
     },
@@ -12945,11 +12957,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -13055,23 +13067,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+          "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
         }
       ]
     },
@@ -13081,23 +13093,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -13241,11 +13253,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -13255,23 +13267,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -13295,11 +13307,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -13309,23 +13321,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -13979,23 +13991,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -14045,23 +14057,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -14391,23 +14403,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -14417,23 +14429,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -14833,23 +14845,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -14973,11 +14985,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -15353,23 +15365,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "GFF",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOF",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -15589,7 +15601,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadow Operative (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadow Operative (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -15609,7 +15621,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -15895,15 +15907,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -15985,15 +15997,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -16237,15 +16249,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFR",
-          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         },
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -16313,7 +16325,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -16363,7 +16375,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only as long as they haven't activated and moved during their activation)."
+          "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
         }
       ]
     },
@@ -18168,23 +18180,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -18522,23 +18534,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Ce modèle obtient +X aux jets de Défense."
+          "text": "Cette figurine compte comme ayant une Défense X+."
         },
         {
           "system": "GFF",
-          "text": "Ce modèle obtient +X aux jets de Défense."
+          "text": "Cette figurine compte comme ayant une Défense X+."
         },
         {
           "system": "AOF",
-          "text": "Ce modèle obtient +X aux jets de Défense."
+          "text": "Cette figurine compte comme ayant une Défense X+."
         },
         {
           "system": "AOFR",
-          "text": "Ce modèle obtient +X aux jets de Défense."
+          "text": "Cette figurine compte comme ayant une Défense X+."
         },
         {
           "system": "AOFS",
-          "text": "Ce modèle obtient +X aux jets de Défense."
+          "text": "Cette figurine compte comme ayant une Défense X+."
         }
       ]
     },
@@ -18820,11 +18832,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Gagne +1 pour toucher lors d'une attaque."
+          "text": "Obtient +1 aux jets de touche lors d'une attaque."
         },
         {
           "system": "AOFR",
-          "text": "Gagne +1 pour toucher lors d'une attaque."
+          "text": "Obtient +1 aux jets de touche lors d'une attaque."
+        },
+        {
+          "system": "GF",
+          "text": "Obtient +1 aux jets de touche lors d'une attaque."
+        },
+        {
+          "system": "AOF",
+          "text": "Obtient +1 aux jets de touche lors d'une attaque."
+        },
+        {
+          "system": "AOFS",
+          "text": "Obtient +1 aux jets de touche lors d'une attaque."
         }
       ]
     },
@@ -18841,15 +18865,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -22790,23 +22814,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour une charge, cette unité subit -2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour une charge, cette unité subit -2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour une charge, cette unité subit -2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour une charge, cette unité subit -2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour une charge, l'unité ennemie subit -2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour une charge, cette unité subit -2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -23100,15 +23124,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -23399,23 +23423,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -24078,23 +24102,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle est attaquée, choisissez un effet : l'unité obtient soit +1 aux jets de Défense, soit les unités ennemies subissent -1 aux jets de touche contre elle, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation. Vous pouvez choisir un effet différent à chaque fois que l'unité est attaquée."
         }
       ],
       "specialRule": [
@@ -24116,23 +24140,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir, cette unité subit -4\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir, cette unité subit -4\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir, cette unité subit -4\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir, cette unité subit -4\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir, l'unité ennemie subit -4\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir, cette unité subit -4\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -24220,23 +24244,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -24956,15 +24980,15 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -25231,23 +25255,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -25637,23 +25661,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ],
       "specialRule": [
@@ -26617,11 +26641,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -26797,11 +26821,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -27135,11 +27159,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -27355,11 +27379,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -27373,11 +27397,11 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -27785,7 +27809,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -27869,23 +27893,23 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -27963,7 +27987,7 @@ export const commonRules: RulesByLanguage = {
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -28795,23 +28819,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, lorsqu'elles sont ciblées par une unité ennemie pour un tir/une charge, l'unité ennemie subit -4\"/-2\" de portée, jusqu'à un minimum de 6\"."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, lorsqu'elles sont prises pour cible par une unité ennemie pour un tir/une charge, cette unité subit -4\"/-2\" de portée jusqu'à un minimum de 6\", tant que, durant ce round, l'unité possédant cette règle ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -28821,23 +28845,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort et que les figurines ne se sont pas activées et déplacées durant leur activation ce round, elle est ignorée sur 6+ à la place."
+          "text": "Lorsqu'une unité dont la plupart des figurines possèdent cette règle subit des blessures, lancez un dé pour chacune. Si la blessure provient d'un sort, elle est ignorée sur 2+. Si elle ne provient pas d'un sort, elle est ignorée sur 6+ à la place, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -29073,7 +29097,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, les unités ennemies qui leur tirent dessus/les chargent subissent -1 aux jets de touche, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -29153,7 +29177,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de Défense."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de Défense, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -29213,23 +29237,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Obtient -1 pour toucher lors de l'attaque."
+          "text": "Obtient -1 aux jets de touche lors d'une attaque."
         },
         {
           "system": "GFF",
-          "text": "Obtient -1 pour toucher lors de l'attaque."
+          "text": "Obtient -1 aux jets de touche lors d'une attaque."
         },
         {
           "system": "AOF",
-          "text": "Obtient -1 pour toucher lors de l'attaque."
+          "text": "Obtient -1 aux jets de touche lors d'une attaque."
         },
         {
           "system": "AOFR",
-          "text": "Obtient -1 pour toucher lors de l'attaque."
+          "text": "Obtient -1 aux jets de touche lors d'une attaque."
         },
         {
           "system": "AOFS",
-          "text": "Obtient -1 pour toucher lors de l'attaque."
+          "text": "Obtient -1 aux jets de touche lors d'une attaque."
         }
       ]
     },
@@ -29265,11 +29289,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Hive Bond, elles obtiennent toujours +1 aux jets de test de moral grâce à Hive Bond (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hive Bond, elles obtiennent toujours +1 aux jets de test de moral grâce à Hive Bond (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Hive Bond, elles obtiennent toujours +1 aux jets de test de moral grâce à Hive Bond (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hive Bond, elles obtiennent toujours +1 aux jets de test de moral grâce à Hive Bond (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -29375,23 +29399,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent cette règle, tant qu'elles ne se sont pas activées et déplacées durant leur activation ce round, elles obtiennent +1 aux jets de test de moral."
+          "text": "Si la plupart des figurines de cette unité possèdent cette règle, elles obtiennent +1 aux jets de test de moral, tant que, durant ce round, cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation."
         }
       ]
     },
@@ -29401,23 +29425,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Valiant, elles obtiennent toujours +1 aux jets de test de moral grâce à Valiant (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -29561,11 +29585,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Darkborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Darkborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Darkborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Darkborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Darkborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Darkborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Darkborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Darkborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -29575,23 +29599,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shrouded, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shrouded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -29615,11 +29639,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Knightborn, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Knightborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Knightborn, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Knightborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Knightborn, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Knightborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Knightborn, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Knightborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -29629,23 +29653,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Warding, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Warding (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -30299,23 +30323,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Sturdy, elles obtiennent toujours +1 aux jets de Défense grâce à Sturdy (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -30365,23 +30389,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Guarded, elles obtiennent toujours +1 aux jets de Défense grâce à Guarded (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -30711,23 +30735,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Changebound, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Changebound (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -30737,23 +30761,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Screened, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Screened (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -31153,23 +31177,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Hold the Line, elles obtiennent toujours +1 aux jets de test de moral grâce à Hold the Line (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -31293,11 +31317,11 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Machine-Fog, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Machine-Fog (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Machine-Fog, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Machine-Fog (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Machine-Fog, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Machine-Fog (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Machine-Fog, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Machine-Fog (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -31673,23 +31697,23 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadowborn, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadowborn (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -31909,7 +31933,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Shadow Operative, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadow Operative (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Shadow Operative, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Shadow Operative (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -31929,7 +31953,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "GFF",
-          "text": "Si la plupart des figurines de cette unité possèdent Safety Gear, elles obtiennent toujours +1 aux jets de Défense grâce à Safety Gear (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Safety Gear, elles obtiennent toujours +1 aux jets de Défense grâce à Safety Gear (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -32215,15 +32239,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Empyrean Spirit, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Empyrean Spirit (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -32305,15 +32329,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Angelic Blessing, elles ignorent toujours les blessures causées par un tir/une charge sur 6+ grâce à Angelic Blessing (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -32557,15 +32581,15 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOF",
-          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFR",
-          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         },
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Wild Veil, les unités ennemies qui lui tirent dessus/la chargent subissent toujours -4\"/-2\" de portée en la ciblant grâce à Wild Veil (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -32633,7 +32657,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Gloom-Mist, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Gloom-Mist (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Gloom-Mist, les ennemis qui les attaquent subissent toujours -1 aux jets de touche grâce à Gloom-Mist (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -32683,7 +32707,7 @@ export const commonRules: RulesByLanguage = {
       "description": [
         {
           "system": "AOFS",
-          "text": "Si la plupart des figurines de cette unité possèdent Tenacious, elles obtiennent toujours +1 aux jets de Défense grâce à Tenacious (au lieu de seulement tant qu'elles ne se sont pas activées et déplacées durant leur activation)."
+          "text": "Si la plupart des figurines de cette unité possèdent Tenacious, elles obtiennent toujours +1 aux jets de Défense grâce à Tenacious (au lieu de seulement tant que cette unité ne s'est pas encore activée ou s'est activée sans se déplacer durant son activation)."
         }
       ]
     },
@@ -40787,7 +40811,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "GFF",
           "cost": 1,
-          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
         }
       ]
     },
@@ -41888,7 +41912,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "GFF",
           "cost": 1,
-          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
         }
       ]
     },
@@ -42119,17 +42143,17 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "AOF",
           "cost": 1,
-          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
         },
         {
           "system": "AOFR",
           "cost": 1,
-          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
         },
         {
           "system": "AOFS",
           "cost": 1,
-          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+          "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
         }
       ]
     },
@@ -51045,7 +51069,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "GFF",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
         }
       ]
     },
@@ -52146,7 +52170,7 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "GFF",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
         }
       ]
     },
@@ -52377,17 +52401,17 @@ export const commonSpells: SpellsByLanguage = {
         {
           "system": "AOF",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
         },
         {
           "system": "AOFR",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
         },
         {
           "system": "AOFS",
           "cost": 1,
-          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+          "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
         }
       ]
     },

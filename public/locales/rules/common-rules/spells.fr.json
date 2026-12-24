@@ -1198,7 +1198,7 @@
       {
         "system": "AOFR",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 touches avec Décimation."
+        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 2 touches avec PA (1) et Décimation."
       }
     ]
   },
@@ -8064,7 +8064,7 @@
       {
         "system": "GFF",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
       }
     ]
   },
@@ -9165,7 +9165,7 @@
       {
         "system": "GFF",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
       }
     ]
   },
@@ -9396,17 +9396,17 @@
       {
         "system": "AOF",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
       },
       {
         "system": "AOFR",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
       },
       {
         "system": "AOFS",
         "cost": 1,
-        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA(1) et Fauchage. Lancez autant de dés que de coups pour voir si les effets \"sur 6\" se déclenchent."
+        "text": "Choisissez une unité ennemie à moins de 6\", qui subit 3 coups avec PA (1) et Fauchage."
       }
     ]
   },

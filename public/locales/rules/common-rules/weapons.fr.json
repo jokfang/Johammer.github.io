@@ -4430,6 +4430,9 @@
   "Dual Ion Blades": {
     "title": "Doubles Lames Ioniques"
   },
+  "Dual Iron Axes": {
+    "title": "Deux haches de fer"
+  },
   "Dual Jagged Cleavers": {
     "title": "Couperets à double dentelure"
   },
@@ -14038,6 +14041,9 @@
   },
   "Spider Mounts": {
     "title": "Montures araignées"
+  },
+  "Spider-Rig Claws": {
+    "title": "Griffes de la plate-forme d'araignée"
   },
   "Spider Rig": {
     "title": "Plate-forme d'araignée"

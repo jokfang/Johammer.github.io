@@ -28,7 +28,11 @@ describe("common-rules-api", () => {
   it("returns weapon names with language fallback", async () => {
     const weapons = getCommonWeaponsDictionary();
 
-    expect(Object.keys(weapons.en)).toHaveLength(5659);
+    expect(Object.keys(weapons.en)).toHaveLength(5661);
+    expect(weapons.fr["Dual Iron Axes"].title).toBe("Deux haches de fer");
+    expect(weapons.fr["Spider-Rig Claws"].title).toBe(
+      "Griffes de la plate-forme d'araignée"
+    );
     expect(weapons.en["Acid Launcher"].title).toBe("Acid Launcher");
     expect(weapons.fr["Acid Launcher"].title).toBe("Lanceur d'Acide");
     expect(weapons.fr["Hit & Run Fighter"].title).toBe("Combattant Éclair");
@@ -130,10 +134,22 @@ describe("common-rules-api", () => {
     const factions = getFactionData("GF");
 
     expect(rules.en["Hive Bond"].description[0].text).toContain(
-      "haven't activated and moved during their activation this round"
+      "hasn't activated yet or activated but didn't move during its activation"
     );
     expect(rules.fr["Hive Bond"].description[0].text).toContain(
-      "ne se sont pas activées et déplacées durant leur activation ce round"
+      "ne s'est pas encore activée ou s'est activée sans se déplacer"
+    );
+    expect(rules.en.Defense.description[0].text).toBe(
+      "Counts as having Defense X+."
+    );
+    expect(rules.fr.Defense.description[0].text).toBe(
+      "Cette figurine compte comme ayant une Défense X+."
+    );
+    expect(rules.en.Precise.description[0].text).toBe(
+      "Gets +1 to hit rolls when attacking."
+    );
+    expect(rules.fr.Precise.description[0].text).toBe(
+      "Obtient +1 aux jets de touche lors d'une attaque."
     );
     expect(rules.en["Brutal Gunner"].description[0].text).toContain(
       "shoots the closest valid target"
@@ -156,15 +172,6 @@ describe("common-rules-api", () => {
     );
     expect(deepHypnosis?.text).toContain(
       "Each unit may only be moved once per round in this way."
-    );
-
-    const aofrSpells = getCommonSpellsDictionary("AOFR");
-    const rapidPutrefaction = pickTranslationDescription(
-      aofrSpells.en["Rapid Putrefaction"].description,
-      "AOFR"
-    );
-    expect(rapidPutrefaction?.text).toContain(
-      "takes 3 hits with Decimate."
     );
 
     const battleBrothersAmmo = pickTranslationDescription(
@@ -193,6 +200,59 @@ describe("common-rules-api", () => {
         armyName
       ).toBe(true);
     }
+  });
+
+  it("serves the revised GFF rules and spell descriptions", () => {
+    const rules = getCommonRulesDictionary("GFF");
+    const spells = getCommonSpellsDictionary();
+
+    expect(rules.en["Safety Gear"].description[0].text).toContain(
+      "hasn't activated yet or activated but didn't move during its activation"
+    );
+    expect(rules.fr["Safety Gear"].description[0].text).toContain(
+      "ne s'est pas encore activée ou s'est activée sans se déplacer"
+    );
+    expect(rules.en.Defense.description[0].text).toBe(
+      "Counts as having Defense X+."
+    );
+
+    for (const name of ["Wave of Discord", "Psychic Onslaught"]) {
+      expect(pickTranslationDescription(spells.en[name].description, "GFF")?.text).toBe(
+        'Pick one enemy unit within 6", which takes 3 hits with AP (1) and Reap.'
+      );
+      expect(pickTranslationDescription(spells.fr[name].description, "GFF")?.text).toBe(
+        'Choisissez une unité ennemie à moins de 6", qui subit 3 coups avec PA (1) et Fauchage.'
+      );
+      expect(pickTranslationDescription(spells.en[name].description, "GF")?.text).toContain(
+        "Roll as many dice as hits"
+      );
+    }
+  });
+
+  it.each(["AOF", "AOFR", "AOFS"])("serves the revised %s descriptions", (system) => {
+    const rules = getCommonRulesDictionary(system);
+    const spells = getCommonSpellsDictionary(system);
+
+    expect(rules.en.Precise.description[0].text).toBe(
+      "Gets +1 to hit rolls when attacking."
+    );
+    expect(rules.fr["Angelic Blessing"].description[0].text).toContain(
+      "ne s'est pas encore activée ou s'est activée sans se déplacer"
+    );
+    expect(spells.fr["Reaping Terror"].description[0].text).toBe(
+      'Choisissez une unité ennemie à moins de 6", qui subit 3 coups avec PA (1) et Fauchage.'
+    );
+  });
+
+  it("serves the revised Rapid Putrefaction spell in AoFR", () => {
+    const spells = getCommonSpellsDictionary("AOFR");
+
+    expect(spells.en["Rapid Putrefaction"].description[0].text).toContain(
+      "takes 2 hits with AP (1) and Decimate."
+    );
+    expect(spells.fr["Rapid Putrefaction"].description[0].text).toContain(
+      "subit 2 touches avec PA (1) et Décimation."
+    );
   });
 
   it("includes complete lore translations for the new GFF and AOFR factions", () => {
@@ -257,7 +317,7 @@ describe("common-rules-api", () => {
       Object.values(allRules.en).filter((entry) =>
         entry.description.some((description) => description.system === "AOFS")
       )
-    ).toHaveLength(388);
+    ).toHaveLength(389);
     expect(
       Object.values(allSpells.en).filter((entry) =>
         entry.description.some((description) => description.system === "AOFS")

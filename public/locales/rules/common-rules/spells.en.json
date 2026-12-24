@@ -1198,7 +1198,7 @@
       {
         "system": "AOFR",
         "cost": 1,
-        "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 3 hits with Decimate."
+        "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 2 hits with AP (1) and Decimate."
       }
     ]
   },
@@ -8064,7 +8064,7 @@
       {
         "system": "GFF",
         "cost": 1,
-        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
       }
     ]
   },
@@ -9165,7 +9165,7 @@
       {
         "system": "GFF",
         "cost": 1,
-        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
       }
     ]
   },
@@ -9396,17 +9396,17 @@
       {
         "system": "AOF",
         "cost": 1,
-        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
       },
       {
         "system": "AOFR",
         "cost": 1,
-        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
       },
       {
         "system": "AOFS",
         "cost": 1,
-        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger."
+        "text": "Pick one enemy unit within 6\", which takes 3 hits with AP (1) and Reap."
       }
     ]
   },

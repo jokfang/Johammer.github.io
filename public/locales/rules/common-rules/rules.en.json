@@ -143,11 +143,11 @@
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -323,11 +323,11 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -661,11 +661,11 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -881,11 +881,11 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -899,11 +899,11 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       }
     ]
   },
@@ -1311,7 +1311,7 @@
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -1395,23 +1395,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       }
     ]
   },
@@ -1489,7 +1489,7 @@
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -3469,23 +3469,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -3823,23 +3823,23 @@
       },
       {
         "system": "GF",
-        "text": "This model gets +X to Defense rolls."
+        "text": "Counts as having Defense X+."
       },
       {
         "system": "GFF",
-        "text": "This model gets +X to Defense rolls."
+        "text": "Counts as having Defense X+."
       },
       {
         "system": "AOF",
-        "text": "This model gets +X to Defense rolls."
+        "text": "Counts as having Defense X+."
       },
       {
         "system": "AOFR",
-        "text": "This model gets +X to Defense rolls."
+        "text": "Counts as having Defense X+."
       },
       {
         "system": "AOFS",
-        "text": "This model gets +X to Defense rolls."
+        "text": "Counts as having Defense X+."
       }
     ]
   },
@@ -4121,11 +4121,23 @@
       },
       {
         "system": "GFF",
-        "text": "Gets +1 to hit when attacking."
+        "text": "Gets +1 to hit rolls when attacking."
       },
       {
         "system": "AOFR",
-        "text": "Gets +1 to hit when attacking."
+        "text": "Gets +1 to hit rolls when attacking."
+      },
+      {
+        "system": "GF",
+        "text": "Gets +1 to hit rolls when attacking."
+      },
+      {
+        "system": "AOF",
+        "text": "Gets +1 to hit rolls when attacking."
+      },
+      {
+        "system": "AOFS",
+        "text": "Gets +1 to hit rolls when attacking."
       }
     ]
   },
@@ -4142,15 +4154,15 @@
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -8091,23 +8103,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for charging, the enemy unit gets -2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for charging, that unit gets -2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ],
     "specialRule": [
@@ -8401,15 +8413,15 @@
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ],
     "specialRule": [
@@ -8700,23 +8712,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ],
     "specialRule": [
@@ -9379,23 +9391,23 @@
       },
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule is attacked, as long as they haven't activated and moved during their activation this round, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it. Note that you may pick a different effect each time the unit is attacked."
+        "text": "When a unit where most models have this rule is attacked, pick one effect: the unit either gets +1 to Defense rolls, or enemy units get -1 to hit rolls against it, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation. Note that you may pick a different effect each time the unit is attacked."
       }
     ],
     "specialRule": [
@@ -9417,23 +9429,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting, the enemy unit gets -4\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting, that unit gets -4\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ],
     "specialRule": [
@@ -9521,23 +9533,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       }
     ],
     "specialRule": [
@@ -10257,15 +10269,15 @@
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       }
     ],
     "specialRule": [
@@ -10532,23 +10544,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ],
     "specialRule": [
@@ -10938,23 +10950,23 @@
       },
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ],
     "specialRule": [
@@ -12404,23 +12416,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, when they are targeted by an enemy unit for shooting/charging, the enemy unit gets -4\"/-2\" range to a min. of 6\"."
+        "text": "If most models in this unit have this rule, when they are targeted by an enemy unit for shooting/charging, that unit gets -4\"/-2\" range to a min. of 6\", as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -12430,23 +12442,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, and the models haven't activated and moved during their activation this round, then it is ignored on a 6+ instead."
+        "text": "When a unit where most models have this rule takes wounds, roll one die for each. If the wound was from a spell, then it is ignored on a 2+. If the wound was not from a spell, then it is ignored on a 6+ instead, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -12682,7 +12694,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation round, enemy units shooting/charging them get -1 to hit rolls ."
+        "text": "If most models in this unit have this rule, enemy units shooting/charging them get -1 to hit rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation"
       }
     ]
   },
@@ -12762,7 +12774,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Defense rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Defense rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -12822,23 +12834,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "Gets -1 to hit when attacking."
+        "text": "Gets -1 to hit rolls when attacking."
       },
       {
         "system": "GFF",
-        "text": "Gets -1 to hit when attacking."
+        "text": "Gets -1 to hit rolls when attacking."
       },
       {
         "system": "AOF",
-        "text": "Gets -1 to hit when attacking."
+        "text": "Gets -1 to hit rolls when attacking."
       },
       {
         "system": "AOFR",
-        "text": "Gets -1 to hit when attacking."
+        "text": "Gets -1 to hit rolls when attacking."
       },
       {
         "system": "AOFS",
-        "text": "Gets -1 to hit when attacking."
+        "text": "Gets -1 to hit rolls when attacking."
       }
     ]
   },
@@ -12874,11 +12886,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hive Bond, they always get +1 to Morale Test rolls from Hive Bond (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -12984,23 +12996,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have this rule, as long as they haven't activated and moved during their activation this round, they get +1 to Morale Test rolls."
+        "text": "If most models in this unit have this rule, they get +1 to Morale Test rolls, as long as during this round this unit hasn't activated yet or activated but didn't move during its activation."
       }
     ]
   },
@@ -13010,23 +13022,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Valiant, they always get +1 to Morale Test rolls from Valiant (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -13170,11 +13182,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Darkborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Darkborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -13184,23 +13196,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shrouded, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shrouded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -13224,11 +13236,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Knightborn, they always ignore shooting/charging wounds on rolls of 6+ from Knightborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -13238,23 +13250,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Warding, they always ignore shooting/charging wounds on rolls of 6+ from Warding (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -13908,23 +13920,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Sturdy, they always get +1 to Defense rolls from Sturdy (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -13974,23 +13986,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Guarded, they always get +1 to Defense rolls from Guarded (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -14320,23 +14332,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Changebound, enemies attacking them always get -1 to hit rolls from Changebound (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -14346,23 +14358,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Screened, enemies attacking them always get -1 to hit rolls from Screened (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -14762,23 +14774,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Hold the Line, they always get +1 to Morale Test rolls from Hold the Line (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -14902,11 +14914,11 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Machine-Fog, enemies attacking them always get -1 to hit rolls from Machine-Fog (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -15282,23 +15294,23 @@
     "description": [
       {
         "system": "GF",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "GFF",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOF",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shadowborn, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadowborn (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -15518,7 +15530,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadow Operative (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Shadow Operative, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Shadow Operative (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -15538,7 +15550,7 @@
     "description": [
       {
         "system": "GFF",
-        "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Safety Gear, they always get +1 to Defense rolls from Safety Gear (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -15824,15 +15836,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Empyrean Spirit, enemies attacking them always get -1 to hit rolls from Empyrean Spirit (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -15914,15 +15926,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Angelic Blessing, they always ignore shooting/charging wounds on rolls of 6+ from Angelic Blessing (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -16166,15 +16178,15 @@
     "description": [
       {
         "system": "AOF",
-        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFR",
-        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       },
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Wild Veil, enemy units shooting/charging it always get -4\"/-2\" range when targeting it from Wild Veil (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -16242,7 +16254,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Gloom-Mist, enemies attacking them always get -1 to hit rolls from Gloom-Mist (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
@@ -16292,7 +16304,7 @@
     "description": [
       {
         "system": "AOFS",
-        "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only as long as they haven't activated and moved during their activation)."
+        "text": "If most models in this unit have Tenacious, they always get +1 to Defense rolls from Tenacious (instead of only as long as this unit hasn't activated yet or activated but didn't move during its activation)."
       }
     ]
   },
