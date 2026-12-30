@@ -453,7 +453,7 @@
     "title": "Equipage bras-arbalète"
   },
   "Arm-Crossbows": {
-    "title": "Armes-Arbalètes"
+    "title": "Arbalètes de Bras"
   },
   "Arm-Flamer": {
     "title": "Bras-Flamer"
@@ -1137,7 +1137,7 @@
     "title": "Bannière de la Guerre"
   },
   "Banshee Cries": {
-    "title": "Banshee pleure"
+    "title": "Cris de Banshee"
   },
   "Banshee Cry": {
     "title": "Cri de Banshee"
@@ -1629,7 +1629,7 @@
     "title": "Espadon béni"
   },
   "Blessed Greatswords": {
-    "title": "Espadon béni"
+    "title": "Espadons bénis"
   },
   "Blessed Lance-Flammes": {
     "title": "Lance-Flammes Béni"
@@ -1845,10 +1845,10 @@
     "title": "Brise-bloc"
   },
   "Bounding Advance": {
-    "title": "Progression Bondissante"
+    "title": "Dépassement de limites"
   },
   "Bounding Advances": {
-    "title": "Des progrès considérables"
+    "title": "Dépassements de limites"
   },
   "Bounty Hunter": {
     "title": "Chasseur de Primes"
@@ -2922,7 +2922,7 @@
     "title": "Maître des bêtes de combat"
   },
   "Combat Beast Handlers": {
-    "title": "Combattre les dresseurs de bêtes"
+    "title": "Maîtres des bêtes de combat"
   },
   "Combat Bike": {
     "title": "Moto d'Assaut"
@@ -3489,7 +3489,7 @@
     "title": "Rouleau de Mort"
   },
   "Death Saw": {
-    "title": "La mort a vu"
+    "title": "Scie de la mort"
   },
   "Death Saws": {
     "title": "Scies de la mort"
@@ -4317,10 +4317,10 @@
     "title": "Arme à deux mains"
   },
   "Dual Hand Weapons": {
-    "title": "Doubles Armes à Une Main"
+    "title": "Armes à deux mains"
   },
   "Dual Hand Weapons, Trample": {
-    "title": "Doubles Armes à Une Main, Écrasement"
+    "title": "Armes à deux mains, Écrasement"
   },
   "Dual Handbows": {
     "title": "Arcs à Main Jumelés"
@@ -4575,10 +4575,10 @@
     "title": "Fouets Plasma Jumelés"
   },
   "Dual Power Axe": {
-    "title": "Hache à double puissance"
+    "title": "Double Hache énérgétique"
   },
   "Dual Power Axes": {
-    "title": "Axes à double puissance"
+    "title": "Doubles Haches énérgétiques"
   },
   "Dual Power Claws": {
     "title": "Griffes à double puissance"
@@ -4704,10 +4704,10 @@
     "title": "Bâtons Jumelés"
   },
   "Dual Stimmer Axe": {
-    "title": "Hache double Stimmer"
+    "title": "Hache double crantée"
   },
   "Dual Stimmer Axes": {
-    "title": "Axes doubles Stimmer"
+    "title": "Haches doubles crantées"
   },
   "Dual Stinger Blades": {
     "title": "Lames doubles"
@@ -4974,7 +4974,7 @@
     "title": "Élite"
   },
   "Elite Great Weapon": {
-    "title": "Grande arme d'élite"
+    "title": "Arme à Deux Mains d'Élite"
   },
   "Elite Pathfinder": {
     "title": "Éclaireur d'Élite"
@@ -5682,7 +5682,7 @@
     "title": "Mods Flamer"
   },
   "Flamers": {
-    "title": "Flammes"
+    "title": "Lance-Flammes"
   },
   "Flamethrower": {
     "title": "Lance-flammes"
@@ -6807,7 +6807,7 @@
     "title": "Arme à Deux Mains, Écrasement Lourd"
   },
   "Great Weapons": {
-    "title": "Grandes armes"
+    "title": "Armes à Deux Mains"
   },
   "Great Winged Beast": {
     "title": "Grande bête ailée"
@@ -7008,10 +7008,10 @@
     "title": "Arme à Une Main"
   },
   "Hand Weapon Crew": {
-    "title": "Armes à une main de l'équipage"
+    "title": "Armes à Une Main de l'Équipage"
   },
   "Hand Weapons": {
-    "title": "Armes de base"
+    "title": "Armes à Une Main"
   },
   "Hand-Held Bolt Thrower": {
     "title": "Baliste Portative"
@@ -7476,7 +7476,7 @@
     "title": "Grand canon d'artillerie lourd"
   },
   "Heavy Great Weapon": {
-    "title": "Grande arme lourde"
+    "title": "Arme Lourde à Deux Mains"
   },
   "Heavy Grenade Launcher": {
     "title": "Lance-grenades lourd"
@@ -7842,7 +7842,7 @@
     "title": "Écrasement Lourd"
   },
   "Heavy Tramples": {
-    "title": "Piétinements lourds"
+    "title": "Écrasements Lourds"
   },
   "Heavy Transonic Cannon": {
     "title": "Canon transsonique lourd"
@@ -9294,7 +9294,7 @@
     "title": "Fronde Longue"
   },
   "Long-Slings": {
-    "title": "Élingues longues"
+    "title": "Frondes Longues"
   },
   "Longbow": {
     "title": "Arc long"
@@ -10215,7 +10215,7 @@
     "title": "Pioche minière"
   },
   "Mining Picks": {
-    "title": "Choix miniers"
+    "title": "Pioches minières"
   },
   "Mirage-Launcher": {
     "title": "Lanceur Mirage"
@@ -12033,7 +12033,7 @@
     "title": "Charge Raptor"
   },
   "Raptor Charges": {
-    "title": "Frais de rapace"
+    "title": "Charges de Raptor"
   },
   "Raptor Knights": {
     "title": "Chevaliers Raptors"
@@ -12210,7 +12210,7 @@
     "title": "Gardien des reliques"
   },
   "Remplace Dual Hand Weapons": {
-    "title": "Remplace les Doubles Armes à Une Main"
+    "title": "Remplace les Armes à deux mains"
   },
   "Remplace Giant Infected Claws": {
     "title": "Remplace les Griffes Infectées Géantes"
@@ -12276,10 +12276,10 @@
     "title": "Remplace toutes les Doubles Fléaux-Marteaux"
   },
   "Remplace tous les Dual Hand Weapons": {
-    "title": "Remplace toutes les Doubles Armes à Une Main"
+    "title": "Remplace toutes les Armes à deux mains"
   },
   "Remplace tous les Dual Hand Weapons et Tramples": {
-    "title": "Remplace toutes les Doubles Armes à Une Main et les Écrasements"
+    "title": "Remplace toutes les Armes à deux mains et les Écrasements"
   },
   "Remplace tous les Great Weapons": {
     "title": "Remplace toutes les Armes à Deux Mains"
@@ -12321,7 +12321,7 @@
     "title": "Remplace les Triple Mâchoires"
   },
   "Remplace un Dual Hand Weapons": {
-    "title": "Remplace une Double Arme à Une Main"
+    "title": "Remplace une Arme à deux mains"
   },
   "Remplace un Hand Weapon": {
     "title": "Remplace une Arme à Une Main"
@@ -13005,7 +13005,7 @@
     "title": "Sergent Épée d'énergie"
   },
   "Sgt. Hand Weapon": {
-    "title": "Sergent Arme de base"
+    "title": "Arme à Une Main du Sergent"
   },
   "Sgt. Heavy Pistol": {
     "title": "Sergent Pistolet lourd"
@@ -13710,7 +13710,7 @@
     "title": "Bombes à fronde"
   },
   "Slings": {
-    "title": "Élingues"
+    "title": "Frondes"
   },
   "Slingshot": {
     "title": "Fronde"
@@ -14058,7 +14058,7 @@
     "title": "Crache la mort"
   },
   "Sphinx Great Weapon": {
-    "title": "Grande arme du Sphinx"
+    "title": "Arme à Deux Mains du Sphinx"
   },
   "Sphinx Headtaker Blade": {
     "title": "Lame de preneur de tête Sphinx"
@@ -14700,13 +14700,13 @@
     "title": "Mitraillage Reaper-Missiles"
   },
   "Strafing Ripper Guns": {
-    "title": "Fusils Hachoirs en Rase-mottes"
+    "title": "Fusils Hachoirs de bordée"
   },
   "Strafing Rocket Launcher": {
-    "title": "Lance-Roquettes en Rase-mottes"
+    "title": "Lance-Roquettes de bordée"
   },
   "Strafing Rocket Launchers": {
-    "title": "Mitraillage des lance-roquettes"
+    "title": "Lance-Roquettes de bordée"
   },
   "Strafing Rocket Pods": {
     "title": "Mitrailler des modules de fusée"
@@ -14772,7 +14772,7 @@
     "title": "Chef de l'attaquant"
   },
   "Strikers": {
-    "title": "Les grévistes"
+    "title": "Attaquants"
   },
   "Strikes": {
     "title": "Frappes"
@@ -15180,7 +15180,7 @@
     "title": "Haches de Lancer, Arme à Une Main"
   },
   "Throwing Daggers": {
-    "title": "Lancer des poignards"
+    "title": "Poignards de Lancer"
   },
   "Throwing Darts": {
     "title": "Dards de Lancer"
@@ -15192,28 +15192,28 @@
     "title": "Couteaux de Lancer"
   },
   "Throwing Lava-Axes": {
-    "title": "Lancer des haches de lave"
+    "title": "Haches de Lave de Lancer"
   },
   "Throwing Magma-Axes": {
-    "title": "Lancer des haches magmatiques"
+    "title": "Haches Magmatiques de Lancer"
   },
   "Throwing Pick": {
-    "title": "Pioche à lancer"
+    "title": "Pioche de Lancer"
   },
   "Throwing Picks": {
-    "title": "Lancer des pioches"
+    "title": "Pioches de Lancer"
   },
   "Throwing Spears": {
-    "title": "Lancer des lances"
+    "title": "Lances de Lancer"
   },
   "Throwing Spikes": {
-    "title": "Lancer des pointes"
+    "title": "Pointes de Lancer"
   },
   "Throwing Splinter-Stars": {
-    "title": "Lancer des étoiles éclatées"
+    "title": "Étoiles Éclatées de Lancer"
   },
   "Throwing Star": {
-    "title": "Étoile de lancement"
+    "title": "Étoile de Lancer"
   },
   "Throwing Stars": {
     "title": "Étoiles de Lancer"
@@ -15222,7 +15222,7 @@
     "title": "Arme de lancer"
   },
   "Throwing Weapons": {
-    "title": "Lancer des armes"
+    "title": "Armes de Lancer"
   },
   "Thruster Bike": {
     "title": "Moto à Tuyères"
@@ -15594,7 +15594,7 @@
     "title": "Écrasement"
   },
   "Tramples": {
-    "title": "Piétinements"
+    "title": "Écrasements"
   },
   "Transonic Cannon": {
     "title": "Canon Transonique"
@@ -15948,7 +15948,7 @@
     "title": "Ultra-Massue"
   },
   "Ultra Great Weapon": {
-    "title": "Arme ultra géniale"
+    "title": "Ultra-Arme à Deux Mains"
   },
   "Ultra Saw": {
     "title": "Scie Ultra"
