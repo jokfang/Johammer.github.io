@@ -28,7 +28,10 @@ describe("common-rules-api", () => {
   it("returns weapon names with language fallback", async () => {
     const weapons = getCommonWeaponsDictionary();
 
-    expect(Object.keys(weapons.en)).toHaveLength(5661);
+    expect(Object.keys(weapons.en)).toHaveLength(5675);
+    expect(Object.keys(weapons.fr).sort()).toEqual(Object.keys(weapons.en).sort());
+    expect(weapons.fr["Holy Flame Blast"].title).toBe("Décharge de flammes sacrées");
+    expect(weapons.fr["Crushing Jaws"].title).toBe("Mâchoires écrasantes");
     expect(weapons.fr["Dual Iron Axes"].title).toBe("Deux haches de fer");
     expect(weapons.fr["Spider-Rig Claws"].title).toBe(
       "Griffes de la plate-forme d'araignée"
@@ -244,15 +247,28 @@ describe("common-rules-api", () => {
     );
   });
 
-  it("serves the revised Rapid Putrefaction spell in AoFR", () => {
+  it("selects Rapid Putrefaction by faction in AOFR", () => {
     const spells = getCommonSpellsDictionary("AOFR");
+    const en = spells.en["Rapid Putrefaction"].description;
+    const fr = spells.fr["Rapid Putrefaction"].description;
 
-    expect(spells.en["Rapid Putrefaction"].description[0].text).toContain(
-      "takes 2 hits with AP (1) and Decimate."
-    );
-    expect(spells.fr["Rapid Putrefaction"].description[0].text).toContain(
-      "subit 2 touches avec PA (1) et Décimation."
-    );
+    for (const faction of ["Daemons of Plague", "Rift Daemons of Plague"]) {
+      expect(pickTranslationDescription(en, "AOFR", faction)?.text).toBe(
+        'Pick one enemy unit within 12" in line of sight in any direction, which takes 3 hits with Decimate.'
+      );
+      expect(pickTranslationDescription(fr, "AOFR", faction)?.text).toContain(
+        "subit 3 touches avec Décimation."
+      );
+    }
+
+    for (const faction of [undefined, "Plague Disciples", "Giant Tribes Plague Disciples"]) {
+      expect(pickTranslationDescription(en, "AOFR", faction)?.text).toContain(
+        "takes 2 hits with AP (1) and Decimate."
+      );
+      expect(pickTranslationDescription(fr, "AOFR", faction)?.text).toContain(
+        "subit 2 touches avec PA (1) et Décimation."
+      );
+    }
   });
 
   it("includes complete lore translations for the new GFF and AOFR factions", () => {

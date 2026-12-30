@@ -1433,6 +1433,9 @@
   "Behemoth Great-Mace": {
     "title": "Grande masse Behemoth"
   },
+  "Behemoth Strike": {
+    "title": "Frappe du béhémoth"
+  },
   "Berserker Great Saw": {
     "title": "Grande scie Berserker"
   },
@@ -2110,6 +2113,9 @@
   },
   "Burst Energy Rifle": {
     "title": "Fusil à énergie éclatante"
+  },
+  "Burst Flame-Breath": {
+    "title": "Souffle de flammes en rafale"
   },
   "Burst Flame-Mount": {
     "title": "Monture de flamme éclatée"
@@ -3104,6 +3110,9 @@
   "Crusader": {
     "title": "Croisé"
   },
+  "Crushing Jaws": {
+    "title": "Mâchoires écrasantes"
+  },
   "Crushing Legs": {
     "title": "Jambes Écrasantes"
   },
@@ -3919,6 +3928,9 @@
   },
   "Drop Pod": {
     "title": "Nacelle de Drop"
+  },
+  "Drop Rocks": {
+    "title": "Largage de rochers"
   },
   "Drop Spores": {
     "title": "Largage de Spores"
@@ -4936,6 +4948,9 @@
   },
   "Elemental Curse": {
     "title": "Malédiction élémentaire"
+  },
+  "Elemental Gaze": {
+    "title": "Regard élémentaire"
   },
   "Elemental Hexer": {
     "title": "Hexer élémentaire"
@@ -6992,6 +7007,9 @@
   "Hand Weapon": {
     "title": "Arme à Une Main"
   },
+  "Hand Weapon Crew": {
+    "title": "Armes à une main de l'équipage"
+  },
   "Hand Weapons": {
     "title": "Armes de base"
   },
@@ -7261,6 +7279,9 @@
   },
   "Heavy Beam Cannon": {
     "title": "Canon à faisceau lourd"
+  },
+  "Heavy Beast Jaws": {
+    "title": "Puissantes mâchoires de bête"
   },
   "Heavy Bike-Rifle": {
     "title": "Moto-Fusil lourd"
@@ -8086,6 +8107,9 @@
   },
   "Holy Ailes": {
     "title": "Ailes Sacrées"
+  },
+  "Holy Flame Blast": {
+    "title": "Décharge de flammes sacrées"
   },
   "Holy Flame Explosion": {
     "title": "Explosion de Flammes Sacrées"
@@ -10355,6 +10379,9 @@
   "Mystic": {
     "title": "Mystique"
   },
+  "Mystic Strike": {
+    "title": "Frappe mystique"
+  },
   "Myth Stone": {
     "title": "Pierre du mythe"
   },
@@ -11294,6 +11321,9 @@
   "Poison Daggers": {
     "title": "Dagues empoisonnées"
   },
+  "Poison Fangs": {
+    "title": "Crocs empoisonnés"
+  },
   "Poison Flechettes": {
     "title": "Fléchettes empoisonnées"
   },
@@ -11828,8 +11858,14 @@
   "Rapid Advanced Crossbow": {
     "title": "Arbalète avancée rapide"
   },
+  "Rapid Assault Bike-Shardguns": {
+    "title": "Fusils à éclats à tir rapide sur moto d'assaut"
+  },
   "Rapid Barbed Bow": {
     "title": "Arc barbelé rapide"
+  },
+  "Rapid Bike-Shardguns": {
+    "title": "Fusils à éclats à tir rapide sur moto"
   },
   "Rapid Blunderbuss": {
     "title": "Tromblon rapide"
@@ -12727,6 +12763,9 @@
   },
   "Scoped Carbine": {
     "title": "Carabine à lunette"
+  },
+  "Scorcher Cannon": {
+    "title": "Canon incendiaire"
   },
   "Scorcher Flamer-Axe": {
     "title": "Hache lance-flammes Scorcher"
@@ -15481,6 +15520,9 @@
   },
   "Toxin Tentacles": {
     "title": "Tentacules de toxines"
+  },
+  "Toxin Tongue": {
+    "title": "Langue toxique"
   },
   "Toxin Vomit": {
     "title": "Vomi Toxique"

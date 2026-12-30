@@ -1199,6 +1199,18 @@
         "system": "AOFR",
         "cost": 1,
         "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 2 hits with AP (1) and Decimate."
+      },
+      {
+        "system": "AOFR",
+        "faction": "Daemons of Plague",
+        "cost": 1,
+        "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 3 hits with Decimate."
+      },
+      {
+        "system": "AOFR",
+        "faction": "Rift Daemons of Plague",
+        "cost": 1,
+        "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 3 hits with Decimate."
       }
     ]
   },

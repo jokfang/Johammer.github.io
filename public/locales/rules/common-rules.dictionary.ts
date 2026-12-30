@@ -33946,6 +33946,18 @@ export const commonSpells: SpellsByLanguage = {
           "system": "AOFR",
           "cost": 1,
           "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 2 hits with AP (1) and Decimate."
+        },
+        {
+          "system": "AOFR",
+          "faction": "Daemons of Plague",
+          "cost": 1,
+          "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 3 hits with Decimate."
+        },
+        {
+          "system": "AOFR",
+          "faction": "Rift Daemons of Plague",
+          "cost": 1,
+          "text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 3 hits with Decimate."
         }
       ]
     },
@@ -44204,6 +44216,18 @@ export const commonSpells: SpellsByLanguage = {
           "system": "AOFR",
           "cost": 1,
           "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 2 touches avec PA (1) et Décimation."
+        },
+        {
+          "system": "AOFR",
+          "faction": "Daemons of Plague",
+          "cost": 1,
+          "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 touches avec Décimation."
+        },
+        {
+          "system": "AOFR",
+          "faction": "Rift Daemons of Plague",
+          "cost": 1,
+          "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 touches avec Décimation."
         }
       ]
     },

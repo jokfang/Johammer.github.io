@@ -1199,6 +1199,18 @@
         "system": "AOFR",
         "cost": 1,
         "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 2 touches avec PA (1) et Décimation."
+      },
+      {
+        "system": "AOFR",
+        "faction": "Daemons of Plague",
+        "cost": 1,
+        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 touches avec Décimation."
+      },
+      {
+        "system": "AOFR",
+        "faction": "Rift Daemons of Plague",
+        "cost": 1,
+        "text": "Choisissez une unité ennemie à moins de 12\" et en ligne de vue dans n'importe quelle direction, qui subit 3 touches avec Décimation."
       }
     ]
   },

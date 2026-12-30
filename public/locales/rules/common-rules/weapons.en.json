@@ -1433,6 +1433,9 @@
   "Behemoth Great-Mace": {
     "title": "Behemoth Great-Mace"
   },
+  "Behemoth Strike": {
+    "title": "Behemoth Strike"
+  },
   "Berserker Great Saw": {
     "title": "Berserker Great Saw"
   },
@@ -2110,6 +2113,9 @@
   },
   "Burst Energy Rifle": {
     "title": "Burst Energy Rifle"
+  },
+  "Burst Flame-Breath": {
+    "title": "Burst Flame-Breath"
   },
   "Burst Flame-Mount": {
     "title": "Burst Flame-Mount"
@@ -3107,6 +3113,9 @@
   "Crusader": {
     "title": "Crusader"
   },
+  "Crushing Jaws": {
+    "title": "Crushing Jaws"
+  },
   "Crushing Legs": {
     "title": "Crushing Legs"
   },
@@ -3922,6 +3931,9 @@
   },
   "Drop Pod": {
     "title": "Drop Pod"
+  },
+  "Drop Rocks": {
+    "title": "Drop Rocks"
   },
   "Drop Spores": {
     "title": "Drop Spores"
@@ -4939,6 +4951,9 @@
   },
   "Elemental Curse": {
     "title": "Elemental Curse"
+  },
+  "Elemental Gaze": {
+    "title": "Elemental Gaze"
   },
   "Elemental Hexer": {
     "title": "Elemental Hexer"
@@ -6995,6 +7010,9 @@
   "Hand Weapon": {
     "title": "Hand Weapon"
   },
+  "Hand Weapon Crew": {
+    "title": "Hand Weapon Crew"
+  },
   "Hand Weapons": {
     "title": "Hand Weapons"
   },
@@ -7264,6 +7282,9 @@
   },
   "Heavy Beam Cannon": {
     "title": "Heavy Beam Cannon"
+  },
+  "Heavy Beast Jaws": {
+    "title": "Heavy Beast Jaws"
   },
   "Heavy Bike-Rifle": {
     "title": "Heavy Bike-Rifle"
@@ -8089,6 +8110,9 @@
   },
   "Holy Ailes": {
     "title": "Holy Ailes"
+  },
+  "Holy Flame Blast": {
+    "title": "Holy Flame Blast"
   },
   "Holy Flame Explosion": {
     "title": "Holy Flame Explosion"
@@ -10358,6 +10382,9 @@
   "Mystic": {
     "title": "Mystic"
   },
+  "Mystic Strike": {
+    "title": "Mystic Strike"
+  },
   "Myth Stone": {
     "title": "Myth Stone"
   },
@@ -11297,6 +11324,9 @@
   "Poison Daggers": {
     "title": "Poison Daggers"
   },
+  "Poison Fangs": {
+    "title": "Poison Fangs"
+  },
   "Poison Flechettes": {
     "title": "Poison Flechettes"
   },
@@ -11831,8 +11861,14 @@
   "Rapid Advanced Crossbow": {
     "title": "Rapid Advanced Crossbow"
   },
+  "Rapid Assault Bike-Shardguns": {
+    "title": "Rapid Assault Bike-Shardguns"
+  },
   "Rapid Barbed Bow": {
     "title": "Rapid Barbed Bow"
+  },
+  "Rapid Bike-Shardguns": {
+    "title": "Rapid Bike-Shardguns"
   },
   "Rapid Blunderbuss": {
     "title": "Rapid Blunderbuss"
@@ -12730,6 +12766,9 @@
   },
   "Scoped Carbine": {
     "title": "Scoped Carbine"
+  },
+  "Scorcher Cannon": {
+    "title": "Scorcher Cannon"
   },
   "Scorcher Flamer-Axe": {
     "title": "Scorcher Flamer-Axe"
@@ -15484,6 +15523,9 @@
   },
   "Toxin Tentacles": {
     "title": "Toxin Tentacles"
+  },
+  "Toxin Tongue": {
+    "title": "Toxin Tongue"
   },
   "Toxin Vomit": {
     "title": "Toxin Vomit"
